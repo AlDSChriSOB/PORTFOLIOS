@@ -1,0 +1,51 @@
+{
+  "status": "baseline evaluated; full project incomplete",
+  "target": "GB initial national demand outturn, MW",
+  "horizon_hours": 24,
+  "actual_source_window": [
+    "2026-11-03 00:00:00+00:00",
+    "2026-12-01 13:30:00+00:00"
+  ],
+  "source_rows": 1372,
+  "fit_rows": 521,
+  "calibration_rows": 191,
+  "test_rows": 228,
+  "test_window": [
+    "2026-11-26 20:00:00+00:00",
+    "2026-12-01 13:30:00+00:00"
+  ],
+  "gradient_boosting": {
+    "mae_mw": 2512.6742057444635,
+    "rmse_mw": 3112.2719319234498,
+    "interval_coverage": 0.793859649122807,
+    "mean_interval_width_mw": 9437.471240407369
+  },
+  "weekly_seasonal_baseline": {
+    "mae_mw": 2387.157894736842,
+    "rmse_mw": 2893.217869492527,
+    "interval_coverage": 0.6578947368421053,
+    "mean_interval_width_mw": 6442.0
+  },
+  "conformal_correction_mw": 1535.3037808478148,
+  "dispatch_model": {
+    "reserved_mwh": 465786.72820809647,
+    "uncovered_mwh": 5029.846800505264,
+    "shortfall_rate": 0.04824561403508772,
+    "assumed_cost_units": 516085.1962131491
+  },
+  "dispatch_baseline": {
+    "reserved_mwh": 367194.0,
+    "uncovered_mwh": 19232.0,
+    "shortfall_rate": 0.09210526315789473,
+    "assumed_cost_units": 559514.0
+  },
+  "limitations": [
+    "One recent GB window; no regional or renewable-generation model",
+    "No LightGBM/TFT comparison yet",
+    "No weather covariates yet",
+    "Temporal dependence means nominal conformal coverage is not guaranteed",
+    "Dispatch costs are hypothetical and do not represent observed operational savings",
+    "Historical publication timestamps do not prove values were never subsequently revised",
+    "No deployed inference service yet"
+  ]
+}
