@@ -27,6 +27,8 @@ def run():
     assert counts==repeated,'Replay must be idempotent'
     frame,_=panel()
     assert counts['measurements']==frame.size
+    expected_alerts=len(json.loads((ROOT/'results/alerts.json').read_text()))+len(json.loads((ROOT/'results/revision/alerts.json').read_text()))
+    assert counts['alerts']==expected_alerts
     assert {'measurements','alerts'}.issubset(counts['hypertables'])
     with psycopg.connect(os.environ['DATABASE_URL']) as conn:
         extension=conn.execute("SELECT extversion FROM pg_extension WHERE extname='timescaledb'").fetchone()[0]

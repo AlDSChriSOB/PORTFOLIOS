@@ -25,6 +25,8 @@ def load(url=None):
     url=url or os.environ['DATABASE_URL']
     frame,_=panel(); coords,_=topology()
     alerts=json.loads((ROOT/'results/alerts.json').read_text())
+    revised=json.loads((ROOT/'results/revision/alerts.json').read_text())
+    alerts += [dict(model='topology_change_detector',**row) for row in revised]
     with psycopg.connect(url) as conn:
         conn.execute(SCHEMA)
         # Stage and UPSERT so replay is safe to repeat, without truncating another user's records.

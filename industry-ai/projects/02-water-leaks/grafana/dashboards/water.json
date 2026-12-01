@@ -47,7 +47,7 @@
       "targets": [
         {
           "refId": "A",
-          "rawSql": "SELECT x_m,y_m,sensor,score FROM alerts WHERE model='lstm_autoencoder' AND $__timeFilter(time) ORDER BY time",
+          "rawSql": "SELECT x_m,y_m,sensor,score FROM alerts WHERE model='topology_change_detector' AND $__timeFilter(time) ORDER BY time",
           "format": "table",
           "rawQuery": true
         }
