@@ -1,0 +1,27 @@
+# 01. Regional Smart Grid Load & Renewable Generation Forecaster
+
+Status: **baseline evaluated; full scope incomplete**.
+
+## Data contract
+
+Load MW and renewable MW are separate targets; carbon intensity is not load. Weather must use forecasts available at issuance.
+
+Named source candidates (not all verified or integrated): ENTSO-E; EIA; NESO; Open-Meteo.
+
+## Required evaluation
+
+Rolling chronological origins, seasonal naive, LightGBM and TFT; pinball loss, coverage, interval width and reserve shortfall.
+
+## Completion deliverables
+
+Automated ingestion, DuckDB, forecast API, reserve simulator.
+
+Completion requires executed ingestion provenance, a reproducible training/evaluation run, baseline comparison, generated metrics/figures, tested interface, deployment instructions and documented limitations. A specification alone is not a completed project.
+
+## Executed baseline
+
+Run `python pipeline.py` to ingest the latest Elexon GB national demand window. Run `python pipeline.py --offline` to reproduce the committed snapshot. See `results/metrics.json`, `results/provenance.json` and `results/predictions.csv`. The snapshot has a checksum and UTC retrieval time. Requires Python 3.11+, NumPy, pandas and scikit-learn.
+
+The 24-hour benchmark uses publication-checked historical lags and calendar features, purged chronological training/calibration/test partitions, three gradient-boosting quantile models and split conformal interval adjustment. The dispatch study assumes reserve cost 1 and shortage cost 10 per MWh. It is a stylised study, not demonstrated real-world savings.
+
+Elexon documentation: https://developer.data.elexon.co.uk/ ; source: https://data.elexon.co.uk/bmrs/api/v1/demand/outturn?format=json . Contains BMRS data © Elexon Limited copyright and database right 2026. Data remain governed by provider terms, not any code licence.
