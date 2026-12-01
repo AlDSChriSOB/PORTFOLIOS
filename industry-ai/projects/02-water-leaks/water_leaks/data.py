@@ -97,6 +97,7 @@ def topology():
         if not v: continue
         if section=='[COORDINATES]': coords[v[0]]=[float(v[1]),float(v[2])]
         if section=='[PIPES]': pipes[v[0]]=dict(a=v[1],b=v[2],length_m=float(v[3]))
+        if section in ('[PUMPS]','[VALVES]'): pipes[v[0]]=dict(a=v[1],b=v[2],length_m=0.)
     return coords,pipes
 
 def events(year):

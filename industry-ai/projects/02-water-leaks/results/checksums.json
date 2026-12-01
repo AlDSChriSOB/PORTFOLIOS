@@ -1,13 +1,16 @@
 {
   "models/lstm.pt": "f9c4d8d4a457fbb1a7376db0007a298c4752fc275c81ec45f64364eb4e80d84a",
   "models/config.json": "2e59fc1d8ed8c8626faaf6b63f64ffc438aba6b479ebc0d624ed2dde7c9edc30",
+  "results/usgs_audit.json": "b83051eef7196f63951b00b01743325ec186b4bb6ae0ea0cd2e5736d9670739e",
+  "results/uci_audit.json": "c6feb83148da26b707314f342a154d624197262013fd1b53391e8fa2c3c77a37",
   "results/training.json": "8defd2547c7b5dea48e42c37f6a5559c9395b9e0d29dfbf7986b381f4b22b0d0",
-  "results/scores.svg": "1a064475b154da675ee41771ef0fab3958fb84638a73b9dc0de5e9fbc003719d",
+  "results/scores.svg": "b22db4bfad9301778ed70388a84999f534ba2fad4a5f34112655f5c854ffef69",
   "results/scores.csv.gz": "cceff2adb5adf607d3f23b2430be42805157a961ffca107f6106a1bb9a10e119",
   "results/quality.json": "9ff841b97c76f99e13c73c32b91cff8231e410c3bdd5dd1c0c0bc309aeac3854",
-  "results/metrics.json": "1de1db74b889a92340bad7156a0a8dad61b45d316429f1b4583348912e059063",
-  "results/REPORT.md": "406a98e0f1dee453b597dd543d890fbe2608c9dd7b140ad8102d58dce1cca28b",
+  "results/metrics.json": "c4ef96922bb0555dda73db657b96b23a5d40098b310c2daf6de00b41a13bfde2",
+  "results/REPORT.md": "1a5ee9fe41e02b0d54aeb96e3567071b8991de91a1ce4367889f2174b621dc50",
   "results/request.json": "1e76db3362eee64ba33f6226766f3542658f5ce970baf00e507e0b8d3d83482b",
-  "results/network.svg": "b9c69bff537ea0087ef42d07bbd6b7d62d67fbd2043846884a09f5f57b1d57ef",
+  "results/uci_scores.csv": "93998a1c09a96450f6fa20ec38b201d69c479b5566e4440bfdc0663bccb3abeb",
+  "results/network.svg": "4395143ad3ab4fb6e3c38a723e57c6646f70781135627999599f943d3920f4e2",
   "results/alerts.json": "9813c459661e79229329fad5a65ff5013906dd37ab82df9a833efe38a8dbff84"
 }

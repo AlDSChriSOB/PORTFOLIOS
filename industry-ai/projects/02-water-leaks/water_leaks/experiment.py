@@ -85,6 +85,7 @@ def run(epochs=18):
 def plots(scores,metrics,coords,pipes):
     import matplotlib
     matplotlib.use('Agg')
+    matplotlib.rcParams['svg.hashsalt']='water-network-project02'
     import matplotlib.pyplot as plt
     test=scores.loc['2019']
     fig,axes=plt.subplots(2,1,figsize=(12,7),sharex=True)
@@ -94,7 +95,7 @@ def plots(scores,metrics,coords,pipes):
         for e in events(2019): ax.axvline(e['start'],color='gray',alpha=.3,lw=.6)
         ax.set_ylabel('Anomaly score');ax.legend(loc='upper left')
     fig.suptitle('2019 held-out benchmark: leak onsets (grey); hourly anomaly scores')
-    fig.tight_layout();fig.savefig(RESULTS/'scores.svg');plt.close(fig)
+    fig.tight_layout();fig.savefig(RESULTS/'scores.svg',metadata={'Date':None});plt.close(fig)
     fig,ax=plt.subplots(figsize=(9,7))
     for p in pipes.values():
         if p['a'] in coords and p['b'] in coords:
@@ -107,7 +108,7 @@ def plots(scores,metrics,coords,pipes):
         ax.scatter((a[0]+b[0])/2,(a[1]+b[1])/2,color='#dc2626',marker='x',s=18)
     ax.set(xlabel='Network X (m; local coordinates)',ylabel='Network Y (m; local coordinates)',
            title='Held-out leak positions (red) and sensors selected by LSTM triage (blue)')
-    ax.set_aspect('equal');fig.tight_layout();fig.savefig(RESULTS/'network.svg');plt.close(fig)
+    ax.set_aspect('equal');fig.tight_layout();fig.savefig(RESULTS/'network.svg',metadata={'Date':None});plt.close(fig)
 
 
 def report(metrics,config):
@@ -131,7 +132,7 @@ The largest absolute standardised endpoint residual across all features is the d
 |---|---:|---:|---:|---:|---:|---:|---:|
 '''+ '\n'.join(rows)+'''
 
-Temporal matches use maximum-cardinality one-to-one matching of alerts to **new 2019 leak onsets**, between onset and min(repair, onset+7 days). Ties favour shorter delay. Every unmatched alert is charged as false; every unmatched new onset is missed. Leaks carried over from 2018 are not new test events. An unmatched alert can reflect an old persistent leak; our conservative onset metric still charges it. A second evaluation requires network path distance to the leaking pipe midpoint <=300 m. Pipe lengths supply distance; local XY positions are not latitude/longitude. This is not the official competition economic score. Temporal matching alone can reward coincidental alerts; assess the spatial-constrained metric and false-alert count alongside it. Detection delay is conditional on detected leaks and cannot represent misses.
+Temporal matches use maximum-cardinality one-to-one matching of alerts to **new 2019 leak onsets**, between onset and min(repair, onset+7 days). Ties favour shorter delay. Every unmatched alert is charged as false; every unmatched new onset is missed. Leaks carried over from 2018 are not new test events. An unmatched alert can reflect an old persistent leak; our conservative onset metric still charges it. A second evaluation requires network path distance to the leaking pipe midpoint <=300 m. Pipe lengths supply distance; pumps and valves remain graph connections with zero additional pipe length. This measures pipe-route distance, not travel time or hydraulic isolation distance. Local XY positions are not latitude/longitude. This is not the official competition economic score. Temporal matching alone can reward coincidental alerts; assess the spatial-constrained metric and false-alert count alongside it. Detection delay is conditional on detected leaks and cannot represent misses.
 
 ## Interpretation and limits
 

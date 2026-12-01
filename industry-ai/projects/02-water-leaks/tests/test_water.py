@@ -138,3 +138,10 @@ def test_real_context_provenance_and_no_leak_labels():
     assert uci['rows']==527 and uci['features']==38 and uci['train_end']<uci['test_start']
     assert uci['leak_detection_metrics'] is None and usgs['leak_detection_metrics'] is None
     assert usgs['observations']==672 and usgs['units']==['ft^3/s']
+
+def test_topology_keeps_pump_and_valve_connectivity():
+    c,p=topology()
+    assert p['PUMP_1']==dict(a='n54',b='T1',length_m=0.)
+    assert all(p[name]['length_m']==0 for name in ['PRV-1','PRV-2','PRV-3'])
+    lookup,g=network_distances(c,p)
+    assert distance_to_pipe('T1','PUMP_1',p,lookup,g)==0

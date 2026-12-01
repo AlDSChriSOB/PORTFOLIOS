@@ -34,7 +34,7 @@
           "alert": "2019-03-05 15:00:00",
           "sensor": "n31",
           "delay_hours": 49.833333333333336,
-          "path_error_m": null
+          "path_error_m": 1675.57775
         },
         {
           "pipe": "p710",
@@ -42,7 +42,7 @@
           "alert": "2019-03-26 13:00:00",
           "sensor": "n31",
           "delay_hours": 46.75,
-          "path_error_m": null
+          "path_error_m": 1760.7356000000002
         },
         {
           "pipe": "p514",
@@ -74,7 +74,7 @@
           "alert": "2019-05-31 09:00:00",
           "sensor": "n410",
           "delay_hours": 11.083333333333334,
-          "path_error_m": null
+          "path_error_m": 1111.0544499999999
         },
         {
           "pipe": "p142",
@@ -90,7 +90,7 @@
           "alert": "2019-07-10 15:00:00",
           "sensor": "n613",
           "delay_hours": 6.25,
-          "path_error_m": null
+          "path_error_m": 918.6632
         },
         {
           "pipe": "p586",
@@ -266,7 +266,7 @@
       "event_precision": 0.0728744939271255,
       "event_recall": 0.9473684210526315,
       "median_delay_hours": 19.458333333333336,
-      "median_path_error_m": 1336.4765,
+      "median_path_error_m": 1388.861625,
       "matches": [
         {
           "pipe": "p827",
@@ -274,7 +274,7 @@
           "alert": "2019-01-28 10:00:00",
           "sensor": "n4",
           "delay_hours": 87.5,
-          "path_error_m": null
+          "path_error_m": 2940.7833000000005
         },
         {
           "pipe": "p280",
@@ -282,7 +282,7 @@
           "alert": "2019-02-11 09:00:00",
           "sensor": "n54",
           "delay_hours": 19.916666666666668,
-          "path_error_m": null
+          "path_error_m": 380.8520500000001
         },
         {
           "pipe": "p653",
@@ -306,7 +306,7 @@
           "alert": "2019-04-04 09:00:00",
           "sensor": "n1",
           "delay_hours": 36.333333333333336,
-          "path_error_m": null
+          "path_error_m": 1752.1588999999994
         },
         {
           "pipe": "p331",
@@ -346,7 +346,7 @@
           "alert": "2019-07-10 10:00:00",
           "sensor": "n410",
           "delay_hours": 1.25,
-          "path_error_m": null
+          "path_error_m": 1409.9380999999998
         },
         {
           "pipe": "p586",
@@ -354,7 +354,7 @@
           "alert": "2019-07-27 14:00:00",
           "sensor": "n31",
           "delay_hours": 23.333333333333332,
-          "path_error_m": null
+          "path_error_m": 1248.1531499999996
         },
         {
           "pipe": "p721",
@@ -370,7 +370,7 @@
           "alert": "2019-08-17 13:00:00",
           "sensor": "n31",
           "delay_hours": 23.0,
-          "path_error_m": null
+          "path_error_m": 2377.5844500000003
         },
         {
           "pipe": "p123",
