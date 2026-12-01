@@ -2,7 +2,7 @@
 
 Implemented research pipeline with executed benchmark results, a fitted PyTorch LSTM autoencoder, seasonal baseline, FastAPI scoring/replay, TimescaleDB ingestion and provisioned Grafana spatial triage. **Operational leak detection remains unvalidated.** Stack verification results are recorded by the dedicated GitHub Actions workflow, not inferred from configuration files.
 
-[Executed report](results/REPORT.md) · [Interactive summary](dashboard.html) · [Metrics](results/metrics.json) · [Workflow](../../../../.github/workflows/water-leaks.yml)
+[Executed report](results/REPORT.md) · [Interactive summary](dashboard.html) · [Metrics](results/metrics.json) · [Workflow](../../../.github/workflows/water-leaks.yml)
 
 ## Data and what the results mean
 

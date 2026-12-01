@@ -55,7 +55,7 @@ async def run():
                 diagnostic={'canvas_count':await page.locator('canvas').count(),'text':await page.locator('body').inner_text(),'page_errors':errors}
                 (ROOT/'results/grafana-diagnostic.json').write_text(json.dumps(diagnostic,indent=2)+'\n')
             body=await page.locator('body').inner_text()
-            assert 'No data' not in body and 'An unexpected error happened' not in body,body[-3000:]
+            assert 'No data' not in body and 'An unexpected error happened' not in body and '\nErr\n' not in body,body[-3000:]
             receipt['status']='passed'
             receipt['grafana_login_and_charts']=True
             (ROOT/'results/browser.json').write_text(json.dumps(receipt,indent=2)+'\n')
