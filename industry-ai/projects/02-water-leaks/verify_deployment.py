@@ -1,0 +1,59 @@
+"""Execute against real local services; emits a machine-readable receipt, no mocks."""
+import json
+import os
+import time
+from pathlib import Path
+import httpx
+import psycopg
+from water_leaks.data import ROOT,panel
+from water_leaks.db import load
+
+
+def wait_http(url,auth=None):
+    for attempt in range(60):
+        try:
+            r=httpx.get(url,auth=auth,timeout=5)
+            r.raise_for_status(); return r
+        except httpx.HTTPError:
+            time.sleep(2)
+    raise RuntimeError('Service did not become healthy: '+url)
+
+
+def run():
+    api=os.getenv('API_URL','http://127.0.0.1:8000')
+    grafana=os.getenv('GRAFANA_URL','http://127.0.0.1:3000')
+    auth=('admin',os.environ['GRAFANA_ADMIN_PASSWORD'])
+    counts=load(); repeated=load()
+    assert counts==repeated,'Replay must be idempotent'
+    frame,_=panel()
+    assert counts['measurements']==frame.size
+    assert set(counts['hypertables'])=={'measurements','alerts'}
+    with psycopg.connect(os.environ['DATABASE_URL']) as conn:
+        extension=conn.execute("SELECT extversion FROM pg_extension WHERE extname='timescaledb'").fetchone()[0]
+        stored=conn.execute("SELECT time,sensor,value,unit FROM measurements WHERE sensor='pressure:n1' ORDER BY time LIMIT 1").fetchone()
+        assert stored[0]==frame.index[0].to_pydatetime()
+        assert abs(stored[2]-frame.iloc[0]['pressure:n1'])<1e-8 and stored[3]=='m'
+    health=wait_http(api+'/health').json()
+    with httpx.Client(timeout=30) as client:
+        request=json.loads((ROOT/'results/request.json').read_text())
+        score=client.post(api+'/score',json=request);score.raise_for_status()
+        alerts=client.get(api+'/alerts?limit=10');alerts.raise_for_status()
+        assert len(alerts.json())==10
+        invalid=client.post(api+'/score',json={});assert invalid.status_code==422
+    grafana_health=wait_http(grafana+'/api/health').json()
+    dashboard=wait_http(grafana+'/api/dashboards/uid/water-leaks',auth).json()
+    assert dashboard['dashboard']['uid']=='water-leaks'
+    # Exercise Grafana's datasource proxy, not just its dashboard JSON.
+    query={'from':'1546300800000','to':'1577836800000','queries':[{
+        'refId':'A','datasource':{'type':'postgres','uid':'water-timescale'},'format':'table',
+        'rawSql':'SELECT count(*) AS alert_count FROM alerts','rawQuery':True}]}
+    r=httpx.post(grafana+'/api/ds/query',auth=auth,json=query,timeout=30);r.raise_for_status()
+    result=r.json()['results']['A']; assert not result.get('error'),result
+    assert result['frames'][0]['data']['values'][0][0]==counts['alerts']
+    receipt=dict(status='passed',extension_version=extension,counts=counts,replay_idempotent=True,
+                 api_health=health,grafana_health=grafana_health,grafana_datasource_query=True,
+                 dashboard_uid='water-leaks',invalid_request_status=invalid.status_code)
+    (ROOT/'results/deployment.json').write_text(json.dumps(receipt,indent=2)+'\n')
+    print(json.dumps(receipt,indent=2))
+
+if __name__=='__main__':run()

@@ -1,0 +1,14 @@
+{
+  "source": "UCI Water Treatment Plant, real daily plant observations; DOI 10.24432/C5W03G",
+  "rows": 527,
+  "features": 38,
+  "missing_values": 591,
+  "train_end": "1991-01-18 00:00:00",
+  "test_start": "1991-01-20 00:00:00",
+  "test_rows": 211,
+  "flagged_test_observations": 0,
+  "threshold": 93.91930714285706,
+  "imputation": "Training medians only; missingness counts retained",
+  "leak_detection_metrics": null,
+  "limitation": "No leak labels or distribution-network topology; anomaly flags are unvalidated"
+}

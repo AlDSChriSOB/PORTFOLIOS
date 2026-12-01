@@ -18,7 +18,7 @@
     "id": 2,
     "title": "Water Distribution Network Leak & Pressure Anomaly Detector",
     "path": "projects/02-water-leaks",
-    "status": "specified; implementation pending",
+    "status": "research implementation and benchmark executed; stack verification in dedicated CI; high false-alert burden and field-validation gaps remain",
     "sources": [
       "BattLeDIM",
       "UCI Water Treatment",

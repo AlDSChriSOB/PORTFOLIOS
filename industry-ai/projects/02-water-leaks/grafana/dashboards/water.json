@@ -1,0 +1,110 @@
+{
+  "uid": "water-leaks",
+  "title": "Water Network \u2014 Simulated Benchmark Replay",
+  "schemaVersion": 41,
+  "version": 1,
+  "timezone": "utc",
+  "refresh": "",
+  "panels": [
+    {
+      "id": 1,
+      "title": "Hourly pressure \u2014 n1 (m); source clock timezone unspecified",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 8
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "water-timescale"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "rawSql": "SELECT time, value AS pressure_m FROM measurements WHERE sensor='pressure:n1' AND $__timeFilter(time) ORDER BY time",
+          "format": "time_series",
+          "rawQuery": true
+        }
+      ],
+      "options": {}
+    },
+    {
+      "id": 2,
+      "title": "Spatial triage \u2014 local network X/Y in metres, not latitude/longitude",
+      "type": "xychart",
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "w": 12,
+        "h": 9
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "water-timescale"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "rawSql": "SELECT x_m,y_m,sensor,score FROM alerts WHERE model='lstm_autoencoder' AND $__timeFilter(time) ORDER BY time",
+          "format": "table",
+          "rawQuery": true
+        }
+      ],
+      "options": {
+        "mapping": "manual",
+        "series": [
+          {
+            "x": "x_m",
+            "y": "y_m",
+            "frame": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "title": "Unconfirmed alerts \u2014 simulated benchmark",
+      "type": "table",
+      "gridPos": {
+        "x": 12,
+        "y": 8,
+        "w": 12,
+        "h": 9
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "water-timescale"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "rawSql": "SELECT time,model,sensor,score,x_m,y_m FROM alerts WHERE $__timeFilter(time) ORDER BY time DESC",
+          "format": "table",
+          "rawQuery": true
+        }
+      ],
+      "options": {}
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "title": "Research limits",
+      "gridPos": {
+        "x": 0,
+        "y": 17,
+        "w": 24,
+        "h": 4
+      },
+      "options": {
+        "mode": "markdown",
+        "content": "Publisher-simulated BattLeDIM data. Alerts are unconfirmed sensor triage, not verified pipe leaks. High false-alert burden; see results/REPORT.md. Local XY coordinates are not geodetic. The source clock timezone is unspecified; UTC display is a visual convention only."
+      }
+    }
+  ],
+  "time": {
+    "from": "2019-01-01T00:00:00Z",
+    "to": "2019-12-31T23:59:59Z"
+  }
+}

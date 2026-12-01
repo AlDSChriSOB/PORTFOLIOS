@@ -1,0 +1,5 @@
+data/*SCADA*.csv
+__pycache__/
+.pytest_cache/
+.env
+results/deployment.json

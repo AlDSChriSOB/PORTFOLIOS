@@ -1,0 +1,22 @@
+{
+  "source": "USGS real river observations; not network leak labels",
+  "monitoring_location_id": "USGS-01646500",
+  "observations": 672,
+  "units": [
+    "ft^3/s"
+  ],
+  "fields": [
+    "approval_status",
+    "last_modified",
+    "method_category",
+    "monitoring_location_id",
+    "parameter_code",
+    "qualifier",
+    "statistic_id",
+    "time",
+    "time_series_id",
+    "unit_of_measure",
+    "value"
+  ],
+  "leak_detection_metrics": null
+}
