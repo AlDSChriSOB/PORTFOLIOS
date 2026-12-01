@@ -40,7 +40,20 @@ async def run():
             receipt=dict(status='passed',desktop=[1440,1000],mobile=[390,844],
                          detector_switch=True,images_loaded=True,horizontal_overflow=False,browser_errors=errors)
             (ROOT/'results/browser.json').write_text(json.dumps(receipt,indent=2)+'\n')
-            print(json.dumps(receipt,indent=2));await browser.close()
+            print(json.dumps(receipt,indent=2))
+            grafana=os.getenv('GRAFANA_URL','http://127.0.0.1:3000')
+            login=await page.request.post(grafana+'/login',data={'user':'admin','password':os.environ['GRAFANA_ADMIN_PASSWORD']})
+            assert login.ok,await login.text()
+            await page.set_viewport_size({'width':1440,'height':1100})
+            await page.goto(grafana+'/d/water-leaks',wait_until='domcontentloaded')
+            await page.get_by_text('Spatial triage — local network X/Y in metres, not latitude/longitude',exact=True).wait_for(timeout=60000)
+            await page.wait_for_function('document.querySelectorAll("canvas").length >= 4',timeout=60000)
+            await page.screenshot(path=str(ROOT/'results/grafana-desktop.png'),full_page=True)
+            body=await page.locator('body').inner_text()
+            assert 'No data' not in body and 'An unexpected error happened' not in body,body[-3000:]
+            receipt['grafana_login_and_charts']=True
+            (ROOT/'results/browser.json').write_text(json.dumps(receipt,indent=2)+'\n')
+            await browser.close()
     finally:
         server.terminate();server.wait(timeout=10)
 

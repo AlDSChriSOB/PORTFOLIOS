@@ -56,9 +56,24 @@
         "mapping": "manual",
         "series": [
           {
-            "x": "x_m",
-            "y": "y_m",
-            "frame": 0
+            "x": {
+              "matcher": {
+                "id": "byName",
+                "options": "x_m"
+              }
+            },
+            "y": {
+              "matcher": {
+                "id": "byName",
+                "options": "y_m"
+              }
+            },
+            "frame": {
+              "matcher": {
+                "id": "byIndex",
+                "options": 0
+              }
+            }
           }
         ]
       }

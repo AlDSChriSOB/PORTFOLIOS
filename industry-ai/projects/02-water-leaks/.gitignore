@@ -6,3 +6,4 @@ results/deployment.json
 results/dashboard-*.png
 results/browser.json
 results/tests.xml
+results/grafana-*.png
