@@ -1,0 +1,5 @@
+{
+  "url": "https://data.elexon.co.uk/bmrs/api/v1/demand/outturn?format=json",
+  "retrieved_at": "2026-12-01T14:21:12.800437+00:00",
+  "sha256": "5544514766407fcf414b49467ef3c86f8adcfced5552ab553ca8398a2af748b8"
+}
