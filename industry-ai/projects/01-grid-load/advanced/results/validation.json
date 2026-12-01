@@ -1,0 +1,9 @@
+{
+  "unit_integration_tests": 12,
+  "unit_integration_status": "passed",
+  "api_all_four_series_evaluation_parity": "passed",
+  "real_http_smoke": "passed; see http_smoke.json",
+  "tft_target_leakage_audit": "passed; 12 predictions unchanged after target-label perturbation",
+  "container_build": "not executed: Docker unavailable",
+  "public_deployment": "not performed"
+}

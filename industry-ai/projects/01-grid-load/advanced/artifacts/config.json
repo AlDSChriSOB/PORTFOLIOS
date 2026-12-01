@@ -1,0 +1,65 @@
+{
+  "series": {
+    "de_load": {
+      "features": [
+        "lag_49",
+        "lag_168",
+        "hour_sin",
+        "hour_cos",
+        "weekday",
+        "temperature",
+        "wind_speed",
+        "radiation"
+      ],
+      "leaves": 15
+    },
+    "de_wind_solar": {
+      "features": [
+        "lag_49",
+        "lag_168",
+        "hour_sin",
+        "hour_cos",
+        "weekday",
+        "temperature",
+        "wind_speed",
+        "radiation"
+      ],
+      "leaves": 7
+    },
+    "fr_load": {
+      "features": [
+        "lag_49",
+        "lag_168",
+        "hour_sin",
+        "hour_cos",
+        "weekday",
+        "temperature",
+        "wind_speed",
+        "radiation"
+      ],
+      "leaves": 7
+    },
+    "fr_wind_solar": {
+      "features": [
+        "lag_49",
+        "lag_168",
+        "hour_sin",
+        "hour_cos",
+        "weekday",
+        "temperature",
+        "wind_speed",
+        "radiation"
+      ],
+      "leaves": 15
+    }
+  },
+  "correction": {
+    "de_load": 4277.185320181525,
+    "de_wind_solar": 4006.362484329493,
+    "fr_load": 11586.437896202122,
+    "fr_wind_solar": 1449.6063345276998
+  },
+  "trained_through": "2026-10-17 22:00:00+00:00",
+  "calibrated_through": "2026-11-12 03:00:00+00:00",
+  "forecast_horizon_hours": 24
+}

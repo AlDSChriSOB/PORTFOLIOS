@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "predictions_checked": 12,
+  "max_absolute_prediction_change_mw": 0.0,
+  "intervention": "Changed every encoder/decoder target label while retaining the forecast features and fitted normalizer",
+  "meaning": "Targets are loss labels, not model covariates; does not certify upstream revision availability"
+}
