@@ -1,0 +1,38 @@
+{
+  "seasonal_median": {
+    "precision_95pct": [
+      0.044827344730995845,
+      0.09259485094850947
+    ],
+    "recall_95pct": [
+      0.8235294117647058,
+      1.0
+    ],
+    "draws": 2000,
+    "interpretation": "Descriptive monthly cluster bootstrap conditional on fixed matching; not field uncertainty"
+  },
+  "lstm_autoencoder": {
+    "precision_95pct": [
+      0.04779380395502911,
+      0.1057279312097594
+    ],
+    "recall_95pct": [
+      0.8333333333333334,
+      1.0
+    ],
+    "draws": 2000,
+    "interpretation": "Descriptive monthly cluster bootstrap conditional on fixed matching; not field uncertainty"
+  },
+  "topology_change_detector": {
+    "precision_95pct": [
+      0.1276595744680851,
+      0.22881841117867768
+    ],
+    "recall_95pct": [
+      0.857010582010582,
+      1.0
+    ],
+    "draws": 2000,
+    "interpretation": "Descriptive monthly cluster bootstrap conditional on fixed matching; not field uncertainty"
+  }
+}

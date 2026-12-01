@@ -5,7 +5,7 @@ import hashlib
 import json
 import datetime
 import concurrent.futures
-import requests
+from .http import get_public
 import numpy as np
 import pandas as pd
 
@@ -43,7 +43,7 @@ def ingest():
     DATA.mkdir(exist_ok=True)
     def fetch(name):
         url = 'https://zenodo.org/records/4017659/files/'+name+'?download=1'
-        r = requests.get(url, timeout=180)
+        r = get_public(url, timeout=180)
         r.raise_for_status()
         if hashlib.md5(r.content).hexdigest() != MD5[name]:
             raise ValueError('Publisher checksum mismatch: '+name)

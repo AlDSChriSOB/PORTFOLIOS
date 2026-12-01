@@ -16,6 +16,9 @@ services:
     build: .
     environment:
       DATABASE_URL: postgresql://water:${WATER_DB_PASSWORD}@db:5432/water
+      OPS_DB_PATH: /app/state/operations.sqlite
+      OPERATOR_TOKEN: ${OPERATOR_TOKEN:-}
+    volumes: [water-ops:/app/state]
     ports: ['127.0.0.1:8000:8000']
     depends_on:
       db: {condition: service_healthy}
@@ -38,3 +41,4 @@ services:
       db: {condition: service_healthy}
 volumes:
   water-db:
+  water-ops:

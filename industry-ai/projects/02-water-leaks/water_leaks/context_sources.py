@@ -7,7 +7,7 @@ from datetime import datetime,timezone
 import zipfile
 import numpy as np
 import pandas as pd
-import requests
+from .http import get_public
 from .data import ROOT,DATA
 
 def receipt(name,url,payload):
@@ -18,7 +18,7 @@ def receipt(name,url,payload):
 
 def fetch_uci():
     url='https://archive.ics.uci.edu/static/public/106/water+treatment+plant.zip'
-    r=requests.get(url,timeout=90);r.raise_for_status();receipt('uci-water.zip',url,r.content)
+    r=get_public(url,timeout=90);r.raise_for_status();receipt('uci-water.zip',url,r.content)
 
 def uci_audit():
     p=DATA/'uci-water.zip'; provenance=json.loads((DATA/'uci-water.zip.provenance.json').read_text())
@@ -50,7 +50,7 @@ def fetch_usgs(site='01646500',start='2024-01-01',end='2024-01-07'):
     url='https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items'
     params=dict(f='json',monitoring_location_id='USGS-'+site,parameter_code='00060',
                 time=start+'T00:00:00Z/'+end+'T23:59:59Z',limit=10000)
-    r=requests.get(url,params=params,timeout=90);r.raise_for_status();obj=r.json()
+    r=get_public(url,params=params,timeout=90);r.raise_for_status();obj=r.json()
     if not obj.get('features'): raise ValueError('No USGS observations returned')
     if any(link.get('rel')=='next' for link in obj.get('links',[])):
         raise ValueError('Truncated USGS response: request a shorter interval')

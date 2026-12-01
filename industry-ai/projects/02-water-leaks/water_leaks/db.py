@@ -42,7 +42,7 @@ def load(url=None):
                         x_m=excluded.x_m,y_m=excluded.y_m,source=excluded.source''',
                         (a['time'],a['model'],a['sensor'],a['score'],x,y,'BattLeDIM simulated benchmark'))
         counts={name:conn.execute('SELECT count(*) FROM '+name).fetchone()[0] for name in ['measurements','alerts']}
-        counts['hypertables']=[r[0] for r in conn.execute('SELECT hypertable_name FROM timescaledb_information.hypertables')]
+        counts['hypertables']=sorted(r[0] for r in conn.execute('SELECT hypertable_name FROM timescaledb_information.hypertables'))
     return counts
 
 if __name__=='__main__': print(json.dumps(load(),indent=2))

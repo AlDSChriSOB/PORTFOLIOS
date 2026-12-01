@@ -1,0 +1,14 @@
+{
+  "lstm_autoencoder": {
+    "alerts": 247,
+    "consecutive_same_sensor_daily_repeats": 89,
+    "repeat_fraction": 0.3603238866396761,
+    "defect": "The original policy repeats every 24h while continuously above threshold, without requiring recovery."
+  },
+  "seasonal_median": {
+    "alerts": 272,
+    "consecutive_same_sensor_daily_repeats": 155,
+    "repeat_fraction": 0.5698529411764706,
+    "defect": "The original policy repeats every 24h while continuously above threshold, without requiring recovery."
+  }
+}

@@ -18,7 +18,7 @@
     "id": 2,
     "title": "Water Distribution Network Leak & Pressure Anomaly Detector",
     "path": "projects/02-water-leaks",
-    "status": "research implementation and benchmark executed; stack verification in dedicated CI; high false-alert burden and field-validation gaps remain",
+    "status": "application release implemented: v2 detection, hourly ingestion and audited inspection workflow; retrospective accuracy and independent field-validation limits documented",
     "sources": [
       "BattLeDIM",
       "UCI Water Treatment",
@@ -30,7 +30,7 @@
   },
   {
     "id": 3,
-    "title": "Smart Meter Non-Technical Loss & Meter Fault Classifier",
+    "title": "Smart Meter Monitoring & Inspection Manager",
     "path": "projects/03-meter-loss",
     "status": "specified; implementation pending",
     "sources": [
@@ -40,7 +40,8 @@
     ],
     "data_contract": "Consumption does not establish theft; London/CER data do not automatically provide theft labels. Access and reuse terms need verification.",
     "evaluation": "Customer-disjoint and chronological evaluation; PR-AUC, calibration and precision at inspection budget.",
-    "deliverables": "Polars feature extraction, XGBoost, SHAP, MLflow and ranked inspection orders"
+    "deliverables": "Verified consumption import, monitoring dashboard, ranked inspection orders, assignments/status/audit/export, API and tested deployment; no research manuscript",
+    "delivery_style": "practical application and operational workflow; not research-based"
   },
   {
     "id": 4,

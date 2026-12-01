@@ -1,0 +1,18 @@
+[
+  {
+    "file": "input_model_potenc_predXfault7_A.csv",
+    "url": "https://zenodo.org/api/records/15096167/files/input_model_potenc_predXfault7_A.csv/content",
+    "sha256": "5ed3fea7735eb51bdc191c4fc50d60c6e14507e88f43ead799e3016264d6e0f9",
+    "publisher_checksum": "md5:ae08cf142a6128f9ddc205a2ccbf80a9",
+    "bytes": 818525,
+    "retrieved_utc": "2026-12-01T22:01:24.362742+00:00"
+  },
+  {
+    "file": "README.txt",
+    "url": "https://zenodo.org/api/records/15096167/files/README.txt/content",
+    "sha256": "b70c95af86623e8f06aca43087cfc5e24206bcf8cd0d3020677fb5a6fa1f17b3",
+    "publisher_checksum": "md5:850d7486a5ad81d87021b6e162e17a19",
+    "bytes": 1441,
+    "retrieved_utc": "2026-12-01T22:01:27.949516+00:00"
+  }
+]

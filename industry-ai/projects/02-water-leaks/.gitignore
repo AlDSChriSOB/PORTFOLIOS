@@ -7,3 +7,8 @@ results/dashboard-*.png
 results/browser.json
 results/tests.xml
 results/grafana-*.png
+state/
+results/grafana-diagnostic.json
+results/operations-*.png
+results/operations-export.json
+results/revision-reproduction.json

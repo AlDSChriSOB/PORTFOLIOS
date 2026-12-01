@@ -30,8 +30,12 @@ jobs:
         run: |
           pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -r requirements.txt
+      - name: Reproduce locked revision in a clean disposable copy
+        run: python verify_revision.py
       - name: Verify source, evaluation, causality and inference API
         run: python -m pytest -q --junitxml=results/tests.xml
+      - name: Audit utility-derived evidence and revision manifest
+        run: python -m water_leaks.field_audit
       - name: Verify real UCI observations independently of leak benchmark
         run: python -m water_leaks.context_sources
       - name: Start actual TimescaleDB, API and Grafana

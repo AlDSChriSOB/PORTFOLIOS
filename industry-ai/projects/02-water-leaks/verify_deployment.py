@@ -27,7 +27,7 @@ def run():
     assert counts==repeated,'Replay must be idempotent'
     frame,_=panel()
     assert counts['measurements']==frame.size
-    assert set(counts['hypertables'])=={'measurements','alerts'}
+    assert {'measurements','alerts'}.issubset(counts['hypertables'])
     with psycopg.connect(os.environ['DATABASE_URL']) as conn:
         extension=conn.execute("SELECT extversion FROM pg_extension WHERE extname='timescaledb'").fetchone()[0]
         stored=conn.execute("SELECT time,sensor,value,unit FROM measurements WHERE sensor='pressure:n1' ORDER BY time LIMIT 1").fetchone()
@@ -40,6 +40,21 @@ def run():
         alerts=client.get(api+'/alerts?limit=10');alerts.raise_for_status()
         assert len(alerts.json())==10
         invalid=client.post(api+'/score',json={});assert invalid.status_code==422
+        headers={'X-Operator-Key':os.environ['OPERATOR_TOKEN']} if os.getenv('OPERATOR_TOKEN') else {}
+        first=client.post(api+'/operations/demo',headers=headers);first.raise_for_status()
+        second=client.post(api+'/operations/demo',headers=headers);second.raise_for_status()
+        assert second.json()['created']==0
+        revised=json.loads((ROOT/'results/revision/alerts.json').read_text())
+        assert first.json()['replayed']==len(revised)
+        observation=dict(source_id='verification-observed',timestamp=request['timestamps'][-1],sensors=request['sensors'],values=request['values'][-1])
+        ingested=client.post(api+'/operations/ingest',json=observation,headers=headers);ingested.raise_for_status()
+        assert ingested.json()['status']=='warming_up'
+        duplicate=client.post(api+'/operations/ingest',json=observation,headers=headers);duplicate.raise_for_status()
+        assert duplicate.json()['duplicate'] is True
+        with psycopg.connect(os.environ['DATABASE_URL']) as conn:
+            live_count=conn.execute("SELECT count(*) FROM live_measurements WHERE source_id='verification-observed'").fetchone()[0]
+            assert live_count==37
+        operational_receipt=dict(revised_replay_incidents=len(revised),idempotent_demo=True,hourly_ingestion=True,live_measurements=live_count)
     grafana_health=wait_http(grafana+'/api/health').json()
     dashboard=wait_http(grafana+'/api/dashboards/uid/water-leaks',auth).json()
     assert dashboard['dashboard']['uid']=='water-leaks'
@@ -52,7 +67,7 @@ def run():
     assert result['frames'][0]['data']['values'][0][0]==counts['alerts']
     receipt=dict(status='passed',extension_version=extension,counts=counts,replay_idempotent=True,
                  api_health=health,grafana_health=grafana_health,grafana_datasource_query=True,
-                 dashboard_uid='water-leaks',invalid_request_status=invalid.status_code)
+                 dashboard_uid='water-leaks',invalid_request_status=invalid.status_code,operations=operational_receipt)
     (ROOT/'results/deployment.json').write_text(json.dumps(receipt,indent=2)+'\n')
     print(json.dumps(receipt,indent=2))
 

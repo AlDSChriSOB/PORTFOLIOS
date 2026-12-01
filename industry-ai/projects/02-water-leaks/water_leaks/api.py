@@ -33,7 +33,9 @@ class ScoreRequest(BaseModel):
             raise ValueError('Expected a finite 24 by 37 matrix')
         return v
 
-app=FastAPI(title='Water Network Anomaly Research API',version='1.0.0')
+app=FastAPI(title='Water Network Detection and Operations API',version='2.0.0')
+from .operations import router as operations_router
+app.include_router(operations_router)
 
 @app.exception_handler(RequestValidationError)
 async def validation_error(request,exc):
@@ -106,6 +108,10 @@ def get_alerts(limit:int=100):
 def replay(limit:int=100):
     if not 1<=limit<=1000: raise HTTPException(422,'limit must be 1..1000')
     return json.loads((ROOT/'results/alerts.json').read_text())[-limit:]
+
+@app.get('/operations',response_class=HTMLResponse)
+def operations_page():
+    return (ROOT/'operations.html').read_text()
 
 @app.get('/',response_class=HTMLResponse)
 def index():

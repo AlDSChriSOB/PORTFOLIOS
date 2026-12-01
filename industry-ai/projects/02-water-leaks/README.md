@@ -1,8 +1,16 @@
-# 02. Water Distribution Network Leak & Pressure Anomaly Detector
+# 02. Water Distribution Network Leak & Pressure Anomaly Detector — application release
 
-Implemented research pipeline with executed benchmark results, a fitted PyTorch LSTM autoencoder, seasonal baseline, FastAPI scoring/replay, TimescaleDB ingestion and provisioned Grafana spatial triage. **Operational leak detection remains unvalidated.** Stack verification results are recorded by the dedicated GitHub Actions workflow, not inferred from configuration files.
+Implemented application with hourly ingestion, a topology-aware change detector, durable inspection queue, status/version checks, decision audit/export, TimescaleDB telemetry and Grafana spatial triage. The original fitted LSTM and seasonal baseline remain available for comparison. **Operational leak detection remains unvalidated.** Stack verification results are recorded by the dedicated GitHub Actions workflow, not inferred from configuration files.
 
-[Executed report](results/REPORT.md) · [Interactive summary](dashboard.html) · [Metrics](results/metrics.json) · [Workflow](../../../.github/workflows/water-leaks.yml)
+[Release report and revised comparison](results/revision/REPORT.md) · [Original executed report](results/REPORT.md) · [Interactive summary](dashboard.html) · [Metrics](results/metrics.json) · [Workflow](../../../.github/workflows/water-leaks.yml)
+
+## Use the completed application
+
+Start the Docker stack as described below and open **http://127.0.0.1:8000/operations**. Load the labelled historical demonstration, select a candidate, acknowledge/investigate it, record a resolution or false-alarm decision, and export the audited log. Repeated replay does not duplicate incidents or reset decisions. `/operations/ingest` accepts an ordered hourly observation; `/v2/model` documents its schema. Warm-up is reported explicitly. Observations must arrive chronologically; identical retries are idempotent and conflicting timestamps are rejected. Each source has separate state. New telemetry is mirrored to `live_measurements` when TimescaleDB is configured.
+
+Workflow state persists in the `water-ops` Docker volume. Set optional `OPERATOR_TOKEN` in `.env` to protect operator reads and changes; enter that value in the workspace's operator-key field. An empty token permits local demonstration access on the localhost-bound ports. Scores are anomaly scores, not calibrated probabilities or confirmed leaks. The stored schema is specific to the benchmark network; another utility requires its own calibration and verified schema.
+
+The v2 selection uses 2018 only; 2019 comparisons are retrospective because those results were inspected previously. Unmatched alerts decrease from 229 to 135; detection delay becomes worse. See the full report, uncertainty and independent-data audit rather than treating the change as a universal accuracy claim.
 
 ## Data and what the results mean
 
@@ -21,12 +29,16 @@ pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 python -m water_leaks.experiment
 python -m water_leaks.context_sources
+python -m water_leaks.revision
+python -m water_leaks.field_audit
+python build_revision_report.py
+python verify_revision.py
 python build_dashboard.py
 python -m pytest -q
 uvicorn water_leaks.api:app --host 127.0.0.1 --port 8000
 ```
 
-`http://127.0.0.1:8000/` serves the interactive summary; `/docs` provides the API schema. Offline reproduction uses included verified snapshots. To refresh the publisher snapshots, run `python -m water_leaks.experiment --ingest`. Source changes fail publisher MD5 checks, rather than silently changing the benchmark. `python -m water_leaks.context_sources --fetch --usgs` refreshes the real-context sources separately; network failures propagate and cannot substitute fabricated data.
+`http://127.0.0.1:8000/operations` serves the operator workspace; `/` preserves the original interactive summary; `/docs` provides the API schema. Offline reproduction uses included verified snapshots. To refresh the publisher snapshots, run `python -m water_leaks.experiment --ingest`. Source changes fail publisher MD5 checks, rather than silently changing the benchmark. `python -m water_leaks.context_sources --fetch --usgs` refreshes the real-context sources separately; network failures propagate and cannot substitute fabricated data.
 
 ```bash
 curl -H 'Content-Type: application/json' --data-binary @results/request.json http://127.0.0.1:8000/score
