@@ -1,0 +1,287 @@
+[
+  {
+    "id": 1,
+    "title": "Regional Smart Grid Load & Renewable Generation Forecaster",
+    "path": "projects/01-grid-load",
+    "status": "baseline evaluated; full scope incomplete",
+    "sources": [
+      "ENTSO-E",
+      "EIA",
+      "NESO",
+      "Open-Meteo"
+    ],
+    "data_contract": "Load MW and renewable MW are separate targets; carbon intensity is not load. Weather must use forecasts available at issuance.",
+    "evaluation": "Rolling chronological origins, seasonal naive, LightGBM and TFT; pinball loss, coverage, interval width and reserve shortfall.",
+    "deliverables": "Automated ingestion, DuckDB, forecast API, reserve simulator"
+  },
+  {
+    "id": 2,
+    "title": "Water Distribution Network Leak & Pressure Anomaly Detector",
+    "path": "projects/02-water-leaks",
+    "status": "specified; implementation pending",
+    "sources": [
+      "BattLeDIM",
+      "UCI Water Treatment",
+      "USGS NWIS"
+    ],
+    "data_contract": "Water quality and river gauge data cannot supply labelled distribution-network leaks; preserve sensor topology and units.",
+    "evaluation": "Hold out leak events and time blocks; event precision/recall, detection delay and spatial localisation error.",
+    "deliverables": "LSTM autoencoder, TimescaleDB, FastAPI and spatial Grafana alerts"
+  },
+  {
+    "id": 3,
+    "title": "Smart Meter Non-Technical Loss & Meter Fault Classifier",
+    "path": "projects/03-meter-loss",
+    "status": "specified; implementation pending",
+    "sources": [
+      "SGCC",
+      "London household meters",
+      "Irish CER"
+    ],
+    "data_contract": "Consumption does not establish theft; London/CER data do not automatically provide theft labels. Access and reuse terms need verification.",
+    "evaluation": "Customer-disjoint and chronological evaluation; PR-AUC, calibration and precision at inspection budget.",
+    "deliverables": "Polars feature extraction, XGBoost, SHAP, MLflow and ranked inspection orders"
+  },
+  {
+    "id": 4,
+    "title": "Emergency Response & Ambulance Dispatch Demand Forecaster",
+    "path": "projects/04-emergency-dispatch",
+    "status": "specified; implementation pending",
+    "sources": [
+      "NYC EMS",
+      "Seattle Fire 911",
+      "London Datastore",
+      "NOAA"
+    ],
+    "data_contract": "Incident demand, dispatch and arrival times are distinct; suppress sensitive location details.",
+    "evaluation": "Spatial/temporal holdouts; count deviance, forecast coverage; paired simulator seeds for response-time comparisons.",
+    "deliverables": "H3 demand model, SimPy relocation experiments and Streamlit"
+  },
+  {
+    "id": 5,
+    "title": "Municipal Waste Collection Route & Fill-Level Optimizer",
+    "path": "projects/05-waste-routes",
+    "status": "specified; implementation pending",
+    "sources": [
+      "Smartbin telemetry",
+      "NYC DSNY",
+      "Melbourne",
+      "OpenStreetMap/OSRM"
+    ],
+    "data_contract": "Monthly tonnage cannot label individual bin fill levels; road routing requires vehicle/access constraints.",
+    "evaluation": "Hold out bins and dates; fill MAE, overflow rate, distance and capacity violations against fixed routes.",
+    "deliverables": "Fill predictor, OR-Tools VRP, FastAPI, Folium and dispatch manifests"
+  },
+  {
+    "id": 6,
+    "title": "Public Transit Delay Propagation & Passenger Crowding Predictor",
+    "path": "projects/06-transit-delays",
+    "status": "specified; implementation pending",
+    "sources": [
+      "Mobility Database GTFS-RT",
+      "gtfsrt.io",
+      "TfL"
+    ],
+    "data_contract": "Vehicle location and trip updates do not necessarily contain passenger counts; crowding requires occupancy observations.",
+    "evaluation": "Forward service-day splits; delay MAE, propagation PR-AUC and arrival interval coverage.",
+    "deliverables": "Kafka ingestion, CatBoost, Redis and arrival-confidence API"
+  },
+  {
+    "id": 7,
+    "title": "Industrial Predictive Maintenance & RUL Engine",
+    "path": "projects/07-predictive-maintenance",
+    "status": "specified; implementation pending",
+    "sources": [
+      "SCANIA Component X",
+      "NASA C-MAPSS",
+      "Azure predictive maintenance"
+    ],
+    "data_contract": "Distinguish real fleets from simulated C-MAPSS and synthetic Azure records; avoid future maintenance leakage.",
+    "evaluation": "Engine/fleet-disjoint splits; censoring-aware survival metrics, RUL MAE and interval coverage.",
+    "deliverables": "Signal features, CNN/survival models, InfluxDB and maintenance tickets"
+  },
+  {
+    "id": 8,
+    "title": "Production Line Automated Visual Defect Detection",
+    "path": "projects/08-visual-defects",
+    "status": "specified; implementation pending",
+    "sources": [
+      "MVTec AD",
+      "NEU",
+      "Severstal"
+    ],
+    "data_contract": "Category-level image labels and pixel masks are different supervision; disclose augmentation as synthetic.",
+    "evaluation": "Product-disjoint evaluation; pixel/image AUROC, localisation metrics and measured device-specific FP32/INT8 latency.",
+    "deliverables": "YOLO, augmentation, ONNX/TensorRT benchmark and inspection UI"
+  },
+  {
+    "id": 9,
+    "title": "Manufacturing Yield Optimization & Golden-Batch Parameter Tuner",
+    "path": "projects/09-manufacturing-yield",
+    "status": "specified; implementation pending",
+    "sources": [
+      "UCI SECOM",
+      "continuous-flow manufacturing",
+      "Tennessee Eastman"
+    ],
+    "data_contract": "Observational feature importance does not identify causal setpoint changes; constrain recommendations to observed feasible support.",
+    "evaluation": "Temporal batch holdout; PR-AUC, yield calibration and simulator-validated constraints.",
+    "deliverables": "LightGBM, Optuna/BoTorch, SHAP and setpoint dashboard"
+  },
+  {
+    "id": 10,
+    "title": "Supply Chain Lead-Time Risk & OTIF Forecaster",
+    "path": "projects/10-supply-chain",
+    "status": "specified; implementation pending",
+    "sources": [
+      "DataCo",
+      "BTS freight",
+      "UN Comtrade",
+      "World Bank LPI"
+    ],
+    "data_contract": "Remove post-shipment delay/status fields; late-delivery labels do not establish in-full performance.",
+    "evaluation": "Time and supplier holdouts; PR-AUC, Brier score, lead-time error and reorder service levels.",
+    "deliverables": "DVC, XGBoost, PostgreSQL, FastAPI and automated alerts"
+  },
+  {
+    "id": 11,
+    "title": "Multi-Horizon Retail Demand & Inventory Replenishment",
+    "path": "projects/11-retail-demand",
+    "status": "specified; implementation pending",
+    "sources": [
+      "M5",
+      "Favorita",
+      "H&M"
+    ],
+    "data_contract": "Kaggle terms/access must be checked; H&M transactions do not establish lost sales or stock availability.",
+    "evaluation": "Rolling origins; seasonal baselines, hierarchical scaled error, pinball loss and stockout/holding-cost simulation.",
+    "deliverables": "LightGBM, Prophet, MLflow, REST quantiles and stockout app"
+  },
+  {
+    "id": 12,
+    "title": "Customer Churn Prediction with Causal Uplift Modeling",
+    "path": "projects/12-churn-uplift",
+    "status": "specified; implementation pending",
+    "sources": [
+      "Criteo uplift",
+      "Hillstrom",
+      "Telco churn"
+    ],
+    "data_contract": "Randomised conversion uplift is not churn uplift; Telco lacks randomised treatment labels. Do not invent RFM fields.",
+    "evaluation": "Separate churn and treatment-effect tasks; held-out AUUC/Qini with uncertainty and propensity-aware policy value.",
+    "deliverables": "Churn risk model, uplift policy scoring and CRM webhook simulator"
+  },
+  {
+    "id": 13,
+    "title": "Credit Default Risk & Expected Loss Scorecard",
+    "path": "projects/13-credit-risk",
+    "status": "specified; implementation pending",
+    "sources": [
+      "Home Credit",
+      "LendingClub",
+      "Freddie Mac"
+    ],
+    "data_contract": "PD alone cannot establish LGD or EAD; define outcome horizon, recovery fields and censoring.",
+    "evaluation": "Out-of-time vintages; PR-AUC, calibration, Brier score, LGD error and expected-loss validation.",
+    "deliverables": "Calibrated scoring API, drift monitoring and retraining workflow"
+  },
+  {
+    "id": 14,
+    "title": "Real-Time Transaction Fraud Detection",
+    "path": "projects/14-fraud-streaming",
+    "status": "specified; implementation pending",
+    "sources": [
+      "IEEE-CIS",
+      "PaySim",
+      "Elliptic"
+    ],
+    "data_contract": "PaySim is synthetic; graph/time leakage and delayed fraud labels require explicit controls.",
+    "evaluation": "Forward event-time splits; precision at review budget, PR-AUC, throughput and p95/p99 latency.",
+    "deliverables": "Kafka replay, stateful aggregation, scoring and Grafana"
+  },
+  {
+    "id": 15,
+    "title": "Multi-Asset Volatility Forecasting & VaR Monitor",
+    "path": "projects/15-volatility-var",
+    "status": "specified; implementation pending",
+    "sources": [
+      "Yahoo Finance",
+      "FRED",
+      "Alpha Vantage/Polygon"
+    ],
+    "data_contract": "Handle adjusted prices, trading calendars, corporate actions, macro release vintages and provider terms.",
+    "evaluation": "Rolling GARCH vs sequence models; QLIKE, quantile loss, VaR exceedance and independence tests.",
+    "deliverables": "Scheduled ingestion, DuckDB, stress tests and Streamlit"
+  },
+  {
+    "id": 16,
+    "title": "Limit Order Book Imbalance & Price Direction Engine",
+    "path": "projects/16-order-book",
+    "status": "specified; implementation pending",
+    "sources": [
+      "FI-2010",
+      "LOBSTER samples",
+      "Binance/Coinbase"
+    ],
+    "data_contract": "Snapshots require sequence-aware reconstruction; microsecond inference must be measured on named hardware, excluding neither hidden work nor preprocessing.",
+    "evaluation": "Day-disjoint chronological splits; macro-F1, calibration, fee-aware paper simulation and latency percentiles.",
+    "deliverables": "Order-flow features, LightGBM/PyTorch, ONNX and FastAPI"
+  },
+  {
+    "id": 17,
+    "title": "Hybrid RAG & Citation-Grounded Technical Assistant",
+    "path": "projects/17-regulatory-rag",
+    "status": "specified; implementation pending",
+    "sources": [
+      "SEC EDGAR",
+      "legislation.gov.uk",
+      "Ofgem/EPA"
+    ],
+    "data_contract": "Respect EDGAR identity/rate requirements; version regulations; evaluate citations against retrieved passages.",
+    "evaluation": "Frozen question set; retrieval recall, grounded answer/citation accuracy, abstention and RAGAS with judge/version disclosure.",
+    "deliverables": "Hybrid retrieval, reranker, Qdrant/pgvector and CI evaluation"
+  },
+  {
+    "id": 18,
+    "title": "Contract, Invoice & Regulatory Filing Extractor",
+    "path": "projects/18-document-extraction",
+    "status": "specified; implementation pending",
+    "sources": [
+      "CUAD",
+      "SROIE/CORD",
+      "DocLayNet"
+    ],
+    "data_contract": "Contracts, receipts and layout labels require distinct schemas and task-specific evaluation; check reuse rights.",
+    "evaluation": "Document/template-disjoint splits; field exact match/F1, schema failure and human-review coverage-risk curves.",
+    "deliverables": "Layout parser, fine-tuned SLM, Pydantic validation and confidence routing"
+  },
+  {
+    "id": 19,
+    "title": "Environmental & Industrial Bioacoustic Classifier",
+    "path": "projects/19-bioacoustics",
+    "status": "specified; implementation pending",
+    "sources": [
+      "Xeno-canto",
+      "BirdCLEF",
+      "UrbanSound8K",
+      "MIMII"
+    ],
+    "data_contract": "Species, urban events and machine faults are distinct label spaces; recordings from one source must not cross splits.",
+    "evaluation": "Recording/site-disjoint folds; macro-F1, PR-AUC and noise robustness with confidence intervals.",
+    "deliverables": "Mel features, AST, SpecAugment, Gradio and Docker"
+  },
+  {
+    "id": 20,
+    "title": "Hospital Readmission & Bed Capacity Forecaster",
+    "path": "projects/20-hospital-capacity",
+    "status": "specified; implementation pending",
+    "sources": [
+      "MIMIC-IV",
+      "UCI Diabetes",
+      "NHS England A&E"
+    ],
+    "data_contract": "MIMIC-IV requires credentialing/training/DUA; public UCI offers an initial route. NHS aggregates cannot label patient readmissions.",
+    "evaluation": "Patient-disjoint temporal validation; calibration, PR-AUC, subgroup uncertainty and queue occupancy/wait-time validation.",
+    "deliverables": "Calibrated XGBoost, SHAP, SimPy, FastAPI and Streamlit"
+  }
+]
