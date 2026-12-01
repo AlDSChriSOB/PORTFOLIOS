@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "parity_cases": 84,
+  "max_absolute_difference_mw": 0,
+  "invalid_request_checks": 6,
+  "transport": "Worker Fetch API evaluated in Node, plus separate Python HTTP service test"
+}

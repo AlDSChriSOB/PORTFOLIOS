@@ -55,3 +55,17 @@ The Dockerfile packages inference only, uses a non-root user and installs the Li
 Electricity data: **Energy-Charts.info, Fraunhofer ISE**, [API documentation and CC BY 4.0 terms](https://api.energy-charts.info/). Weather data: **Open-Meteo**, [CC BY 4.0 attribution and API terms](https://open-meteo.com/en/terms). Preserve provider attribution and source provenance when reusing the snapshots. Provider licences govern data independently of the code.
 
 Outstanding for the entire original Project 01: subnational regional load, wider geographical/year-round and prospective validation, direct credentialed ENTSO-E/EIA adapters, an electricity as-of publication ledger, operationally constrained dispatch validation and public hosting. No live grid dispatch, production readiness or demonstrated real-world reserve savings are claimed.
+
+## Final research release
+
+[Live demonstration](https://christian-grid-intelligence.fastcocoa39.chatgpt.site) (owner-private) · [Final case study](CASE_STUDY.md).
+
+The finishing pass adds a full year of input data, seven monthly rolling folds, residual load modelling, seven-day block-bootstrap uncertainty, a separate annual German TFT holdout, a capacity/ramp/reserve-constrained simulator with 27 sensitivity scenarios, and deployed inference/dashboard. See `annual/` for all data, fitted final-fold models and results. Nineteen Python tests and 84 Python/edge prediction-parity cases pass.
+
+To serve the final rolling-fold registry with Python:
+
+```bash
+GRID_ARTIFACT_DIR=annual/serving uvicorn grid_forecast.api:app --host 127.0.0.1 --port 8000
+```
+
+This is a bounded research release. UK subnational measurements remain blocked by provider access errors; historical electricity revision availability and prospective operating performance remain unverified. No real reserve savings are claimed.

@@ -1,0 +1,5 @@
+{
+  "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=52.52%2C53.55&longitude=13.405%2C9.993&start_date=2025-11-01&end_date=2026-10-31&hourly=temperature_2m_previous_day2%2Cwind_speed_10m_previous_day2%2Cshortwave_radiation_previous_day2&timezone=UTC",
+  "retrieved_at": "2026-12-01T16:58:13.171023+00:00",
+  "sha256_uncompressed": "5b7731d6b17031fd1346f3b8a7e17d273b6e55d34cead2c74d3f045f8e9cb078"
+}

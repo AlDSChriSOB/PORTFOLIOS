@@ -3,7 +3,7 @@
     "id": 1,
     "title": "Regional Smart Grid Load & Renewable Generation Forecaster",
     "path": "projects/01-grid-load",
-    "status": "weather/regional/renewable models and API evaluated; wider original scope incomplete",
+    "status": "research release deployed; UK subnational and production-validation gaps remain",
     "sources": [
       "ENTSO-E",
       "EIA",

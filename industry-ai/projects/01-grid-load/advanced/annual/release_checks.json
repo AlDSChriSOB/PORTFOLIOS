@@ -1,0 +1,10 @@
+{
+  "python_integration_tests": 19,
+  "python_status": "passed",
+  "edge_parity_cases": 84,
+  "edge_max_absolute_difference_mw": 0,
+  "edge_invalid_request_checks": 6,
+  "edge_status": "passed",
+  "deployment_status": "succeeded",
+  "research_release": "delivered with documented UK subnational and production-validation gaps"
+}

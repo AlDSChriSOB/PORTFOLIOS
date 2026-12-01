@@ -80,9 +80,9 @@ def tft_fit_predict(df,masks,root,epochs):
        'interpretation':'Direct 24-hour-ahead prediction; no future actual target is supplied to the encoder or decoder.'}
 
 
-def run(root,offline=False,epochs=15):
+def run(root,offline=False,epochs=15,start='2026-09-01',end='2026-11-30'):
     root=Path(root);out=root/'results';art=root/'artifacts';out.mkdir(exist_ok=True);art.mkdir(exist_ok=True)
-    df=panel(root/'data',offline=offline);df.to_csv(out/'panel.csv',index=False)
+    df=panel(root/'data',start=start,end=end,offline=offline);df.to_csv(out/'panel.csv',index=False)
     import duckdb
     db=duckdb.connect(str(out/'grid.duckdb'));db.register('frame',df);db.execute('CREATE OR REPLACE TABLE grid_hourly AS SELECT * FROM frame');db.close()
     masks,splits=split_panel(df);all_preds={};metadata={'splits':splits,'tuning':{},'training_seconds':{}}

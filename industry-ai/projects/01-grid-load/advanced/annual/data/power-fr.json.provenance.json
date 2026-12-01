@@ -1,0 +1,5 @@
+{
+  "url": "https://api.energy-charts.info/public_power?country=fr&start=2025-11-01&end=2026-10-31",
+  "retrieved_at": "2026-12-01T16:58:21.659892+00:00",
+  "sha256_uncompressed": "8a3a2596e76d9f91ae9c55247cd67748756e473e0c33457d318ea1b36676acfd"
+}

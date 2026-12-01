@@ -29,3 +29,7 @@ Elexon documentation: https://developer.data.elexon.co.uk/ ; source: https://dat
 ## Weather, regional and renewable extension
 
 The [advanced implementation](advanced/README.md) now includes an executed Germany/France load and wind/solar benchmark with archived 48-hour-lead weather, LightGBM weather ablation, a trained Temporal Fusion Transformer, calibrated intervals and a tested FastAPI inference service. See the [generated comparison report](advanced/results/REPORT.md). Country-level grids are distinct from subnational UK regions. The original full project remains incomplete pending broader validation and operational dispatch/deployment work.
+
+## Delivered research release
+
+The [case study](advanced/CASE_STUDY.md) now reports annual inputs, rolling evaluations, uncertainty, constrained dispatch sensitivity, deployed scoring and its limitations. [Open the owner-private demonstration](https://christian-grid-intelligence.fastcocoa39.chatgpt.site). The broader UK subnational and production-operating requirements are still unresolved.

@@ -59,7 +59,7 @@ class ForecastResponse(StrictModel):
     origin:AwareDatetime
     target_time:AwareDatetime
     unit:Literal['MW']='MW'
-    model:Literal['lightgbm_weather']='lightgbm_weather'
+    model:str='lightgbm_weather'
     p05:Nonnegative
     p50:Nonnegative
     p95:Nonnegative
@@ -85,8 +85,9 @@ class Bundle:
             'temperature':req.weather.temperature,'wind_speed':req.weather.wind_speed,'radiation':req.weather.radiation}
         frame=pd.DataFrame([values])[self.config['series'][s]['features']]
         pred=np.sort([float(m.predict(frame,num_threads=1)[0]) for m in self.models[s]])
+        if self.config['series'][s].get('mode')=='residual':pred+=req.lag168.value
         correction=self.config['correction'][s];low=max(0,pred[0]-correction);mid=max(0,pred[1]);high=max(mid,pred[2]+correction)
-        return ForecastResponse(region=req.region,target=req.target,origin=req.origin,target_time=req.target_time,p05=low,p50=mid,p95=high,
+        return ForecastResponse(region=req.region,target=req.target,origin=req.origin,target_time=req.target_time,p05=low,p50=mid,p95=high,model=self.config['series'][s].get('selected','lightgbm_weather'),
             trained_through=self.config['trained_through'],calibrated_through=self.config['calibrated_through'])
 
 

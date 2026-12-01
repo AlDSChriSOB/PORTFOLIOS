@@ -1,0 +1,38 @@
+[
+  {
+    "series": "de_load",
+    "contrast": "validation_selected minus weekly_seasonal MAE",
+    "difference_mw": -104.80272961483001,
+    "ci025": -241.93044710210089,
+    "ci975": 28.22592018204758,
+    "block_days": 7,
+    "test_days": 214
+  },
+  {
+    "series": "de_wind_solar",
+    "contrast": "validation_selected minus weekly_seasonal MAE",
+    "difference_mw": -3850.489717553745,
+    "ci025": -4889.093988170149,
+    "ci975": -2207.6257418203727,
+    "block_days": 7,
+    "test_days": 214
+  },
+  {
+    "series": "fr_load",
+    "contrast": "validation_selected minus weekly_seasonal MAE",
+    "difference_mw": -257.6579131028206,
+    "ci025": -678.1882159299588,
+    "ci975": 165.5783833250778,
+    "block_days": 7,
+    "test_days": 214
+  },
+  {
+    "series": "fr_wind_solar",
+    "contrast": "validation_selected minus weekly_seasonal MAE",
+    "difference_mw": -743.1592713735718,
+    "ci025": -1079.1762537497266,
+    "ci975": -322.2955049037822,
+    "block_days": 7,
+    "test_days": 214
+  }
+]

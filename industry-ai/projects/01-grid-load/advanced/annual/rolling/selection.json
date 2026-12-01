@@ -1,0 +1,1038 @@
+[
+  {
+    "fold": "2026-04-01T00:00:00+00:00",
+    "series": "de_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2716.655617559524,
+      "lightgbm_level": 2471.196938198951,
+      "lightgbm_residual": 2892.254534033075
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2528.9964037829254,
+          7
+        ],
+        [
+          2665.069210739791,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2892.254534033075,
+          7
+        ],
+        [
+          2942.6481284377273,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-01-28T23:00:00+00:00",
+    "validation_end": "2026-02-27T23:00:00+00:00",
+    "calibration_end": "2026-03-29T23:00:00+00:00",
+    "test_start": "2026-04-01T00:00:00+00:00",
+    "test_end": "2026-04-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-04-01T00:00:00+00:00",
+    "series": "de_wind_solar",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 11076.84802827381,
+      "lightgbm_level": 7188.037829746632,
+      "lightgbm_residual": 7577.428323044784
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          7322.011434490983,
+          7
+        ],
+        [
+          7204.710295536526,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          7699.393716448722,
+          7
+        ],
+        [
+          7581.015228310298,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-01-28T23:00:00+00:00",
+    "validation_end": "2026-02-27T23:00:00+00:00",
+    "calibration_end": "2026-03-29T23:00:00+00:00",
+    "test_start": "2026-04-01T00:00:00+00:00",
+    "test_end": "2026-04-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-04-01T00:00:00+00:00",
+    "series": "fr_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 5178.434672619047,
+      "lightgbm_level": 1836.876229658235,
+      "lightgbm_residual": 2423.8987793582965
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2007.8383947320985,
+          7
+        ],
+        [
+          1836.464736850046,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2694.9675934367947,
+          7
+        ],
+        [
+          2422.8148274139717,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-01-28T23:00:00+00:00",
+    "validation_end": "2026-02-27T23:00:00+00:00",
+    "calibration_end": "2026-03-29T23:00:00+00:00",
+    "test_start": "2026-04-01T00:00:00+00:00",
+    "test_end": "2026-04-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-04-01T00:00:00+00:00",
+    "series": "fr_wind_solar",
+    "selected": "lightgbm_residual",
+    "validation_mae_mw": {
+      "weekly_seasonal": 4556.120349702381,
+      "lightgbm_level": 2859.6199878813236,
+      "lightgbm_residual": 2782.918124730521
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2860.1133042263964,
+          7
+        ],
+        [
+          2902.4687422155994,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2782.4774291390604,
+          7
+        ],
+        [
+          2850.7101749795447,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-01-28T23:00:00+00:00",
+    "validation_end": "2026-02-27T23:00:00+00:00",
+    "calibration_end": "2026-03-29T23:00:00+00:00",
+    "test_start": "2026-04-01T00:00:00+00:00",
+    "test_end": "2026-04-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-05-01T00:00:00+00:00",
+    "series": "de_load",
+    "selected": "lightgbm_residual",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2917.4066592261906,
+      "lightgbm_level": 2391.1854508066353,
+      "lightgbm_residual": 2382.861965776207
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2473.4767863188163,
+          7
+        ],
+        [
+          2390.8088975625114,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2559.435405167976,
+          7
+        ],
+        [
+          2382.861965776207,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-02-27T23:00:00+00:00",
+    "validation_end": "2026-03-29T23:00:00+00:00",
+    "calibration_end": "2026-04-28T23:00:00+00:00",
+    "test_start": "2026-05-01T00:00:00+00:00",
+    "test_end": "2026-05-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-05-01T00:00:00+00:00",
+    "series": "de_wind_solar",
+    "selected": "lightgbm_residual",
+    "validation_mae_mw": {
+      "weekly_seasonal": 13850.958891369048,
+      "lightgbm_level": 7809.854928963752,
+      "lightgbm_residual": 7262.604946211039
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          7807.694408452367,
+          7
+        ],
+        [
+          8011.357071206902,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          7247.881881485852,
+          7
+        ],
+        [
+          7269.704564016802,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-02-27T23:00:00+00:00",
+    "validation_end": "2026-03-29T23:00:00+00:00",
+    "calibration_end": "2026-04-28T23:00:00+00:00",
+    "test_start": "2026-05-01T00:00:00+00:00",
+    "test_end": "2026-05-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-05-01T00:00:00+00:00",
+    "series": "fr_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 3672.256324404762,
+      "lightgbm_level": 2024.4620302441685,
+      "lightgbm_residual": 2128.286231448004
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2024.270528408743,
+          7
+        ],
+        [
+          2079.6763216476734,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2225.604326254438,
+          7
+        ],
+        [
+          2149.380885577523,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-02-27T23:00:00+00:00",
+    "validation_end": "2026-03-29T23:00:00+00:00",
+    "calibration_end": "2026-04-28T23:00:00+00:00",
+    "test_start": "2026-05-01T00:00:00+00:00",
+    "test_end": "2026-05-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-05-01T00:00:00+00:00",
+    "series": "fr_wind_solar",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 4251.2406994047615,
+      "lightgbm_level": 2810.043901979042,
+      "lightgbm_residual": 2872.3819281718847
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2825.5893491017814,
+          7
+        ],
+        [
+          2810.3399155139623,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2971.634753294792,
+          7
+        ],
+        [
+          2871.964358981832,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-02-27T23:00:00+00:00",
+    "validation_end": "2026-03-29T23:00:00+00:00",
+    "calibration_end": "2026-04-28T23:00:00+00:00",
+    "test_start": "2026-05-01T00:00:00+00:00",
+    "test_end": "2026-05-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-06-01T00:00:00+00:00",
+    "series": "de_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 4110.452678571429,
+      "lightgbm_level": 3500.5639163424967,
+      "lightgbm_residual": 3624.275143295173
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          3500.5639163424967,
+          7
+        ],
+        [
+          3514.4326650464072,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          3672.790127111758,
+          7
+        ],
+        [
+          3624.9120367336554,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-03-30T23:00:00+00:00",
+    "validation_end": "2026-04-29T23:00:00+00:00",
+    "calibration_end": "2026-05-29T23:00:00+00:00",
+    "test_start": "2026-06-01T00:00:00+00:00",
+    "test_end": "2026-06-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-06-01T00:00:00+00:00",
+    "series": "de_wind_solar",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 13467.888430059522,
+      "lightgbm_level": 7593.1811335240245,
+      "lightgbm_residual": 8070.1565031896935
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          7678.238663659098,
+          7
+        ],
+        [
+          7592.380375106983,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          8166.968073820116,
+          7
+        ],
+        [
+          8091.897295629933,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-03-30T23:00:00+00:00",
+    "validation_end": "2026-04-29T23:00:00+00:00",
+    "calibration_end": "2026-05-29T23:00:00+00:00",
+    "test_start": "2026-06-01T00:00:00+00:00",
+    "test_end": "2026-06-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-06-01T00:00:00+00:00",
+    "series": "fr_load",
+    "selected": "lightgbm_residual",
+    "validation_mae_mw": {
+      "weekly_seasonal": 4616.077790178572,
+      "lightgbm_level": 3305.7145525121573,
+      "lightgbm_residual": 3151.4006722426234
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          3611.2742263910436,
+          7
+        ],
+        [
+          3306.323196244049,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          3321.9668999769,
+          7
+        ],
+        [
+          3150.3617444503084,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-03-30T23:00:00+00:00",
+    "validation_end": "2026-04-29T23:00:00+00:00",
+    "calibration_end": "2026-05-29T23:00:00+00:00",
+    "test_start": "2026-06-01T00:00:00+00:00",
+    "test_end": "2026-06-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-06-01T00:00:00+00:00",
+    "series": "fr_wind_solar",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 3664.9021577380954,
+      "lightgbm_level": 2522.6260487955087,
+      "lightgbm_residual": 2757.723781202237
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2523.2409365842127,
+          7
+        ],
+        [
+          2573.6782879317348,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2773.957188239181,
+          7
+        ],
+        [
+          2774.173583006135,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-03-30T23:00:00+00:00",
+    "validation_end": "2026-04-29T23:00:00+00:00",
+    "calibration_end": "2026-05-29T23:00:00+00:00",
+    "test_start": "2026-06-01T00:00:00+00:00",
+    "test_end": "2026-06-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-07-01T00:00:00+00:00",
+    "series": "de_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 3472.3456845238093,
+      "lightgbm_level": 2475.8504468876476,
+      "lightgbm_residual": 2581.6221996534127
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2909.8080766354115,
+          7
+        ],
+        [
+          2476.2329100224515,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          3066.769782996784,
+          7
+        ],
+        [
+          2580.9788731781987,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-04-29T23:00:00+00:00",
+    "validation_end": "2026-05-29T23:00:00+00:00",
+    "calibration_end": "2026-06-28T23:00:00+00:00",
+    "test_start": "2026-07-01T00:00:00+00:00",
+    "test_end": "2026-07-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-07-01T00:00:00+00:00",
+    "series": "de_wind_solar",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 8403.425037202382,
+      "lightgbm_level": 5595.586669814446,
+      "lightgbm_residual": 5959.743873187193
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          5600.318193472265,
+          7
+        ],
+        [
+          5698.0187656193,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          6540.679336739254,
+          7
+        ],
+        [
+          6000.392486617932,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-04-29T23:00:00+00:00",
+    "validation_end": "2026-05-29T23:00:00+00:00",
+    "calibration_end": "2026-06-28T23:00:00+00:00",
+    "test_start": "2026-07-01T00:00:00+00:00",
+    "test_end": "2026-07-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-07-01T00:00:00+00:00",
+    "series": "fr_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2203.6072172619047,
+      "lightgbm_level": 1984.6506617932623,
+      "lightgbm_residual": 2107.8576099398397
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2243.3564405123157,
+          7
+        ],
+        [
+          1996.203715788328,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2276.905344384506,
+          7
+        ],
+        [
+          2107.5690105527465,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-04-29T23:00:00+00:00",
+    "validation_end": "2026-05-29T23:00:00+00:00",
+    "calibration_end": "2026-06-28T23:00:00+00:00",
+    "test_start": "2026-07-01T00:00:00+00:00",
+    "test_end": "2026-07-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-07-01T00:00:00+00:00",
+    "series": "fr_wind_solar",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 3211.2844494047627,
+      "lightgbm_level": 2182.7315586728455,
+      "lightgbm_residual": 2287.073966833086
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2237.555599963701,
+          7
+        ],
+        [
+          2201.572703043527,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2361.7845408467538,
+          7
+        ],
+        [
+          2361.478276148381,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-04-29T23:00:00+00:00",
+    "validation_end": "2026-05-29T23:00:00+00:00",
+    "calibration_end": "2026-06-28T23:00:00+00:00",
+    "test_start": "2026-07-01T00:00:00+00:00",
+    "test_end": "2026-07-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-08-01T00:00:00+00:00",
+    "series": "de_load",
+    "selected": "lightgbm_residual",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2029.151450892857,
+      "lightgbm_level": 2039.432716458019,
+      "lightgbm_residual": 1979.8216243467593
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2049.5058520851708,
+          7
+        ],
+        [
+          2039.8045968998513,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          1979.3361874472544,
+          7
+        ],
+        [
+          2029.001909719042,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-05-30T23:00:00+00:00",
+    "validation_end": "2026-06-29T23:00:00+00:00",
+    "calibration_end": "2026-07-29T23:00:00+00:00",
+    "test_start": "2026-08-01T00:00:00+00:00",
+    "test_end": "2026-08-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-08-01T00:00:00+00:00",
+    "series": "de_wind_solar",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 9492.072767857144,
+      "lightgbm_level": 5289.02290351815,
+      "lightgbm_residual": 5384.359405318783
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          5289.02290351815,
+          7
+        ],
+        [
+          5328.771218591803,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          5390.512024639083,
+          7
+        ],
+        [
+          5476.127940358662,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-05-30T23:00:00+00:00",
+    "validation_end": "2026-06-29T23:00:00+00:00",
+    "calibration_end": "2026-07-29T23:00:00+00:00",
+    "test_start": "2026-08-01T00:00:00+00:00",
+    "test_end": "2026-08-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-08-01T00:00:00+00:00",
+    "series": "fr_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2705.6234747023814,
+      "lightgbm_level": 1825.4933713467824,
+      "lightgbm_residual": 1948.0075627996096
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          1984.0290030677297,
+          7
+        ],
+        [
+          1821.1574682166088,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2470.6710559805715,
+          7
+        ],
+        [
+          1947.6615150028638,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-05-30T23:00:00+00:00",
+    "validation_end": "2026-06-29T23:00:00+00:00",
+    "calibration_end": "2026-07-29T23:00:00+00:00",
+    "test_start": "2026-08-01T00:00:00+00:00",
+    "test_end": "2026-08-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-08-01T00:00:00+00:00",
+    "series": "fr_wind_solar",
+    "selected": "lightgbm_residual",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2877.9351190476195,
+      "lightgbm_level": 2200.0297612347176,
+      "lightgbm_residual": 2152.300437110398
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2223.5914481883065,
+          7
+        ],
+        [
+          2202.7691542309517,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2220.7767612968155,
+          7
+        ],
+        [
+          2152.533674508751,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-05-30T23:00:00+00:00",
+    "validation_end": "2026-06-29T23:00:00+00:00",
+    "calibration_end": "2026-07-29T23:00:00+00:00",
+    "test_start": "2026-08-01T00:00:00+00:00",
+    "test_end": "2026-08-31T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-09-01T00:00:00+00:00",
+    "series": "de_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 1735.0226190476187,
+      "lightgbm_level": 1455.746873652118,
+      "lightgbm_residual": 1533.7802089142697
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          1455.746873652118,
+          7
+        ],
+        [
+          1456.2166324737166,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          1533.7802089142697,
+          7
+        ],
+        [
+          1559.190516474791,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-06-30T23:00:00+00:00",
+    "validation_end": "2026-07-30T23:00:00+00:00",
+    "calibration_end": "2026-08-29T23:00:00+00:00",
+    "test_start": "2026-09-01T00:00:00+00:00",
+    "test_end": "2026-09-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-09-01T00:00:00+00:00",
+    "series": "de_wind_solar",
+    "selected": "lightgbm_residual",
+    "validation_mae_mw": {
+      "weekly_seasonal": 9327.837202380952,
+      "lightgbm_level": 5168.923352074014,
+      "lightgbm_residual": 5060.707604631059
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          5168.947326156784,
+          7
+        ],
+        [
+          5190.725850599304,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          5276.077025425787,
+          7
+        ],
+        [
+          5060.707604631059,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-06-30T23:00:00+00:00",
+    "validation_end": "2026-07-30T23:00:00+00:00",
+    "calibration_end": "2026-08-29T23:00:00+00:00",
+    "test_start": "2026-09-01T00:00:00+00:00",
+    "test_end": "2026-09-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-09-01T00:00:00+00:00",
+    "series": "fr_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2457.4230282738095,
+      "lightgbm_level": 1407.6116489730648,
+      "lightgbm_residual": 1716.3787723781743
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          1616.8326796903684,
+          7
+        ],
+        [
+          1406.9508320173613,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          1800.0141425704946,
+          7
+        ],
+        [
+          1716.4008250238826,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-06-30T23:00:00+00:00",
+    "validation_end": "2026-07-30T23:00:00+00:00",
+    "calibration_end": "2026-08-29T23:00:00+00:00",
+    "test_start": "2026-09-01T00:00:00+00:00",
+    "test_end": "2026-09-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-09-01T00:00:00+00:00",
+    "series": "fr_wind_solar",
+    "selected": "lightgbm_residual",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2778.831882440477,
+      "lightgbm_level": 2120.422742591856,
+      "lightgbm_residual": 2115.2844025132167
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2140.319169885619,
+          7
+        ],
+        [
+          2121.8439276623967,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2139.3919017956496,
+          7
+        ],
+        [
+          2115.2844025132167,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-06-30T23:00:00+00:00",
+    "validation_end": "2026-07-30T23:00:00+00:00",
+    "calibration_end": "2026-08-29T23:00:00+00:00",
+    "test_start": "2026-09-01T00:00:00+00:00",
+    "test_end": "2026-09-30T23:00:00+00:00"
+  },
+  {
+    "fold": "2026-10-01T00:00:00+00:00",
+    "series": "de_load",
+    "selected": "lightgbm_residual",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2428.350669642857,
+      "lightgbm_level": 2196.412628562869,
+      "lightgbm_residual": 2144.924302458469
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          2231.8019057637202,
+          7
+        ],
+        [
+          2196.412628562869,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          2184.7984969641557,
+          7
+        ],
+        [
+          2145.0416060508846,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-07-30T23:00:00+00:00",
+    "validation_end": "2026-08-29T23:00:00+00:00",
+    "calibration_end": "2026-09-28T23:00:00+00:00",
+    "test_start": "2026-10-01T00:00:00+00:00",
+    "test_end": "2026-10-31T22:00:00+00:00"
+  },
+  {
+    "fold": "2026-10-01T00:00:00+00:00",
+    "series": "de_wind_solar",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 7728.445684523809,
+      "lightgbm_level": 4853.706546648577,
+      "lightgbm_residual": 4989.209122778578
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          4853.706546648577,
+          7
+        ],
+        [
+          4881.167682353488,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          4989.3717279473785,
+          7
+        ],
+        [
+          5023.3322808037365,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-07-30T23:00:00+00:00",
+    "validation_end": "2026-08-29T23:00:00+00:00",
+    "calibration_end": "2026-09-28T23:00:00+00:00",
+    "test_start": "2026-10-01T00:00:00+00:00",
+    "test_end": "2026-10-31T22:00:00+00:00"
+  },
+  {
+    "fold": "2026-10-01T00:00:00+00:00",
+    "series": "fr_load",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 1791.6332589285719,
+      "lightgbm_level": 1638.5379684152188,
+      "lightgbm_residual": 1650.095178709985
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          1643.4497283940848,
+          7
+        ],
+        [
+          1640.2538530173267,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          1674.2076603161881,
+          7
+        ],
+        [
+          1650.095178709985,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-07-30T23:00:00+00:00",
+    "validation_end": "2026-08-29T23:00:00+00:00",
+    "calibration_end": "2026-09-28T23:00:00+00:00",
+    "test_start": "2026-10-01T00:00:00+00:00",
+    "test_end": "2026-10-31T22:00:00+00:00"
+  },
+  {
+    "fold": "2026-10-01T00:00:00+00:00",
+    "series": "fr_wind_solar",
+    "selected": "lightgbm_level",
+    "validation_mae_mw": {
+      "weekly_seasonal": 2615.282254464286,
+      "lightgbm_level": 1739.554039500641,
+      "lightgbm_residual": 1831.47989890075
+    },
+    "lightgbm_search": {
+      "lightgbm_level": [
+        [
+          1740.5115063078028,
+          7
+        ],
+        [
+          1772.2424555116502,
+          15
+        ]
+      ],
+      "lightgbm_residual": [
+        [
+          1843.6875923040075,
+          7
+        ],
+        [
+          1831.5121818698985,
+          15
+        ]
+      ]
+    },
+    "train_end": "2026-07-30T23:00:00+00:00",
+    "validation_end": "2026-08-29T23:00:00+00:00",
+    "calibration_end": "2026-09-28T23:00:00+00:00",
+    "test_start": "2026-10-01T00:00:00+00:00",
+    "test_end": "2026-10-31T22:00:00+00:00"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "status": "succeeded",
+  "url": "https://christian-grid-intelligence.fastcocoa39.chatgpt.site",
+  "audience": "owner-private",
+  "project_id": "appgprj_6b0efce1bc908191857756b5cdb20e3a",
+  "deployment_id": "appgdep_6b0efe3c26c4819199f3fb0b5657428a",
+  "source_commit": "ca5d2d0bee915f9f4b26bb0ba7013b05cfe46ab8",
+  "runtime": "Cloudflare Worker with parity-tested LightGBM evaluator",
+  "python_reference": "FastAPI; 84 held-out predictions have zero scoring difference",
+  "browser_visual_qa": "unavailable; artifact syntax, request handling and numerical parity checked"
+}

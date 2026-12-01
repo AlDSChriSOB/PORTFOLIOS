@@ -1,0 +1,38 @@
+[
+  {
+    "region": "de",
+    "target": "load",
+    "expected_hours": 8760,
+    "missing_target_hours": 1,
+    "retained_feature_hours": 8591,
+    "excluded_after_warmup": 1,
+    "treatment": "No target imputation; exclude rows with missing target, lag or forecast. Lags are formed on the complete hourly index before exclusions."
+  },
+  {
+    "region": "de",
+    "target": "wind_solar",
+    "expected_hours": 8760,
+    "missing_target_hours": 1,
+    "retained_feature_hours": 8591,
+    "excluded_after_warmup": 1,
+    "treatment": "No target imputation; exclude rows with missing target, lag or forecast. Lags are formed on the complete hourly index before exclusions."
+  },
+  {
+    "region": "fr",
+    "target": "load",
+    "expected_hours": 8760,
+    "missing_target_hours": 31,
+    "retained_feature_hours": 8501,
+    "excluded_after_warmup": 91,
+    "treatment": "No target imputation; exclude rows with missing target, lag or forecast. Lags are formed on the complete hourly index before exclusions."
+  },
+  {
+    "region": "fr",
+    "target": "wind_solar",
+    "expected_hours": 8760,
+    "missing_target_hours": 31,
+    "retained_feature_hours": 8501,
+    "excluded_after_warmup": 91,
+    "treatment": "No target imputation; exclude rows with missing target, lag or forecast. Lags are formed on the complete hourly index before exclusions."
+  }
+]

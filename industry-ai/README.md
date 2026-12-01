@@ -44,3 +44,7 @@ For every project: verify provider access and licence, implement ingestion with 
 ## Next work
 
 Finish Project 01: longer history and rolling origins; subnational UK targets; electricity publication/revision ledger; prospective validation; public hosting; dispatch constraints and sensitivity analysis. Weather, Germany/France load and wind/solar targets, LightGBM/TFT comparison, DuckDB and a tested local forecast service are implemented in `projects/01-grid-load/advanced/`. Then implement Projects 02–20 against their individual acceptance criteria.
+
+## Project 01 research release
+
+[Case study](projects/01-grid-load/advanced/CASE_STUDY.md): annual inputs, seven rolling folds, constrained dispatch, deployed demo and validated model serving are delivered. The full original specification is not claimed complete: UK subnational measured demand and prospective production validation remain unresolved.
