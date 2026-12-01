@@ -12,7 +12,7 @@ from water_leaks.db import load
 def wait_http(url,auth=None):
     for attempt in range(60):
         try:
-            r=httpx.get(url,auth=auth,timeout=5)
+            r=httpx.get(url,auth=auth,timeout=5,trust_env=False)
             r.raise_for_status(); return r
         except httpx.HTTPError:
             time.sleep(2)
@@ -34,7 +34,7 @@ def run():
         assert stored[0]==frame.index[0].to_pydatetime()
         assert abs(stored[2]-frame.iloc[0]['pressure:n1'])<1e-8 and stored[3]=='m'
     health=wait_http(api+'/health').json()
-    with httpx.Client(timeout=30) as client:
+    with httpx.Client(timeout=30,trust_env=False) as client:
         request=json.loads((ROOT/'results/request.json').read_text())
         score=client.post(api+'/score',json=request);score.raise_for_status()
         alerts=client.get(api+'/alerts?limit=10');alerts.raise_for_status()
@@ -47,7 +47,7 @@ def run():
     query={'from':'1546300800000','to':'1577836800000','queries':[{
         'refId':'A','datasource':{'type':'postgres','uid':'water-timescale'},'format':'table',
         'rawSql':'SELECT count(*) AS alert_count FROM alerts','rawQuery':True}]}
-    r=httpx.post(grafana+'/api/ds/query',auth=auth,json=query,timeout=30);r.raise_for_status()
+    r=httpx.post(grafana+'/api/ds/query',auth=auth,json=query,timeout=30,trust_env=False);r.raise_for_status()
     result=r.json()['results']['A']; assert not result.get('error'),result
     assert result['frames'][0]['data']['values'][0][0]==counts['alerts']
     receipt=dict(status='passed',extension_version=extension,counts=counts,replay_idempotent=True,

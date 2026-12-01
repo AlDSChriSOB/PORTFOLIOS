@@ -1,6 +1,7 @@
 name: Water leak research and stack verification
 on:
   push:
+    branches: [main]
     paths: ['industry-ai/projects/02-water-leaks/**', '.github/workflows/water-leaks.yml']
   pull_request:
     paths: ['industry-ai/projects/02-water-leaks/**', '.github/workflows/water-leaks.yml']
@@ -37,6 +38,10 @@ jobs:
         run: docker compose up --build -d --wait --wait-timeout 300
       - name: Test actual HTTP, hypertables, replay and Grafana datasource
         run: python verify_deployment.py
+      - name: Verify rendered desktop and mobile dashboard
+        run: |
+          pip install playwright==1.62.0
+          python verify_browser.py
       - name: Preserve verification evidence
         if: always()
         uses: actions/upload-artifact@v4

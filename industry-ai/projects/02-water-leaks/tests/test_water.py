@@ -118,3 +118,23 @@ def test_evidence_checksums_and_metrics_accounting():
             assert m['matched']+m['missed']==m['events']
             assert m['matched']+m['false_alerts']==m['alerts']
             assert len({a['alert'] for a in m['matches']})==m['matched']
+
+def test_recompute_event_metrics_from_frozen_scores():
+    scores=pd.read_csv(ROOT/'results/scores.csv.gz',index_col=0,parse_dates=True).loc['2019']
+    metrics=json.loads((ROOT/'results/metrics.json').read_text())
+    c,p=topology()
+    for name,m in metrics.items():
+        rows=alerts(scores[name].to_numpy(),m['threshold'],scores[name+'_sensor'],scores.index)
+        assert evaluate(rows,events(2019),c,p)==m['temporal_onset']
+        assert evaluate(rows,events(2019),c,p,spatial_limit=300)==m['spatial_300m_onset']
+
+def test_real_context_provenance_and_no_leak_labels():
+    from water_leaks.data import DATA
+    for name in ['uci-water.zip','usgs-context.json']:
+        receipt=json.loads((DATA/(name+'.provenance.json')).read_text())
+        assert hashlib.sha256((DATA/name).read_bytes()).hexdigest()==receipt['sha256']
+    uci=json.loads((ROOT/'results/uci_audit.json').read_text())
+    usgs=json.loads((ROOT/'results/usgs_audit.json').read_text())
+    assert uci['rows']==527 and uci['features']==38 and uci['train_end']<uci['test_start']
+    assert uci['leak_detection_metrics'] is None and usgs['leak_detection_metrics'] is None
+    assert usgs['observations']==672 and usgs['units']==['ft^3/s']
