@@ -16,8 +16,14 @@ SELECT create_hypertable('measurements','time',if_not_exists=>TRUE);
 CREATE TABLE IF NOT EXISTS alerts (
  time timestamp NOT NULL, model text NOT NULL, sensor text NOT NULL,
  score double precision NOT NULL, x_m double precision NOT NULL, y_m double precision NOT NULL,
- source text NOT NULL, PRIMARY KEY(time,model)
+ source text NOT NULL, PRIMARY KEY(time,model,sensor)
 );
+DO $$ BEGIN
+ IF EXISTS (SELECT 1 FROM pg_constraint WHERE conrelid='alerts'::regclass AND contype='p' AND cardinality(conkey)=2) THEN
+   ALTER TABLE alerts DROP CONSTRAINT alerts_pkey;
+   ALTER TABLE alerts ADD PRIMARY KEY(time,model,sensor);
+ END IF;
+END $$;
 SELECT create_hypertable('alerts','time',if_not_exists=>TRUE);
 '''
 
@@ -40,7 +46,7 @@ def load(url=None):
         for a in alerts:
             x,y=coords[a['sensor']]
             conn.execute('''INSERT INTO alerts VALUES (%s,%s,%s,%s,%s,%s,%s)
-                        ON CONFLICT(time,model) DO UPDATE SET sensor=excluded.sensor, score=excluded.score,
+                        ON CONFLICT(time,model,sensor) DO UPDATE SET sensor=excluded.sensor, score=excluded.score,
                         x_m=excluded.x_m,y_m=excluded.y_m,source=excluded.source''',
                         (a['time'],a['model'],a['sensor'],a['score'],x,y,'BattLeDIM simulated benchmark'))
         counts={name:conn.execute('SELECT count(*) FROM '+name).fetchone()[0] for name in ['measurements','alerts']}

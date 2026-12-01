@@ -180,3 +180,11 @@ def test_revision_manifest_binds_model_protocol_and_results():
     manifest=json.loads((ROOT/'results/revision/checksums.json').read_text())
     assert 'V2_PROTOCOL.md' in manifest and 'models/revision.json' in manifest
     for path,digest in manifest.items():assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==digest,path
+
+def test_bootstrap_does_not_credit_other_sensors_at_the_same_time():
+    from water_leaks.revision import bootstrap
+    t=pd.Timestamp('2019-01-16 00:00')
+    metrics={'example':{'temporal_onset':{'matches':[{'alert':str(t),'sensor':'n1','pipe':'p523'}]}}}
+    rows={'example':[dict(time=t,sensor='n1',score=4),dict(time=t,sensor='n4',score=5)]}
+    interval=bootstrap(metrics,rows,draws=1000)['example']['precision_95pct']
+    assert interval[1]==.5

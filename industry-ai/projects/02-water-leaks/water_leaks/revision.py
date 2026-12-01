@@ -121,13 +121,13 @@ def bootstrap(metrics,alerts_by_model,draws=2000):
     rng=np.random.default_rng(42);result={}
     event_rows=events(2019)
     for name,m in metrics.items():
-        aa=alerts_by_model[name];matched_times={a['alert'] for a in m['temporal_onset']['matches']}
+        aa=alerts_by_model[name];matched_times={(a['alert'],a['sensor']) for a in m['temporal_onset']['matches']}
         matched_events={a['pipe'] for a in m['temporal_onset']['matches']}
         blocks=[]
         for month in range(1,13):
             month_alerts=[a for a in aa if pd.Timestamp(a['time']).month==month]
             month_events=[e for e in event_rows if e['start'].month==month]
-            blocks.append([len(month_alerts),sum(str(a['time']) in matched_times for a in month_alerts),
+            blocks.append([len(month_alerts),sum((str(a['time']),a['sensor']) in matched_times for a in month_alerts),
                            len(month_events),sum(e['pipe'] in matched_events for e in month_events)])
         b=np.array(blocks);sample=b[rng.integers(0,12,size=(draws,12))].sum(axis=1)
         precision=np.divide(sample[:,1],sample[:,0],out=np.zeros(draws),where=sample[:,0]>0)

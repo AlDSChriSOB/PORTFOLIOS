@@ -56,7 +56,7 @@ Matching is one-to-one, after onset and before min(repair, onset+7 days). Persis
 
 ## Descriptive uncertainty
 
-Calendar months are resampled 2,000 times with seed 42, retaining the original fixed event/alert matching assignments. Precision counts are clustered by alert month; recall counts by onset month. The intervals below are conditional descriptive sensitivity summaries. Twelve months from one simulated network cannot establish independent utility generalisation or statistical superiority, and they do not account for retrospective method development or rematching under resampling.
+Calendar months are resampled 2,000 times with seed 42, retaining the original fixed event/alert matching assignments. Precision counts are clustered by alert month; recall counts by onset month. Alert identity includes timestamp and sensor, so another candidate raised at the same time does not inherit a match. The intervals below are conditional descriptive sensitivity summaries. Twelve months from one simulated network cannot establish independent utility generalisation or statistical superiority, and they do not account for retrospective method development or rematching under resampling.
 
 | Detector | Precision 95% interval | Recall 95% interval |
 |---|---:|---:|

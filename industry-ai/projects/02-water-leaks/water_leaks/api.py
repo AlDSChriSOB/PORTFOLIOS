@@ -99,7 +99,7 @@ def get_alerts(limit:int=100):
     try:
         with psycopg.connect(url) as conn:
             with conn.cursor() as cur:
-                cur.execute('SELECT time, model, sensor, score, x_m, y_m FROM alerts ORDER BY time DESC, model LIMIT %s',(limit,))
+                cur.execute('SELECT time, model, sensor, score, x_m, y_m FROM alerts ORDER BY time DESC, model, sensor LIMIT %s',(limit,))
                 return [dict(zip(['time','model','sensor','score','x_m','y_m'],row)) for row in cur.fetchall()]
     except psycopg.Error as exc:
         raise HTTPException(503,'TimescaleDB unavailable') from exc
