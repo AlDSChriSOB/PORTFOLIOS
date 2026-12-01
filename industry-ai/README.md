@@ -1,0 +1,46 @@
+# Industry AI: 20 end-to-end projects
+
+Owner: Christian Somtoo Obiechina. Programme opened 1 December 2026.
+
+**0 of 20 full projects completed. Project 01 has an executed GB demand baseline; projects 02–20 have task-specific specifications only.** No deployed systems or operational savings are claimed.
+
+This directory tracks the requested scope without substituting unrelated labels or fabricating data. Each project README defines the data contract, evaluation and deliverables. The JSON manifest is machine-readable. Do not confuse a passing smoke test or a source specification with full project completion.
+
+| # | Project | Evidence status |
+|---|---|---|
+| 01 | [Regional Smart Grid Load & Renewable Generation Forecaster](projects/01-grid-load/README.md) | baseline evaluated; full scope incomplete |
+| 02 | [Water Distribution Network Leak & Pressure Anomaly Detector](projects/02-water-leaks/README.md) | specified; implementation pending |
+| 03 | [Smart Meter Non-Technical Loss & Meter Fault Classifier](projects/03-meter-loss/README.md) | specified; implementation pending |
+| 04 | [Emergency Response & Ambulance Dispatch Demand Forecaster](projects/04-emergency-dispatch/README.md) | specified; implementation pending |
+| 05 | [Municipal Waste Collection Route & Fill-Level Optimizer](projects/05-waste-routes/README.md) | specified; implementation pending |
+| 06 | [Public Transit Delay Propagation & Passenger Crowding Predictor](projects/06-transit-delays/README.md) | specified; implementation pending |
+| 07 | [Industrial Predictive Maintenance & RUL Engine](projects/07-predictive-maintenance/README.md) | specified; implementation pending |
+| 08 | [Production Line Automated Visual Defect Detection](projects/08-visual-defects/README.md) | specified; implementation pending |
+| 09 | [Manufacturing Yield Optimization & Golden-Batch Parameter Tuner](projects/09-manufacturing-yield/README.md) | specified; implementation pending |
+| 10 | [Supply Chain Lead-Time Risk & OTIF Forecaster](projects/10-supply-chain/README.md) | specified; implementation pending |
+| 11 | [Multi-Horizon Retail Demand & Inventory Replenishment](projects/11-retail-demand/README.md) | specified; implementation pending |
+| 12 | [Customer Churn Prediction with Causal Uplift Modeling](projects/12-churn-uplift/README.md) | specified; implementation pending |
+| 13 | [Credit Default Risk & Expected Loss Scorecard](projects/13-credit-risk/README.md) | specified; implementation pending |
+| 14 | [Real-Time Transaction Fraud Detection](projects/14-fraud-streaming/README.md) | specified; implementation pending |
+| 15 | [Multi-Asset Volatility Forecasting & VaR Monitor](projects/15-volatility-var/README.md) | specified; implementation pending |
+| 16 | [Limit Order Book Imbalance & Price Direction Engine](projects/16-order-book/README.md) | specified; implementation pending |
+| 17 | [Hybrid RAG & Citation-Grounded Technical Assistant](projects/17-regulatory-rag/README.md) | specified; implementation pending |
+| 18 | [Contract, Invoice & Regulatory Filing Extractor](projects/18-document-extraction/README.md) | specified; implementation pending |
+| 19 | [Environmental & Industrial Bioacoustic Classifier](projects/19-bioacoustics/README.md) | specified; implementation pending |
+| 20 | [Hospital Readmission & Bed Capacity Forecaster](projects/20-hospital-capacity/README.md) | specified; implementation pending |
+
+## Run and verify
+
+`python -m pip install -r industry-ai/requirements.txt`
+
+`python industry-ai/projects/01-grid-load/pipeline.py --offline`
+
+`python -m unittest discover -s industry-ai/tests`
+
+## Completion gate
+
+For every project: verify provider access and licence, implement ingestion with retries/schema checks/checksums, define leakage-safe labels/splits, run appropriate baselines and requested models, report uncertainty and failure modes, test an API/app, run deployment/reproduction checks, and publish results generated from the actual run. Record measured hardware for performance claims. Credentials stay in environment secrets; restricted data stay outside public Git. Simulation and augmentation must be labelled explicitly.
+
+## Next work
+
+Finish Project 01: longer history and rolling origins; weather available at forecast issuance; regional load and renewable targets; LightGBM/TFT comparison; DuckDB; tested forecast service; dispatch constraints and sensitivity analysis. Then implement Projects 02–20 against their individual acceptance criteria.
