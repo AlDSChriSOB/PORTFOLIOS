@@ -1,0 +1,29 @@
+name: Reproduce regional LightGBM and TFT comparison
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: industry-ai/projects/01-grid-load/advanced
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements-train.txt
+      - name: Refit from immutable input snapshots
+        run: python -m grid_forecast --offline --epochs 15
+      - run: python -m unittest discover -s tests
+      - run: python validate_tft.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: retrained-regional-models
+          path: |
+            industry-ai/projects/01-grid-load/advanced/results/
+            industry-ai/projects/01-grid-load/advanced/artifacts/

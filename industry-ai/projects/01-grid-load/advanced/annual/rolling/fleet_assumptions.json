@@ -1,0 +1,86 @@
+[
+  {
+    "fold": "2026-04-01T00:00:00+00:00",
+    "region": "de",
+    "reference_capacity_mw": 74907.98096249999,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-04-01T00:00:00+00:00",
+    "region": "fr",
+    "reference_capacity_mw": 93598.19855625,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-05-01T00:00:00+00:00",
+    "region": "de",
+    "reference_capacity_mw": 74298.93679374999,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-05-01T00:00:00+00:00",
+    "region": "fr",
+    "reference_capacity_mw": 91023.39153749993,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-06-01T00:00:00+00:00",
+    "region": "de",
+    "reference_capacity_mw": 73914.91341249995,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-06-01T00:00:00+00:00",
+    "region": "fr",
+    "reference_capacity_mw": 90376.58769375001,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-07-01T00:00:00+00:00",
+    "region": "de",
+    "reference_capacity_mw": 73639.19933124998,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-07-01T00:00:00+00:00",
+    "region": "fr",
+    "reference_capacity_mw": 87528.4961125,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-08-01T00:00:00+00:00",
+    "region": "de",
+    "reference_capacity_mw": 73088.82715624997,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-08-01T00:00:00+00:00",
+    "region": "fr",
+    "reference_capacity_mw": 86912.8183125001,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-09-01T00:00:00+00:00",
+    "region": "de",
+    "reference_capacity_mw": 72969.316425,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-09-01T00:00:00+00:00",
+    "region": "fr",
+    "reference_capacity_mw": 86308.24146249998,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-10-01T00:00:00+00:00",
+    "region": "de",
+    "reference_capacity_mw": 72452.41859375,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  },
+  {
+    "fold": "2026-10-01T00:00:00+00:00",
+    "region": "fr",
+    "reference_capacity_mw": 85394.53656249998,
+    "source": "training net load 99.5th percentile x 1.15; hypothetical fleet, not observed capacity"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "transport": "real loopback HTTP to Uvicorn CPU process",
+  "requests": 100,
+  "warmup_requests": 5,
+  "concurrency": 1,
+  "median_ms": 2.247637500033761,
+  "p95_ms": 2.779633799980274,
+  "scope": "Local development smoke benchmark including HTTP, validation, feature creation and model scoring; not a production SLA or load test"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "executed",
+  "metadata": {
+    "training_seconds": 70.84446603999993,
+    "epochs_run": 11,
+    "best_validation_loss": 2147.46923828125,
+    "checkpoint": "tft.ckpt",
+    "architecture": "pytorch-forecasting TemporalFusionTransformer; hidden=16, heads=2, encoder=24, decoder=1, quantile loss",
+    "interpretation": "Direct 24-hour-ahead prediction; no future actual target is supplied to the encoder or decoder."
+  },
+  "splits": {
+    "train_end_exclusive": 4247,
+    "validation_start": 4295,
+    "validation_end_exclusive": 5536,
+    "calibration_start": 5584,
+    "calibration_end_exclusive": 6824,
+    "test_start": 6872,
+    "n_hours": 8591,
+    "purge_hours": 48
+  },
+  "scope": "German load/wind-solar only, separate fixed holdout; not a monthly rolling TFT comparison. French early telemetry gaps are not imputed."
+}

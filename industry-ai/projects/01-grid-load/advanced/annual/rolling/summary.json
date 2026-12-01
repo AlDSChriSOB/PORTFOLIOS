@@ -1,0 +1,27 @@
+{
+  "input_start": "2025-11-01",
+  "input_end": "2026-10-31",
+  "feature_start": "2025-11-08T00:00:00+00:00",
+  "feature_end": "2026-10-31T22:00:00+00:00",
+  "feature_rows": 34184,
+  "folds": 7,
+  "test_months": "April\u2013October 2026",
+  "forecast_horizon_hours": 24,
+  "label_purge_hours": 48,
+  "input_weather_lead_hours": 48,
+  "test_rows_per_series": {
+    "de_load": 5135,
+    "de_wind_solar": 5135,
+    "fr_load": 5135,
+    "fr_wind_solar": 5135
+  },
+  "selection": "Model family and leaf count selected on prior validation block only; calibration is later and still before test issuance.",
+  "scope": "A full year of inputs; seven monthly test folds, not twelve months of out-of-sample evidence.",
+  "limitations": [
+    "Retrospective electricity revisions lack an as-of ledger",
+    "Nominal interval coverage not guaranteed under drift",
+    "No observed UK subnational load in this benchmark",
+    "Two weather proxies per country",
+    "TFT full-year comparison is separate from these LightGBM/seasonal rolling folds"
+  ]
+}

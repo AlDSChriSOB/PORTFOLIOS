@@ -1,0 +1,38 @@
+{
+  "status": "Executed hypothetical hourly dispatch study",
+  "scenario_count": 27,
+  "fold_region_pairs": 14,
+  "reference_fleet": "Training-only net-load 99.5th percentile x 1.15",
+  "constraints": {
+    "capacity_factors": [
+      0.9,
+      1,
+      1.2
+    ],
+    "ramp_fraction_per_hour": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "maximum_reserve_fraction": 0.2
+  },
+  "cost_assumptions": {
+    "thermal_energy_units_per_mwh": 70,
+    "reserve_capacity_units_per_mw_hour": [
+      5,
+      10,
+      25
+    ],
+    "shortage_units_per_mwh": 6000
+  },
+  "scenario_pairs_with_lower_cost_fraction": 1.0,
+  "scenario_pairs_with_lower_unserved_fraction": 1.0,
+  "limitations": [
+    "Illustrative cost units, not measured monetary savings",
+    "A single aggregate thermal fleet, no unit commitment/network/power-flow/start-up/storage model",
+    "Net-load upper envelope combines marginal load/renewable bounds; it is not a joint 90% interval",
+    "Hourly rolling physical response uses previous actual output and a 24-hour-ahead forecast; not a complete day-ahead market-clearing simulation",
+    "Episodes start at the same 50% capacity output for all policies; missing hours restart matched episodes",
+    "Capacity/ramp/reserve assumptions are hypothetical and require operator validation"
+  ]
+}

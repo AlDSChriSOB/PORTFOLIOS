@@ -1,0 +1,17 @@
+{
+  "status": "blocked; no fabricated regional measurements",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "provider": "UK Power Networks",
+      "url": "https://ukpowernetworks.opendatasoft.com/api/explore/v2.1/catalog/datasets/ukpn-super-grid-transformer/records?limit=2",
+      "observed_result": "HTTP 403"
+    },
+    {
+      "provider": "Northern Powergrid",
+      "url": "https://northernpowergrid.opendatasoft.com/api/explore/v2.1/catalog/datasets/30_day_gsp_carbon_intensity/records?limit=2",
+      "observed_result": "HTTP 403"
+    }
+  ],
+  "consequence": "Germany/France country-level benchmark retained. UK subnational forecasting remains unverified."
+}
