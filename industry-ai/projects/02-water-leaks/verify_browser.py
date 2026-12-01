@@ -37,7 +37,7 @@ async def run():
             await page.screenshot(path=str(ROOT/'results/dashboard-mobile.png'),full_page=True)
             assert await page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
             assert not errors,errors
-            receipt=dict(status='passed',desktop=[1440,1000],mobile=[390,844],
+            receipt=dict(status='project_dashboard_passed',desktop=[1440,1000],mobile=[390,844],
                          detector_switch=True,images_loaded=True,horizontal_overflow=False,browser_errors=errors)
             (ROOT/'results/browser.json').write_text(json.dumps(receipt,indent=2)+'\n')
             print(json.dumps(receipt,indent=2))
@@ -47,10 +47,16 @@ async def run():
             await page.set_viewport_size({'width':1440,'height':1100})
             await page.goto(grafana+'/d/water-leaks',wait_until='domcontentloaded')
             await page.get_by_text('Spatial triage — local network X/Y in metres, not latitude/longitude',exact=True).wait_for(timeout=60000)
-            await page.wait_for_function('document.querySelectorAll("canvas").length >= 4',timeout=60000)
-            await page.screenshot(path=str(ROOT/'results/grafana-desktop.png'),full_page=True)
+            try:
+                # uPlot renders one canvas per chart in this Grafana version.
+                await page.wait_for_function('document.querySelectorAll("canvas").length >= 2',timeout=60000)
+            finally:
+                await page.screenshot(path=str(ROOT/'results/grafana-desktop.png'),full_page=True)
+                diagnostic={'canvas_count':await page.locator('canvas').count(),'text':await page.locator('body').inner_text(),'page_errors':errors}
+                (ROOT/'results/grafana-diagnostic.json').write_text(json.dumps(diagnostic,indent=2)+'\n')
             body=await page.locator('body').inner_text()
             assert 'No data' not in body and 'An unexpected error happened' not in body,body[-3000:]
+            receipt['status']='passed'
             receipt['grafana_login_and_charts']=True
             (ROOT/'results/browser.json').write_text(json.dumps(receipt,indent=2)+'\n')
             await browser.close()
