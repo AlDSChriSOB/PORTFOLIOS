@@ -1,0 +1,7 @@
+{
+  "url": "https://archive.ics.uci.edu/static/public/106/water+treatment+plant.zip",
+  "bytes": 39385,
+  "sha256": "44e8cc2b294ce8d2d2c7c6a9bbb33dde463591c47add23f85e83ae67a94a0f31",
+  "retrieved_utc": "2026-12-01T20:45:46.359127+00:00",
+  "role": "Real context observations; not distribution-network leak labels"
+}

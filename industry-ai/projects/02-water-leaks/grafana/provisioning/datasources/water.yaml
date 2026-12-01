@@ -1,0 +1,16 @@
+apiVersion: 1
+datasources:
+  - name: Water TimescaleDB
+    uid: water-timescale
+    type: postgres
+    access: proxy
+    url: db:5432
+    user: water
+    isDefault: true
+    jsonData:
+      database: water
+      sslmode: disable
+      postgresVersion: 1700
+      timescaledb: true
+    secureJsonData:
+      password: $WATER_DB_PASSWORD

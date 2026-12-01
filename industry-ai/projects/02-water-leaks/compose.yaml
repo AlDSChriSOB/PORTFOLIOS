@@ -1,0 +1,44 @@
+services:
+  db:
+    image: timescale/timescaledb:2.25.0-pg17@sha256:1472440beade43e9042bc4ce3ba89dc026f7023b2133fda10946fde9f4a204cf
+    environment:
+      POSTGRES_USER: water
+      POSTGRES_PASSWORD: ${WATER_DB_PASSWORD:?Set WATER_DB_PASSWORD in .env}
+      POSTGRES_DB: water
+    ports: ['127.0.0.1:5432:5432']
+    volumes: [water-db:/var/lib/postgresql/data]
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U water -d water']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://water:${WATER_DB_PASSWORD}@db:5432/water
+      OPS_DB_PATH: /app/state/operations.sqlite
+      OPERATOR_TOKEN: ${OPERATOR_TOKEN:-}
+    volumes: [water-ops:/app/state]
+    ports: ['127.0.0.1:8000:8000']
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ['CMD', 'python', '-c', "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 10s
+      retries: 20
+  grafana:
+    image: grafana/grafana:12.3.0@sha256:70d9599b186ce287be0d2c5ba9a78acb2e86c1a68c9c41449454d0fc3eeb84e8
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Set GRAFANA_ADMIN_PASSWORD in .env}
+      WATER_DB_PASSWORD: ${WATER_DB_PASSWORD}
+    ports: ['127.0.0.1:3000:3000']
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    depends_on:
+      db: {condition: service_healthy}
+volumes:
+  water-db:
+  water-ops:

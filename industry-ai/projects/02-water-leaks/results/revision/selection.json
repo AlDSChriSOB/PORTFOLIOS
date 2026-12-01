@@ -1,0 +1,3168 @@
+{
+  "candidates": [
+    {
+      "method": "seasonal_drop",
+      "threshold": 2.0,
+      "persistence_hours": 3,
+      "objective": 0.12054371105919004,
+      "alerts": 203,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 63,
+            "matched": 3,
+            "missed": 1,
+            "false_alerts": 60,
+            "event_precision": 0.047619047619047616,
+            "event_recall": 0.75,
+            "median_delay_hours": 5.416666666666667,
+            "median_path_error_m": 1779.3741500000006,
+            "matches": [
+              {
+                "pipe": "p628",
+                "onset": "2018-05-02 14:55:00",
+                "alert": "2018-05-03 15:00:00",
+                "sensor": "n4",
+                "delay_hours": 24.083333333333332,
+                "path_error_m": 1779.3741500000006
+              },
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 14:00:00",
+                "sensor": "n105",
+                "delay_hours": 5.416666666666667,
+                "path_error_m": 375.74604999999997
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 14:00:00",
+                "sensor": "n4",
+                "delay_hours": 4.916666666666667,
+                "path_error_m": 2872.6237500000007
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 63,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 62,
+            "event_precision": 0.015873015873015872,
+            "event_recall": 0.25,
+            "median_delay_hours": 7.916666666666667,
+            "median_path_error_m": 197.94285000000002,
+            "matches": [
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 17:00:00",
+                "sensor": "n296",
+                "delay_hours": 7.916666666666667,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "objective": 0.08359375
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 133,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 130,
+            "event_precision": 0.022556390977443608,
+            "event_recall": 1.0,
+            "median_delay_hours": 3.4166666666666665,
+            "median_path_error_m": 2300.46425,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 07:00:00",
+                "sensor": "n1",
+                "delay_hours": 3.3333333333333335,
+                "path_error_m": 2300.46425
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 12:00:00",
+                "sensor": "n410",
+                "delay_hours": 8.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 06:00:00",
+                "sensor": "n4",
+                "delay_hours": 3.4166666666666665,
+                "path_error_m": 2827.41555
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 133,
+            "matched": 1,
+            "missed": 2,
+            "false_alerts": 132,
+            "event_precision": 0.007518796992481203,
+            "event_recall": 0.3333333333333333,
+            "median_delay_hours": 6.333333333333333,
+            "median_path_error_m": 171.32495,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 10:00:00",
+                "sensor": "n613",
+                "delay_hours": 6.333333333333333,
+                "path_error_m": 171.32495
+              }
+            ]
+          },
+          "objective": 0.06137071651090342
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 7,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 6,
+            "event_precision": 0.14285714285714285,
+            "event_recall": 0.5,
+            "median_delay_hours": 6.416666666666667,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 09:00:00",
+                "sensor": "n644",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 7,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 6,
+            "event_precision": 0.14285714285714285,
+            "event_recall": 0.5,
+            "median_delay_hours": 6.416666666666667,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 09:00:00",
+                "sensor": "n644",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.21666666666666667
+        }
+      ]
+    },
+    {
+      "method": "seasonal_drop",
+      "threshold": 2.0,
+      "persistence_hours": 6,
+      "objective": 0.18403154698775137,
+      "alerts": 131,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 25,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 23,
+            "event_precision": 0.08,
+            "event_recall": 0.5,
+            "median_delay_hours": 9.666666666666666,
+            "median_path_error_m": 313.36405,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 17:00:00",
+                "sensor": "n114",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 428.78524999999996
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 20:00:00",
+                "sensor": "n296",
+                "delay_hours": 10.916666666666666,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 25,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 24,
+            "event_precision": 0.04,
+            "event_recall": 0.25,
+            "median_delay_hours": 10.916666666666666,
+            "median_path_error_m": 197.94285000000002,
+            "matches": [
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 20:00:00",
+                "sensor": "n296",
+                "delay_hours": 10.916666666666666,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "objective": 0.12115384615384617
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 102,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 99,
+            "event_precision": 0.029411764705882353,
+            "event_recall": 1.0,
+            "median_delay_hours": 9.333333333333334,
+            "median_path_error_m": 2129.8786999999998,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.333333333333334,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 15:00:00",
+                "sensor": "n410",
+                "delay_hours": 11.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 09:00:00",
+                "sensor": "n4",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 2827.41555
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 102,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 100,
+            "event_precision": 0.0196078431372549,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 9.875,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 13:00:00",
+                "sensor": "n613",
+                "delay_hours": 9.333333333333334,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 13:00:00",
+                "sensor": "n752",
+                "delay_hours": 10.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.10316301703163017
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 4,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 3,
+            "event_precision": 0.25,
+            "event_recall": 0.5,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 12:00:00",
+                "sensor": "n644",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 4,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 3,
+            "event_precision": 0.25,
+            "event_recall": 0.5,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 12:00:00",
+                "sensor": "n644",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.3277777777777778
+        }
+      ]
+    },
+    {
+      "method": "seasonal_drop",
+      "threshold": 3.0,
+      "persistence_hours": 3,
+      "objective": 0.2601421188630491,
+      "alerts": 122,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 24,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 22,
+            "event_precision": 0.08333333333333333,
+            "event_recall": 0.5,
+            "median_delay_hours": 5.666666666666667,
+            "median_path_error_m": 1568.2025000000003,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 14:00:00",
+                "sensor": "n506",
+                "delay_hours": 5.416666666666667,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 15:00:00",
+                "sensor": "n4",
+                "delay_hours": 5.916666666666667,
+                "path_error_m": 2872.6237500000007
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 24,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 23,
+            "event_precision": 0.041666666666666664,
+            "event_recall": 0.25,
+            "median_delay_hours": 5.416666666666667,
+            "median_path_error_m": 263.78125,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 14:00:00",
+                "sensor": "n506",
+                "delay_hours": 5.416666666666667,
+                "path_error_m": 263.78125
+              }
+            ]
+          },
+          "objective": 0.12499999999999997
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 96,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 93,
+            "event_precision": 0.03125,
+            "event_recall": 1.0,
+            "median_delay_hours": 6.333333333333333,
+            "median_path_error_m": 2129.8786999999998,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 10:00:00",
+                "sensor": "n410",
+                "delay_hours": 6.333333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 07:00:00",
+                "sensor": "n4",
+                "delay_hours": 4.416666666666667,
+                "path_error_m": 2827.41555
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 96,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 94,
+            "event_precision": 0.020833333333333332,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 8.375,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 12:00:00",
+                "sensor": "n613",
+                "delay_hours": 8.333333333333334,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 11:00:00",
+                "sensor": "n752",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.10542635658914729
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 2,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 1,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 11.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 14:00:00",
+                "sensor": "n644",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 2,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 1,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 11.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 14:00:00",
+                "sensor": "n644",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.55
+        }
+      ]
+    },
+    {
+      "method": "seasonal_drop",
+      "threshold": 3.0,
+      "persistence_hours": 6,
+      "objective": 0.2858925409473218,
+      "alerts": 71,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 7,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 6,
+            "event_precision": 0.14285714285714285,
+            "event_recall": 0.25,
+            "median_delay_hours": 8.416666666666666,
+            "median_path_error_m": 263.78125,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 17:00:00",
+                "sensor": "n506",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 263.78125
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 7,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 6,
+            "event_precision": 0.14285714285714285,
+            "event_recall": 0.25,
+            "median_delay_hours": 8.416666666666666,
+            "median_path_error_m": 263.78125,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 17:00:00",
+                "sensor": "n506",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 263.78125
+              }
+            ]
+          },
+          "objective": 0.18125
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 62,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 59,
+            "event_precision": 0.04838709677419355,
+            "event_recall": 1.0,
+            "median_delay_hours": 11.416666666666666,
+            "median_path_error_m": 1562.1684499999997,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.333333333333334,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 16:00:00",
+                "sensor": "n410",
+                "delay_hours": 12.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 14:00:00",
+                "sensor": "n288",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 551.51355
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 62,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 60,
+            "event_precision": 0.03225806451612903,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 47.375,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-08 15:00:00",
+                "sensor": "n613",
+                "delay_hours": 83.33333333333333,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 14:00:00",
+                "sensor": "n752",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.12642762284196546
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 2,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 1,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 14.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 17:00:00",
+                "sensor": "n644",
+                "delay_hours": 14.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 2,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 1,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 14.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 17:00:00",
+                "sensor": "n644",
+                "delay_hours": 14.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.55
+        }
+      ]
+    },
+    {
+      "method": "seasonal_drop",
+      "threshold": 4.0,
+      "persistence_hours": 3,
+      "objective": 0.38189019472289437,
+      "alerts": 76,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 10,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 9,
+            "event_precision": 0.1,
+            "event_recall": 0.25,
+            "median_delay_hours": 6.416666666666667,
+            "median_path_error_m": 263.78125,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 15:00:00",
+                "sensor": "n506",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 263.78125
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 10,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 9,
+            "event_precision": 0.1,
+            "event_recall": 0.25,
+            "median_delay_hours": 6.416666666666667,
+            "median_path_error_m": 263.78125,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 15:00:00",
+                "sensor": "n506",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 263.78125
+              }
+            ]
+          },
+          "objective": 0.13863636363636364
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 65,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 62,
+            "event_precision": 0.046153846153846156,
+            "event_recall": 1.0,
+            "median_delay_hours": 8.416666666666666,
+            "median_path_error_m": 1562.1684499999997,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 11:00:00",
+                "sensor": "n410",
+                "delay_hours": 7.333333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 11:00:00",
+                "sensor": "n288",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 551.51355
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 65,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 63,
+            "event_precision": 0.03076923076923077,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 8.875,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 12:00:00",
+                "sensor": "n613",
+                "delay_hours": 8.333333333333334,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 12:00:00",
+                "sensor": "n752",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.12370088719898606
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 1,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 0,
+            "event_precision": 1.0,
+            "event_recall": 0.5,
+            "median_delay_hours": 19.416666666666668,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 22:00:00",
+                "sensor": "n644",
+                "delay_hours": 19.416666666666668,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 1,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 0,
+            "event_precision": 1.0,
+            "event_recall": 0.5,
+            "median_delay_hours": 19.416666666666668,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 22:00:00",
+                "sensor": "n644",
+                "delay_hours": 19.416666666666668,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.8833333333333334
+        }
+      ]
+    },
+    {
+      "method": "seasonal_drop",
+      "threshold": 4.0,
+      "persistence_hours": 6,
+      "objective": 0.43319344524380493,
+      "alerts": 39,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 4,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 3,
+            "event_precision": 0.25,
+            "event_recall": 0.25,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 263.78125,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 18:00:00",
+                "sensor": "n506",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 263.78125
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 4,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 3,
+            "event_precision": 0.25,
+            "event_recall": 0.25,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 263.78125,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 18:00:00",
+                "sensor": "n506",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 263.78125
+              }
+            ]
+          },
+          "objective": 0.275
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 34,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 31,
+            "event_precision": 0.08823529411764706,
+            "event_recall": 1.0,
+            "median_delay_hours": 82.91666666666667,
+            "median_path_error_m": 1562.1684499999997,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-08 15:00:00",
+                "sensor": "n410",
+                "delay_hours": 83.33333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-31 14:00:00",
+                "sensor": "n410",
+                "delay_hours": 82.91666666666667,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 14:00:00",
+                "sensor": "n288",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 551.51355
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 34,
+            "matched": 1,
+            "missed": 2,
+            "false_alerts": 33,
+            "event_precision": 0.029411764705882353,
+            "event_recall": 0.3333333333333333,
+            "median_delay_hours": 84.33333333333333,
+            "median_path_error_m": 171.32495,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-08 16:00:00",
+                "sensor": "n613",
+                "delay_hours": 84.33333333333333,
+                "path_error_m": 171.32495
+              }
+            ]
+          },
+          "objective": 0.14124700239808155
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 1,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 0,
+            "event_precision": 1.0,
+            "event_recall": 0.5,
+            "median_delay_hours": 22.416666666666668,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-07 01:00:00",
+                "sensor": "n644",
+                "delay_hours": 22.416666666666668,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 1,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 0,
+            "event_precision": 1.0,
+            "event_recall": 0.5,
+            "median_delay_hours": 22.416666666666668,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-07 01:00:00",
+                "sensor": "n644",
+                "delay_hours": 22.416666666666668,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.8833333333333334
+        }
+      ]
+    },
+    {
+      "method": "peer_contrast",
+      "threshold": 2.0,
+      "persistence_hours": 3,
+      "objective": 0.1601090082268036,
+      "alerts": 123,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 31,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 29,
+            "event_precision": 0.06451612903225806,
+            "event_recall": 0.5,
+            "median_delay_hours": 5.166666666666667,
+            "median_path_error_m": 230.86205,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 14:00:00",
+                "sensor": "n506",
+                "delay_hours": 5.416666666666667,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 14:00:00",
+                "sensor": "n296",
+                "delay_hours": 4.916666666666667,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 31,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 29,
+            "event_precision": 0.06451612903225806,
+            "event_recall": 0.5,
+            "median_delay_hours": 5.166666666666667,
+            "median_path_error_m": 230.86205,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 14:00:00",
+                "sensor": "n506",
+                "delay_hours": 5.416666666666667,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 14:00:00",
+                "sensor": "n296",
+                "delay_hours": 4.916666666666667,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "objective": 0.128125
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 86,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 83,
+            "event_precision": 0.03488372093023256,
+            "event_recall": 1.0,
+            "median_delay_hours": 6.333333333333333,
+            "median_path_error_m": 1958.9699999999998,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 10:00:00",
+                "sensor": "n410",
+                "delay_hours": 6.333333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 13:00:00",
+                "sensor": "n429",
+                "delay_hours": 9.916666666666666,
+                "path_error_m": 1958.9699999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 06:00:00",
+                "sensor": "n4",
+                "delay_hours": 3.4166666666666665,
+                "path_error_m": 2827.41555
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 86,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 84,
+            "event_precision": 0.023255813953488372,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 8.375,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 12:00:00",
+                "sensor": "n613",
+                "delay_hours": 8.333333333333334,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 11:00:00",
+                "sensor": "n752",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.10989433237271853
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 6,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 5,
+            "event_precision": 0.16666666666666666,
+            "event_recall": 0.5,
+            "median_delay_hours": 8.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 11:00:00",
+                "sensor": "n644",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 6,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 5,
+            "event_precision": 0.16666666666666666,
+            "event_recall": 0.5,
+            "median_delay_hours": 8.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 11:00:00",
+                "sensor": "n644",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.24230769230769228
+        }
+      ]
+    },
+    {
+      "method": "peer_contrast",
+      "threshold": 2.0,
+      "persistence_hours": 6,
+      "objective": 0.32613168724279834,
+      "alerts": 71,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 9,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 7,
+            "event_precision": 0.2222222222222222,
+            "event_recall": 0.5,
+            "median_delay_hours": 6.666666666666666,
+            "median_path_error_m": 1568.2025000000003,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 17:00:00",
+                "sensor": "n506",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 14:00:00",
+                "sensor": "n4",
+                "delay_hours": 4.916666666666667,
+                "path_error_m": 2872.6237500000007
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 9,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 7,
+            "event_precision": 0.2222222222222222,
+            "event_recall": 0.5,
+            "median_delay_hours": 8.166666666666666,
+            "median_path_error_m": 230.86205,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 17:00:00",
+                "sensor": "n506",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 17:00:00",
+                "sensor": "n296",
+                "delay_hours": 7.916666666666667,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "objective": 0.3
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 60,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 57,
+            "event_precision": 0.05,
+            "event_recall": 1.0,
+            "median_delay_hours": 11.416666666666666,
+            "median_path_error_m": 1562.1684499999997,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.333333333333334,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 16:00:00",
+                "sensor": "n429",
+                "delay_hours": 12.916666666666666,
+                "path_error_m": 1958.9699999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 14:00:00",
+                "sensor": "n288",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 551.51355
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 60,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 58,
+            "event_precision": 0.03333333333333333,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 47.375,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-08 15:00:00",
+                "sensor": "n613",
+                "delay_hours": 83.33333333333333,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 14:00:00",
+                "sensor": "n752",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.12839506172839507
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 2,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 1,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 11.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 14:00:00",
+                "sensor": "n644",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 2,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 1,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 11.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 14:00:00",
+                "sensor": "n644",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.55
+        }
+      ]
+    },
+    {
+      "method": "peer_contrast",
+      "threshold": 3.0,
+      "persistence_hours": 3,
+      "objective": 0.41959962756052144,
+      "alerts": 56,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 11,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 9,
+            "event_precision": 0.18181818181818182,
+            "event_recall": 0.5,
+            "median_delay_hours": 5.166666666666667,
+            "median_path_error_m": 1568.2025000000003,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 15:00:00",
+                "sensor": "n506",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 13:00:00",
+                "sensor": "n4",
+                "delay_hours": 3.9166666666666665,
+                "path_error_m": 2872.6237500000007
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 11,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 9,
+            "event_precision": 0.18181818181818182,
+            "event_recall": 0.5,
+            "median_delay_hours": 6.166666666666667,
+            "median_path_error_m": 230.86205,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 15:00:00",
+                "sensor": "n506",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 15:00:00",
+                "sensor": "n296",
+                "delay_hours": 5.916666666666667,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "objective": 0.25833333333333336
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 44,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 41,
+            "event_precision": 0.06818181818181818,
+            "event_recall": 1.0,
+            "median_delay_hours": 7.333333333333333,
+            "median_path_error_m": 2129.8786999999998,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 11:00:00",
+                "sensor": "n410",
+                "delay_hours": 7.333333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 07:00:00",
+                "sensor": "n4",
+                "delay_hours": 4.416666666666667,
+                "path_error_m": 2827.41555
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 44,
+            "matched": 1,
+            "missed": 2,
+            "false_alerts": 43,
+            "event_precision": 0.022727272727272728,
+            "event_recall": 0.3333333333333333,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 128.10975,
+            "matches": [
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 12:00:00",
+                "sensor": "n752",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.11713221601489757
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 1,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 0,
+            "event_precision": 1.0,
+            "event_recall": 0.5,
+            "median_delay_hours": 18.416666666666668,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 21:00:00",
+                "sensor": "n644",
+                "delay_hours": 18.416666666666668,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 1,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 0,
+            "event_precision": 1.0,
+            "event_recall": 0.5,
+            "median_delay_hours": 18.416666666666668,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 21:00:00",
+                "sensor": "n644",
+                "delay_hours": 18.416666666666668,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.8833333333333334
+        }
+      ]
+    },
+    {
+      "method": "peer_contrast",
+      "threshold": 3.0,
+      "persistence_hours": 6,
+      "objective": 0.5197945845004669,
+      "alerts": 34,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 4,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 2,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 8.166666666666666,
+            "median_path_error_m": 1568.2025000000003,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 18:00:00",
+                "sensor": "n506",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 16:00:00",
+                "sensor": "n4",
+                "delay_hours": 6.916666666666667,
+                "path_error_m": 2872.6237500000007
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 4,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 2,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 9.166666666666666,
+            "median_path_error_m": 230.86205,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 18:00:00",
+                "sensor": "n506",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 18:00:00",
+                "sensor": "n296",
+                "delay_hours": 8.916666666666666,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "objective": 0.55
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 29,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 26,
+            "event_precision": 0.10344827586206896,
+            "event_recall": 1.0,
+            "median_delay_hours": 83.33333333333333,
+            "median_path_error_m": 2276.7085999999995,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-08 15:00:00",
+                "sensor": "n410",
+                "delay_hours": 83.33333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-31 13:00:00",
+                "sensor": "n54",
+                "delay_hours": 81.91666666666667,
+                "path_error_m": 2276.7085999999995
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-11 02:00:00",
+                "sensor": "n4",
+                "delay_hours": 95.41666666666667,
+                "path_error_m": 2827.41555
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 29,
+            "matched": 0,
+            "missed": 3,
+            "false_alerts": 29,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.12605042016806722
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 1,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 0,
+            "event_precision": 1.0,
+            "event_recall": 0.5,
+            "median_delay_hours": 21.416666666666668,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-07 00:00:00",
+                "sensor": "n644",
+                "delay_hours": 21.416666666666668,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 1,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 0,
+            "event_precision": 1.0,
+            "event_recall": 0.5,
+            "median_delay_hours": 21.416666666666668,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-07 00:00:00",
+                "sensor": "n644",
+                "delay_hours": 21.416666666666668,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.8833333333333334
+        }
+      ]
+    },
+    {
+      "method": "peer_contrast",
+      "threshold": 4.0,
+      "persistence_hours": 3,
+      "objective": 0.2253501400560224,
+      "alerts": 33,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 4,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 2,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 8.666666666666666,
+            "median_path_error_m": 1568.2025000000003,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 21:00:00",
+                "sensor": "n506",
+                "delay_hours": 12.416666666666666,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 14:00:00",
+                "sensor": "n4",
+                "delay_hours": 4.916666666666667,
+                "path_error_m": 2872.6237500000007
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 4,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 2,
+            "event_precision": 0.5,
+            "event_recall": 0.5,
+            "median_delay_hours": 12.166666666666666,
+            "median_path_error_m": 230.86205,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 21:00:00",
+                "sensor": "n506",
+                "delay_hours": 12.416666666666666,
+                "path_error_m": 263.78125
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 21:00:00",
+                "sensor": "n296",
+                "delay_hours": 11.916666666666666,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "objective": 0.55
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 29,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 26,
+            "event_precision": 0.10344827586206896,
+            "event_recall": 1.0,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 2106.82915,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 12:00:00",
+                "sensor": "n410",
+                "delay_hours": 8.333333333333334,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 15:00:00",
+                "sensor": "n410",
+                "delay_hours": 11.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 12:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 2106.82915
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 29,
+            "matched": 0,
+            "missed": 3,
+            "false_alerts": 29,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.12605042016806722
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.0
+        }
+      ]
+    },
+    {
+      "method": "peer_contrast",
+      "threshold": 4.0,
+      "persistence_hours": 6,
+      "objective": 0.05291005291005291,
+      "alerts": 15,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 4,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 4,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.0
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 15,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 13,
+            "event_precision": 0.13333333333333333,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 90.875,
+            "median_path_error_m": 2194.792,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-08 16:00:00",
+                "sensor": "n410",
+                "delay_hours": 84.33333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-11 04:00:00",
+                "sensor": "n4",
+                "delay_hours": 97.41666666666667,
+                "path_error_m": 2827.41555
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 15,
+            "matched": 0,
+            "missed": 3,
+            "false_alerts": 15,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.15873015873015872
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.0
+        }
+      ]
+    },
+    {
+      "method": "flow_supported",
+      "threshold": 2.0,
+      "persistence_hours": 3,
+      "objective": 0.14102798910491218,
+      "alerts": 173,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 41,
+            "matched": 2,
+            "missed": 2,
+            "false_alerts": 39,
+            "event_precision": 0.04878048780487805,
+            "event_recall": 0.5,
+            "median_delay_hours": 6.666666666666667,
+            "median_path_error_m": 286.84445,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 14:00:00",
+                "sensor": "n105",
+                "delay_hours": 5.416666666666667,
+                "path_error_m": 375.74604999999997
+              },
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 17:00:00",
+                "sensor": "n296",
+                "delay_hours": 7.916666666666667,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 41,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 40,
+            "event_precision": 0.024390243902439025,
+            "event_recall": 0.25,
+            "median_delay_hours": 7.916666666666667,
+            "median_path_error_m": 197.94285000000002,
+            "matches": [
+              {
+                "pipe": "p866",
+                "onset": "2018-06-01 09:05:00",
+                "alert": "2018-06-01 17:00:00",
+                "sensor": "n296",
+                "delay_hours": 7.916666666666667,
+                "path_error_m": 197.94285000000002
+              }
+            ]
+          },
+          "objective": 0.08452380952380953
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 126,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 123,
+            "event_precision": 0.023809523809523808,
+            "event_recall": 1.0,
+            "median_delay_hours": 6.416666666666667,
+            "median_path_error_m": 2129.8786999999998,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 10:00:00",
+                "sensor": "n410",
+                "delay_hours": 6.333333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 12:00:00",
+                "sensor": "n410",
+                "delay_hours": 8.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 09:00:00",
+                "sensor": "n31",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 2561.45165
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 126,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 124,
+            "event_precision": 0.015873015873015872,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 56.875,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 10:00:00",
+                "sensor": "n613",
+                "delay_hours": 6.333333333333333,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-11 14:00:00",
+                "sensor": "n752",
+                "delay_hours": 107.41666666666667,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.09625246548323471
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 6,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 5,
+            "event_precision": 0.16666666666666666,
+            "event_recall": 0.5,
+            "median_delay_hours": 6.416666666666667,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 09:00:00",
+                "sensor": "n644",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 6,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 5,
+            "event_precision": 0.16666666666666666,
+            "event_recall": 0.5,
+            "median_delay_hours": 6.416666666666667,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 09:00:00",
+                "sensor": "n644",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.24230769230769228
+        }
+      ]
+    },
+    {
+      "method": "flow_supported",
+      "threshold": 2.0,
+      "persistence_hours": 6,
+      "objective": 0.16674463937621833,
+      "alerts": 115,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 18,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 17,
+            "event_precision": 0.05555555555555555,
+            "event_recall": 0.25,
+            "median_delay_hours": 8.416666666666666,
+            "median_path_error_m": 375.74604999999997,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 17:00:00",
+                "sensor": "n105",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 375.74604999999997
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 18,
+            "matched": 0,
+            "missed": 4,
+            "false_alerts": 18,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.06578947368421052
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 93,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 90,
+            "event_precision": 0.03225806451612903,
+            "event_recall": 1.0,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 2129.8786999999998,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.333333333333334,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 15:00:00",
+                "sensor": "n410",
+                "delay_hours": 11.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 12:00:00",
+                "sensor": "n31",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 2561.45165
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 93,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 91,
+            "event_precision": 0.021505376344086023,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 9.875,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 13:00:00",
+                "sensor": "n613",
+                "delay_hours": 9.333333333333334,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 13:00:00",
+                "sensor": "n752",
+                "delay_hours": 10.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.10666666666666666
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 4,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 3,
+            "event_precision": 0.25,
+            "event_recall": 0.5,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 12:00:00",
+                "sensor": "n644",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 4,
+            "matched": 1,
+            "missed": 1,
+            "false_alerts": 3,
+            "event_precision": 0.25,
+            "event_recall": 0.5,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 83.38575,
+            "matches": [
+              {
+                "pipe": "p158",
+                "onset": "2018-10-06 02:35:00",
+                "alert": "2018-10-06 12:00:00",
+                "sensor": "n644",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 83.38575
+              }
+            ]
+          },
+          "objective": 0.3277777777777778
+        }
+      ]
+    },
+    {
+      "method": "flow_supported",
+      "threshold": 3.0,
+      "persistence_hours": 3,
+      "objective": 0.05583759674668765,
+      "alerts": 110,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 20,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 19,
+            "event_precision": 0.05,
+            "event_recall": 0.25,
+            "median_delay_hours": 6.416666666666667,
+            "median_path_error_m": 375.74604999999997,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 15:00:00",
+                "sensor": "n105",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 375.74604999999997
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 20,
+            "matched": 0,
+            "missed": 4,
+            "false_alerts": 20,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.05952380952380952
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 90,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 87,
+            "event_precision": 0.03333333333333333,
+            "event_recall": 1.0,
+            "median_delay_hours": 6.416666666666667,
+            "median_path_error_m": 2129.8786999999998,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 10:00:00",
+                "sensor": "n410",
+                "delay_hours": 6.333333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 09:00:00",
+                "sensor": "n31",
+                "delay_hours": 6.416666666666667,
+                "path_error_m": 2561.45165
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 90,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 88,
+            "event_precision": 0.022222222222222223,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 8.375,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 12:00:00",
+                "sensor": "n613",
+                "delay_hours": 8.333333333333334,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 11:00:00",
+                "sensor": "n752",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.10798898071625344
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.0
+        }
+      ]
+    },
+    {
+      "method": "flow_supported",
+      "threshold": 3.0,
+      "persistence_hours": 6,
+      "objective": 0.09633198727361723,
+      "alerts": 63,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 7,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 6,
+            "event_precision": 0.14285714285714285,
+            "event_recall": 0.25,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 375.74604999999997,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 18:00:00",
+                "sensor": "n105",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 375.74604999999997
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 7,
+            "matched": 0,
+            "missed": 4,
+            "false_alerts": 7,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.15625
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 56,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 53,
+            "event_precision": 0.05357142857142857,
+            "event_recall": 1.0,
+            "median_delay_hours": 11.416666666666666,
+            "median_path_error_m": 1562.1684499999997,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.333333333333334,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 16:00:00",
+                "sensor": "n410",
+                "delay_hours": 12.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 14:00:00",
+                "sensor": "n288",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 551.51355
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 56,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 54,
+            "event_precision": 0.03571428571428571,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 47.375,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-08 15:00:00",
+                "sensor": "n613",
+                "delay_hours": 83.33333333333333,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 14:00:00",
+                "sensor": "n752",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.1327459618208517
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.0
+        }
+      ]
+    },
+    {
+      "method": "flow_supported",
+      "threshold": 4.0,
+      "persistence_hours": 3,
+      "objective": 0.08319390819390819,
+      "alerts": 73,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 9,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 8,
+            "event_precision": 0.1111111111111111,
+            "event_recall": 0.25,
+            "median_delay_hours": 9.416666666666666,
+            "median_path_error_m": 375.74604999999997,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 18:00:00",
+                "sensor": "n105",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 375.74604999999997
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 9,
+            "matched": 0,
+            "missed": 4,
+            "false_alerts": 9,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.125
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 64,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 61,
+            "event_precision": 0.046875,
+            "event_recall": 1.0,
+            "median_delay_hours": 8.416666666666666,
+            "median_path_error_m": 1562.1684499999997,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 11:00:00",
+                "sensor": "n410",
+                "delay_hours": 7.333333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-28 13:00:00",
+                "sensor": "n410",
+                "delay_hours": 9.916666666666666,
+                "path_error_m": 2129.8786999999998
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 11:00:00",
+                "sensor": "n288",
+                "delay_hours": 8.416666666666666,
+                "path_error_m": 551.51355
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 64,
+            "matched": 2,
+            "missed": 1,
+            "false_alerts": 62,
+            "event_precision": 0.03125,
+            "event_recall": 0.6666666666666666,
+            "median_delay_hours": 8.875,
+            "median_path_error_m": 149.71735,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-05 12:00:00",
+                "sensor": "n613",
+                "delay_hours": 8.333333333333334,
+                "path_error_m": 171.32495
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 12:00:00",
+                "sensor": "n752",
+                "delay_hours": 9.416666666666666,
+                "path_error_m": 128.10975
+              }
+            ]
+          },
+          "objective": 0.12458172458172459
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.0
+        }
+      ]
+    },
+    {
+      "method": "flow_supported",
+      "threshold": 4.0,
+      "persistence_hours": 6,
+      "objective": 0.15344571670907547,
+      "alerts": 35,
+      "folds": [
+        {
+          "start": "2018-04-01",
+          "end_exclusive": "2018-07-01",
+          "temporal": {
+            "events": 4,
+            "alerts": 3,
+            "matched": 1,
+            "missed": 3,
+            "false_alerts": 2,
+            "event_precision": 0.3333333333333333,
+            "event_recall": 0.25,
+            "median_delay_hours": 12.416666666666666,
+            "median_path_error_m": 375.74604999999997,
+            "matches": [
+              {
+                "pipe": "p538",
+                "onset": "2018-05-18 08:35:00",
+                "alert": "2018-05-18 21:00:00",
+                "sensor": "n105",
+                "delay_hours": 12.416666666666666,
+                "path_error_m": 375.74604999999997
+              }
+            ]
+          },
+          "spatial": {
+            "events": 4,
+            "alerts": 3,
+            "matched": 0,
+            "missed": 4,
+            "false_alerts": 3,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.3125
+        },
+        {
+          "start": "2018-07-01",
+          "end_exclusive": "2018-10-01",
+          "temporal": {
+            "events": 3,
+            "alerts": 32,
+            "matched": 3,
+            "missed": 0,
+            "false_alerts": 29,
+            "event_precision": 0.09375,
+            "event_recall": 1.0,
+            "median_delay_hours": 43.916666666666664,
+            "median_path_error_m": 1562.1684499999997,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-08 15:00:00",
+                "sensor": "n410",
+                "delay_hours": 83.33333333333333,
+                "path_error_m": 1562.1684499999997
+              },
+              {
+                "pipe": "p810",
+                "onset": "2018-07-28 03:05:00",
+                "alert": "2018-07-29 23:00:00",
+                "sensor": "n4",
+                "delay_hours": 43.916666666666664,
+                "path_error_m": 2850.465099999999
+              },
+              {
+                "pipe": "p183",
+                "onset": "2018-08-07 02:35:00",
+                "alert": "2018-08-07 14:00:00",
+                "sensor": "n288",
+                "delay_hours": 11.416666666666666,
+                "path_error_m": 551.51355
+              }
+            ]
+          },
+          "spatial": {
+            "events": 3,
+            "alerts": 32,
+            "matched": 1,
+            "missed": 2,
+            "false_alerts": 31,
+            "event_precision": 0.03125,
+            "event_recall": 0.3333333333333333,
+            "median_delay_hours": 84.33333333333333,
+            "median_path_error_m": 171.32495,
+            "matches": [
+              {
+                "pipe": "p654",
+                "onset": "2018-07-05 03:40:00",
+                "alert": "2018-07-08 16:00:00",
+                "sensor": "n613",
+                "delay_hours": 84.33333333333333,
+                "path_error_m": 171.32495
+              }
+            ]
+          },
+          "objective": 0.14783715012722645
+        },
+        {
+          "start": "2018-10-01",
+          "end_exclusive": "2019-01-01",
+          "temporal": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "spatial": {
+            "events": 2,
+            "alerts": 0,
+            "matched": 0,
+            "missed": 2,
+            "false_alerts": 0,
+            "event_precision": 0.0,
+            "event_recall": 0.0,
+            "median_delay_hours": null,
+            "median_path_error_m": null,
+            "matches": []
+          },
+          "objective": 0.0
+        }
+      ]
+    }
+  ],
+  "chosen": {
+    "method": "peer_contrast",
+    "threshold": 3.0,
+    "persistence_hours": 6,
+    "objective": 0.5197945845004669,
+    "alerts": 34,
+    "folds": [
+      {
+        "start": "2018-04-01",
+        "end_exclusive": "2018-07-01",
+        "temporal": {
+          "events": 4,
+          "alerts": 4,
+          "matched": 2,
+          "missed": 2,
+          "false_alerts": 2,
+          "event_precision": 0.5,
+          "event_recall": 0.5,
+          "median_delay_hours": 8.166666666666666,
+          "median_path_error_m": 1568.2025000000003,
+          "matches": [
+            {
+              "pipe": "p538",
+              "onset": "2018-05-18 08:35:00",
+              "alert": "2018-05-18 18:00:00",
+              "sensor": "n506",
+              "delay_hours": 9.416666666666666,
+              "path_error_m": 263.78125
+            },
+            {
+              "pipe": "p866",
+              "onset": "2018-06-01 09:05:00",
+              "alert": "2018-06-01 16:00:00",
+              "sensor": "n4",
+              "delay_hours": 6.916666666666667,
+              "path_error_m": 2872.6237500000007
+            }
+          ]
+        },
+        "spatial": {
+          "events": 4,
+          "alerts": 4,
+          "matched": 2,
+          "missed": 2,
+          "false_alerts": 2,
+          "event_precision": 0.5,
+          "event_recall": 0.5,
+          "median_delay_hours": 9.166666666666666,
+          "median_path_error_m": 230.86205,
+          "matches": [
+            {
+              "pipe": "p538",
+              "onset": "2018-05-18 08:35:00",
+              "alert": "2018-05-18 18:00:00",
+              "sensor": "n506",
+              "delay_hours": 9.416666666666666,
+              "path_error_m": 263.78125
+            },
+            {
+              "pipe": "p866",
+              "onset": "2018-06-01 09:05:00",
+              "alert": "2018-06-01 18:00:00",
+              "sensor": "n296",
+              "delay_hours": 8.916666666666666,
+              "path_error_m": 197.94285000000002
+            }
+          ]
+        },
+        "objective": 0.55
+      },
+      {
+        "start": "2018-07-01",
+        "end_exclusive": "2018-10-01",
+        "temporal": {
+          "events": 3,
+          "alerts": 29,
+          "matched": 3,
+          "missed": 0,
+          "false_alerts": 26,
+          "event_precision": 0.10344827586206896,
+          "event_recall": 1.0,
+          "median_delay_hours": 83.33333333333333,
+          "median_path_error_m": 2276.7085999999995,
+          "matches": [
+            {
+              "pipe": "p654",
+              "onset": "2018-07-05 03:40:00",
+              "alert": "2018-07-08 15:00:00",
+              "sensor": "n410",
+              "delay_hours": 83.33333333333333,
+              "path_error_m": 1562.1684499999997
+            },
+            {
+              "pipe": "p810",
+              "onset": "2018-07-28 03:05:00",
+              "alert": "2018-07-31 13:00:00",
+              "sensor": "n54",
+              "delay_hours": 81.91666666666667,
+              "path_error_m": 2276.7085999999995
+            },
+            {
+              "pipe": "p183",
+              "onset": "2018-08-07 02:35:00",
+              "alert": "2018-08-11 02:00:00",
+              "sensor": "n4",
+              "delay_hours": 95.41666666666667,
+              "path_error_m": 2827.41555
+            }
+          ]
+        },
+        "spatial": {
+          "events": 3,
+          "alerts": 29,
+          "matched": 0,
+          "missed": 3,
+          "false_alerts": 29,
+          "event_precision": 0.0,
+          "event_recall": 0.0,
+          "median_delay_hours": null,
+          "median_path_error_m": null,
+          "matches": []
+        },
+        "objective": 0.12605042016806722
+      },
+      {
+        "start": "2018-10-01",
+        "end_exclusive": "2019-01-01",
+        "temporal": {
+          "events": 2,
+          "alerts": 1,
+          "matched": 1,
+          "missed": 1,
+          "false_alerts": 0,
+          "event_precision": 1.0,
+          "event_recall": 0.5,
+          "median_delay_hours": 21.416666666666668,
+          "median_path_error_m": 83.38575,
+          "matches": [
+            {
+              "pipe": "p158",
+              "onset": "2018-10-06 02:35:00",
+              "alert": "2018-10-07 00:00:00",
+              "sensor": "n644",
+              "delay_hours": 21.416666666666668,
+              "path_error_m": 83.38575
+            }
+          ]
+        },
+        "spatial": {
+          "events": 2,
+          "alerts": 1,
+          "matched": 1,
+          "missed": 1,
+          "false_alerts": 0,
+          "event_precision": 1.0,
+          "event_recall": 0.5,
+          "median_delay_hours": 21.416666666666668,
+          "median_path_error_m": 83.38575,
+          "matches": [
+            {
+              "pipe": "p158",
+              "onset": "2018-10-06 02:35:00",
+              "alert": "2018-10-07 00:00:00",
+              "sensor": "n644",
+              "delay_hours": 21.416666666666668,
+              "path_error_m": 83.38575
+            }
+          ]
+        },
+        "objective": 0.8833333333333334
+      }
+    ]
+  },
+  "config_sha256": "f02836d064e4b5b1af84a4ab2b681c3dcdd99d72235b7b08b4cda0aadd112adc"
+}
