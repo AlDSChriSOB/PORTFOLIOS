@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "commit": "f23950a4e0c2dd7042dbd2dfe445f7037d97cca8",
+  "workflow_run": "https://github.com/AlDSChriSOB/Smart-Meter-Operations-Manager/actions/runs/46806445403",
+  "tests": 15,
+  "database": "PostgreSQL 17.6",
+  "checks": [
+    "Source integrity and idempotent real-data import",
+    "Atomic conflict rejection and concurrency",
+    "Full assigned / in-progress / completed inspection workflow",
+    "Desktop and mobile browser, zero JavaScript errors",
+    "CSV and audited JSON downloads",
+    "Completed inspection persisted through application restart"
+  ],
+  "limitations": "Historical sample and explicit review rules; no field validation or confirmed fault/theft labels."
+}

@@ -32,7 +32,7 @@
     "id": 3,
     "title": "Smart Meter Monitoring & Inspection Manager",
     "path": "projects/03-meter-loss",
-    "status": "specified; implementation pending",
+    "status": "application verified: 15 PostgreSQL tests, browser exports and restart persistence passed",
     "sources": [
       "SGCC",
       "London household meters",
@@ -41,13 +41,15 @@
     "data_contract": "Consumption does not establish theft; London/CER data do not automatically provide theft labels. Access and reuse terms need verification.",
     "evaluation": "Customer-disjoint and chronological evaluation; PR-AUC, calibration and precision at inspection budget.",
     "deliverables": "Verified consumption import, monitoring dashboard, ranked inspection orders, assignments/status/audit/export, API and tested deployment; no research manuscript",
-    "delivery_style": "practical application and operational workflow; not research-based"
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "repository": "https://github.com/AlDSChriSOB/Smart-Meter-Operations-Manager"
   },
   {
     "id": 4,
-    "title": "Emergency Response & Ambulance Dispatch Demand Forecaster",
+    "title": "Emergency Workload & Shift Planner",
     "path": "projects/04-emergency-dispatch",
-    "status": "specified; implementation pending",
+    "status": "application verified: 11 PostgreSQL tests, browser exports and restart persistence passed",
     "sources": [
       "NYC EMS",
       "Seattle Fire 911",
@@ -56,7 +58,10 @@
     ],
     "data_contract": "Incident demand, dispatch and arrival times are distinct; suppress sensitive location details.",
     "evaluation": "Spatial/temporal holdouts; count deviance, forecast coverage; paired simulator seeds for response-time comparisons.",
-    "deliverables": "H3 demand model, SimPy relocation experiments and Streamlit"
+    "deliverables": "Observed coarse-zone workload, forward-only demand forecast, crew-capacity scenarios, draft/review/approval workflow, audited staffing manifests, PostgreSQL and browser deployment checks",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "repository": "https://github.com/AlDSChriSOB/Emergency-Workload-Shift-Planner"
   },
   {
     "id": 5,
@@ -70,8 +75,11 @@
       "OpenStreetMap/OSRM"
     ],
     "data_contract": "Monthly tonnage cannot label individual bin fill levels; road routing requires vehicle/access constraints.",
-    "evaluation": "Hold out bins and dates; fill MAE, overflow rate, distance and capacity violations against fixed routes.",
-    "deliverables": "Fill predictor, OR-Tools VRP, FastAPI, Folium and dispatch manifests"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Plan collection from verified bin locations and observed fill telemetry, validate vehicle limits, assign routes, record missed/completed stops and export manifests.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Waste Collection Route Manager"
   },
   {
     "id": 6,
@@ -84,8 +92,11 @@
       "TfL"
     ],
     "data_contract": "Vehicle location and trip updates do not necessarily contain passenger counts; crowding requires occupancy observations.",
-    "evaluation": "Forward service-day splits; delay MAE, propagation PR-AUC and arrival interval coverage.",
-    "deliverables": "Kafka ingestion, CatBoost, Redis and arrival-confidence API"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Import observed service updates, monitor delays, assign interventions and export a shift log; crowding only when occupancy is observed.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Transit Service Control Desk"
   },
   {
     "id": 7,
@@ -98,8 +109,11 @@
       "Azure predictive maintenance"
     ],
     "data_contract": "Distinguish real fleets from simulated C-MAPSS and synthetic Azure records; avoid future maintenance leakage.",
-    "evaluation": "Engine/fleet-disjoint splits; censoring-aware survival metrics, RUL MAE and interval coverage.",
-    "deliverables": "Signal features, CNN/survival models, InfluxDB and maintenance tickets"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Inspect real equipment condition history, prioritise maintenance, assign technicians and record outcomes; remaining-life claims require measured run-to-failure evidence.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Maintenance Workorder Manager"
   },
   {
     "id": 8,
@@ -112,8 +126,11 @@
       "Severstal"
     ],
     "data_contract": "Category-level image labels and pixel masks are different supervision; disclose augmentation as synthetic.",
-    "evaluation": "Product-disjoint evaluation; pixel/image AUROC, localisation metrics and measured device-specific FP32/INT8 latency.",
-    "deliverables": "YOLO, augmentation, ONNX/TensorRT benchmark and inspection UI"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Review real product images and defect detections, record accept/reject decisions, maintain inspection history and export QA batches.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Production Visual Inspection Desk"
   },
   {
     "id": 9,
@@ -126,8 +143,11 @@
       "Tennessee Eastman"
     ],
     "data_contract": "Observational feature importance does not identify causal setpoint changes; constrain recommendations to observed feasible support.",
-    "evaluation": "Temporal batch holdout; PR-AUC, yield calibration and simulator-validated constraints.",
-    "deliverables": "LightGBM, Optuna/BoTorch, SHAP and setpoint dashboard"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Inspect actual process measurements and pass/fail labels, review risk, record batch dispositions and export QA investigations; no unvalidated causal setpoint claims.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Manufacturing Yield Review Console"
   },
   {
     "id": 10,
@@ -141,8 +161,11 @@
       "World Bank LPI"
     ],
     "data_contract": "Remove post-shipment delay/status fields; late-delivery labels do not establish in-full performance.",
-    "evaluation": "Time and supplier holdouts; PR-AUC, Brier score, lead-time error and reorder service levels.",
-    "deliverables": "DVC, XGBoost, PostgreSQL, FastAPI and automated alerts"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Monitor real shipment timing, score pre-dispatch delay risk, assign supplier follow-ups and export delivery exceptions; OTIF only with actual in-full labels.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Supply Chain Delivery Control Tower"
   },
   {
     "id": 11,
@@ -155,8 +178,11 @@
       "H&M"
     ],
     "data_contract": "Kaggle terms/access must be checked; H&M transactions do not establish lost sales or stock availability.",
-    "evaluation": "Rolling origins; seasonal baselines, hierarchical scaled error, pinball loss and stockout/holding-cost simulation.",
-    "deliverables": "LightGBM, Prophet, MLflow, REST quantiles and stockout app"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Forecast real sales, enter explicit stock/lead-time assumptions, review replenishment recommendations and export purchase proposals.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Retail Replenishment Workstation"
   },
   {
     "id": 12,
@@ -169,8 +195,11 @@
       "Telco churn"
     ],
     "data_contract": "Randomised conversion uplift is not churn uplift; Telco lacks randomised treatment labels. Do not invent RFM fields.",
-    "evaluation": "Separate churn and treatment-effect tasks; held-out AUUC/Qini with uncertainty and propensity-aware policy value.",
-    "deliverables": "Churn risk model, uplift policy scoring and CRM webhook simulator"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Score actual churn-labelled records, create outreach worklists, record outcomes and export CRM actions; treatment effects only from verified treatment data.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Customer Retention Operations"
   },
   {
     "id": 13,
@@ -183,8 +212,11 @@
       "Freddie Mac"
     ],
     "data_contract": "PD alone cannot establish LGD or EAD; define outcome horizon, recovery fields and censoring.",
-    "evaluation": "Out-of-time vintages; PR-AUC, calibration, Brier score, LGD error and expected-loss validation.",
-    "deliverables": "Calibrated scoring API, drift monitoring and retraining workflow"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Review calibrated risk on real labelled records, document human decisions and export an audit; no automatic lending or fabricated recovery fields.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Credit Risk Review Workbench"
   },
   {
     "id": 14,
@@ -197,8 +229,11 @@
       "Elliptic"
     ],
     "data_contract": "PaySim is synthetic; graph/time leakage and delayed fraud labels require explicit controls.",
-    "evaluation": "Forward event-time splits; precision at review budget, PR-AUC, throughput and p95/p99 latency.",
-    "deliverables": "Kafka replay, stateful aggregation, scoring and Grafana"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Replay real transactions, flag review candidates, manage investigation cases and export outcomes; delayed labels and review budgets remain explicit.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Transaction Fraud Case Manager"
   },
   {
     "id": 15,
@@ -211,8 +246,11 @@
       "Alpha Vantage/Polygon"
     ],
     "data_contract": "Handle adjusted prices, trading calendars, corporate actions, macro release vintages and provider terms.",
-    "evaluation": "Rolling GARCH vs sequence models; QLIKE, quantile loss, VaR exceedance and independence tests.",
-    "deliverables": "Scheduled ingestion, DuckDB, stress tests and Streamlit"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Import actual market prices, enter a demonstration portfolio, calculate risk and stress scenarios, review breaches and export reports.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Portfolio Risk Monitor"
   },
   {
     "id": 16,
@@ -225,8 +263,11 @@
       "Binance/Coinbase"
     ],
     "data_contract": "Snapshots require sequence-aware reconstruction; microsecond inference must be measured on named hardware, excluding neither hidden work nor preprocessing.",
-    "evaluation": "Day-disjoint chronological splits; macro-F1, calibration, fee-aware paper simulation and latency percentiles.",
-    "deliverables": "Order-flow features, LightGBM/PyTorch, ONNX and FastAPI"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Ingest observed order book snapshots, check sequence/freshness, track liquidity and record alerts; no autonomous trades or invented performance.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Order Book Liquidity Monitor"
   },
   {
     "id": 17,
@@ -239,8 +280,11 @@
       "Ofgem/EPA"
     ],
     "data_contract": "Respect EDGAR identity/rate requirements; version regulations; evaluate citations against retrieved passages.",
-    "evaluation": "Frozen question set; retrieval recall, grounded answer/citation accuracy, abstention and RAGAS with judge/version disclosure.",
-    "deliverables": "Hybrid retrieval, reranker, Qdrant/pgvector and CI evaluation"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Ingest versioned official documents, retrieve attributable passages, answer with supported citations and save reviewed guidance.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Regulatory Knowledge Desk"
   },
   {
     "id": 18,
@@ -253,8 +297,11 @@
       "DocLayNet"
     ],
     "data_contract": "Contracts, receipts and layout labels require distinct schemas and task-specific evaluation; check reuse rights.",
-    "evaluation": "Document/template-disjoint splits; field exact match/F1, schema failure and human-review coverage-risk curves.",
-    "deliverables": "Layout parser, fine-tuned SLM, Pydantic validation and confidence routing"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Upload real licensed documents, extract fields into a validated schema, route uncertainties to human review and export approved records.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Document Intake Review Desk"
   },
   {
     "id": 19,
@@ -268,8 +315,11 @@
       "MIMII"
     ],
     "data_contract": "Species, urban events and machine faults are distinct label spaces; recordings from one source must not cross splits.",
-    "evaluation": "Recording/site-disjoint folds; macro-F1, PR-AUC and noise robustness with confidence intervals.",
-    "deliverables": "Mel features, AST, SpecAugment, Gradio and Docker"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Inspect real machine recordings and acoustic scores, review anomalies, create maintenance cases and export outcomes; keep source label meanings separate.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Acoustic Condition Monitoring Desk"
   },
   {
     "id": 20,
@@ -282,7 +332,10 @@
       "NHS England A&E"
     ],
     "data_contract": "MIMIC-IV requires credentialing/training/DUA; public UCI offers an initial route. NHS aggregates cannot label patient readmissions.",
-    "evaluation": "Patient-disjoint temporal validation; calibration, PR-AUC, subgroup uncertainty and queue occupancy/wait-time validation.",
-    "deliverables": "Calibrated XGBoost, SHAP, SimPy, FastAPI and Streamlit"
+    "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
+    "deliverables": "Forecast observed aggregate workload, enter staffing/bed assumptions, review capacity scenarios and export an audited plan; patient risk is a separate validated task.",
+    "delivery_style": "workplace application and operational workflow; no academic research manuscript",
+    "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
+    "workplace_product": "Hospital Capacity Planning Desk"
   }
 ]

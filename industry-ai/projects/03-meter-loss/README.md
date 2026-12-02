@@ -1,28 +1,52 @@
-# 03. Smart Meter Monitoring & Inspection Manager
+# Smart Meter Operations Manager
 
-Delivery style: **practical application and business workflow; no research manuscript or novelty claim**. Status: product scope agreed; implementation follows Project 02.
+A workplace application for an energy analyst to review consumption, prioritise inspections, assign an owner, record findings and export an audited management report. Python, Polars, FastAPI and PostgreSQL; a responsive browser workspace is included.
 
-## Intended user outcome
+![Meter operations workspace](evidence/desktop.png)
 
-An energy analyst imports verified meter-consumption records, sees data-quality issues and unusual consumption patterns, reviews meter history, creates a prioritised inspection order, assigns an owner, records the inspection outcome and exports a management report.
+[Verified deployment run](https://github.com/AlDSChriSOB/Smart-Meter-Operations-Manager/actions/runs/46806445403): 15 PostgreSQL tests passed, desktop/mobile browser workflow and restart persistence passed. `VERIFICATION.json` identifies the tested application commit.
 
-## Application deliverables
+## Run the application
 
-- Validated CSV import and scheduled/provider ingestion with source attribution, units and meter identifiers.
-- Operational overview of consumption, missing/flat readings and unusual changes, with meter/date filters.
-- Ranked inspection queue with clear reasons, meter history and configurable inspection capacity.
-- Persistent inspection assignments, status changes, notes and an audit log.
-- Exportable inspection lists and business reports, documented API, Docker deployment and user guide.
-- Meaningful import, workflow, scoring, persistence and browser tests, including a clean deployment check.
+```bash
+python configure.py
+docker compose up --build -d --wait
+```
 
-## Data and decisions
+Open http://localhost:8003. Copy `APP_TOKEN` from the generated `.env` into the operator-key field, then choose **Load real-data demonstration**. The generated credentials are private local configuration; never commit `.env`. PostgreSQL state is retained in the `meter-db` volume. `docker compose down` stops the application without deleting that volume. Deployment binds to localhost; configure HTTPS and your organisation's access controls before exposing it to a network.
 
-Use genuinely available, licensed consumption data. London household or Irish CER consumption can support monitoring and anomaly triage; they do not prove theft. SGCC supervised labels can support a separate classifier only if access, licence and outcome meaning are verified. No synthetic consumption, invented theft labels or unearned accuracy claims. Until verified labels exist, label the product output as an **inspection candidate**, not an accusation or confirmed loss.
+For a local Python demonstration with SQLite:
 
-## Implementation direction
+```bash
+python -m pip install -r requirements.txt
+python run.py
+```
 
-Python/Polars ingestion, PostgreSQL persistence, FastAPI and a usable web interface. Use a model only where it improves the operational workflow. XGBoost/SHAP can support an appropriately labelled classifier; experiment tracking stays behind the application interface. Software validation, trustworthy data and user tasks are required, but academic papers, literature reviews, hypotheses and publication-style experiments are not deliverables.
+The local Python command uses SQLite under `state/`. Set `APP_TOKEN` before starting it to require the operator key. The Docker deployment always requires a key. API documentation is at `/docs`; supply the `X-Operator-Key` header for protected endpoints.
 
-## Completion check
+## A complete shift workflow
 
-A user can import the supplied real dataset, identify an actionable meter issue, create and complete an inspection order, export the results, restart without losing state and deploy from the documented instructions. Screenshots, tests and deployment results demonstrate those tasks.
+1. Load the supplied real readings or import a CSV with `meter_id,timestamp,kwh`. Values are half-hour energy, not cumulative meter registers. Supply the provider and timezone. Explicit timestamp offsets avoid daylight-saving ambiguity.
+2. Review the ranked list, consumption history and coverage. The sample's MAC000016 history ends at a publisher partition boundary. Its stale-feed flag prompts a request for complete source coverage; it does not establish a real outage.
+3. Create an inspection, assign an owner and set a due date. Move assigned work to in progress, then complete it with an outcome and a decision note.
+4. Export inspections as CSV and the audit report as JSON. Update the review thresholds and daily inspection capacity with a documented reason when shift priorities change.
+
+Conflicting readings are rejected as one transaction. Identical duplicates and repeated imports are handled without double counting. The application prevents two active orders for one meter. Version checks prevent one operator from silently overwriting another operator's decision. Inspection history and rule changes remain auditable after a restart.
+
+## Real data and interpretation
+
+The bundled sample comes from [UK Power Networks / Greater London Authority, Low Carbon London](https://data.london.gov.uk/dataset/smartmeter-energy-consumption-data-in-london-households-vqm0d), published under Creative Commons Attribution. It contains 31,894 source rows for 12 anonymised meters in January–February 2013; 22 identical duplicates produce **31,872 unique readings**. No measurements or outcome labels were invented. No addresses or household demographics are bundled. This historical convenience sample is not a representative live fleet.
+
+`data/provenance.json` records the publisher URL, exact ZIP member, source and derived hashes, transformations and limitations. `python ingest_source.py` reproduces the subset from the publisher's archive using HTTP range requests. Network availability is required for refresh; the application and checks work offline with the bundled sample.
+
+Flags use explicit coverage, flat-reading and recent-versus-prior-week consumption rules, relative to the dataset's latest timestamp. They identify items for review, not theft or confirmed meter faults. Recorded outcomes are operator decisions, not independently validated labels. No savings, accuracy or field reliability claim is made from this demonstration. Imports are operator initiated; an authenticated provider feed is an integration task for a real deployment.
+
+## Verification
+
+```bash
+PYTHONPATH=runtime python -m pytest tests -q
+```
+
+The suite covers the real-data hash and import, atomic rejection, duplicate handling, authentication, daylight-saving intervals, concurrent inspection creation, the full inspection lifecycle, optimistic concurrency, settings, safe CSV exports and persistence across clients. The verification workflow also runs these against a disposable PostgreSQL database, exercises the browser at desktop/mobile sizes, downloads exports and checks that completed work survives an application restart. Test receipts and screenshots are attached to the workflow run; a passing local unit suite alone does not prove deployment checks passed.
+
+For manual deployment verification, set `APP_TOKEN` to the configured key and run `TEST_PROJECT_ROOT=. python verify_application.py`, then `TEST_PROJECT_ROOT=. python verify_application.py --browser`. Use a fresh disposable workspace for this scripted inspection scenario. Browser verification requires Playwright and Chrome. Production database migrations, individual user identities and provider-specific ingestion should be assessed before organisation-wide rollout.

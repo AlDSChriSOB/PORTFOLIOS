@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:17.6
+    environment:
+      POSTGRES_DB: ${DB_NAME:-workspace}
+      POSTGRES_USER: workspace
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Run python configure.py first}
+    ports: ['127.0.0.1:${PG_PORT:-5434}:5432']
+    volumes: [planner-db:/var/lib/postgresql/data]
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U workspace -d "$${POSTGRES_DB}"']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgresql://workspace:${DB_PASSWORD}@db:5432/${DB_NAME:-workspace}
+      APP_TOKEN: ${APP_TOKEN:?Run python configure.py first}
+    ports: ['127.0.0.1:${PORT:-8004}:8000']
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ['CMD', 'python', '-c', "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+volumes:
+  planner-db:

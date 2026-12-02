@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "commit": "f6c99fb60b2841dcb2f68d428d3fd4224559065e",
+  "workflow_run": "https://github.com/AlDSChriSOB/Emergency-Workload-Shift-Planner/actions/runs/46807375773",
+  "tests": 11,
+  "database": "PostgreSQL 17.6",
+  "checks": [
+    "Real source counts and hash",
+    "Forward-only demand forecasting and baseline comparison",
+    "Crew-budget constraints, plan review and immutable approval",
+    "Concurrent update protection and audit history",
+    "Desktop/mobile Chrome; manifest and audited report downloads",
+    "Approval persisted through application restart"
+  ],
+  "limitations": "Historical fire-department workload, not observed ambulance response. Staffing uses entered service-duration assumptions; no live dispatch or staffing-effectiveness claim."
+}

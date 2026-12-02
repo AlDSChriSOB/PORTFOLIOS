@@ -1,0 +1,20 @@
+{
+  "publisher": "City of Seattle, Seattle Fire Department",
+  "catalogue": "https://data.seattle.gov/Public-Safety/Seattle-Real-Time-Fire-911-Calls/kzjm-xkqj",
+  "api": "https://data.seattle.gov/resource/kzjm-xkqj.json",
+  "license": "Public Domain",
+  "period_local": {
+    "start": "2025-07-01",
+    "end_exclusive": "2025-10-01"
+  },
+  "timezone": "America/Los_Angeles",
+  "source_rows": 29373,
+  "derived_rows": 13916,
+  "unlocated_calls": 36,
+  "source_response_sha256": "9d27bcf7018458b073d5b558ba67b8dcc042922b2d0ca3e92f85d2fd27b98cbc",
+  "derived_csv_sha256": "fd9f61573d6eb2a32b41bdb174ee42dacd9af382f8917289e4ad14366e4edfe4",
+  "h3_resolution": 6,
+  "retrieved_utc": "2026-12-02T03:59:00.696760+00:00",
+  "transformations": "Select call timestamp and coordinates only; discard coordinates immediately after coarse H3 resolution-6 grouping. Aggregate hourly counts; exclude addresses, incident IDs and response types. Floating source timestamps interpreted as America/Los_Angeles. Missing/out-of-area coordinates remain in an unlocated zone. No incident counts invented.",
+  "limitations": "Historical fire-department dispatch workload, not ambulance-only demand or medical severity. No arrival times, service durations, staff roster or vehicle positions supplied. Capacity scenarios use explicitly entered assumptions and do not predict observed response times."
+}
