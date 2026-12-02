@@ -1,0 +1,26 @@
+{
+  "original": "https://microdata.nigerianstat.gov.ng/index.php/catalog/143/download/1270",
+  "catalogue": "https://microdata.nigerianstat.gov.ng/index.php/catalog/143/related-materials",
+  "checked_later": "https://microdata.nigerianstat.gov.ng/index.php/catalog/143/download/1351",
+  "checked_later_sheets": {
+    "Capital_importation_Q2_2025_Tables.xlsx": [
+      "Table 1 Cap Impt by Type",
+      "Table 2 Cap Import by Sector",
+      "Tab3 Import by countryoforigin",
+      "Tab 4 Cap import by Bank"
+    ],
+    "Capital_importation_Q3_2025_Tables.xlsx": [
+      "Table 1 Cap Impt by Type",
+      "Table 2 Cap Import by Sector",
+      "Tab3 Import by countryoforigin",
+      "Tab 4 Cap import by Bank"
+    ]
+  },
+  "archive_sha256": "5f952d08d04b9a396a2739a4e07c817afe59757347316c82e587139f7a567f6b",
+  "later_archive_sha256": "c56bc59d401ff85d2e33eb04bb0b2cb09b9baa6d7053fff73c49e77f54e77432",
+  "workbook": "CAPITAL IMPORTATION template_Q1_2025.xlsx",
+  "sheet": "Tab 4 cap import by destination",
+  "comparison_sheet": "Table 1 Cap Impt by Type",
+  "retrieved_utc": "2026-12-02T16:46:58.667814+00:00",
+  "transformation": "Extract official aggregate worksheet; normalize quarter headers; preserve blanks separately; do not redistribute workbook."
+}

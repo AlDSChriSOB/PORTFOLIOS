@@ -1,0 +1,21 @@
+{
+  "source": "https://www.dhsprogram.com/pubs/pdf/FR395/FR395.pdf",
+  "title": "Nigeria DHS 2024 Final Report",
+  "tables": {
+    "water": [
+      "16.2",
+      "Drinking water service ladder"
+    ],
+    "sanitation": [
+      "16.7",
+      "Sanitation service ladder"
+    ],
+    "sufficiency": [
+      "16.4",
+      "Availability of sufficient drinking water"
+    ]
+  },
+  "raw_sha256": "a64e7f6d5dbdff17cb371e2e320de985a142137d6d86b7bcb85b5e1cb019a16e",
+  "retrieved_utc": "2026-12-02T16:46:28.834893+00:00",
+  "method": "pdftotext -layout; find exact full table; extract only published aggregate percentages and weighted denominators; cross-check location and denominator across tables"
+}

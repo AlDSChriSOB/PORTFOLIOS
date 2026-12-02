@@ -1,0 +1,21 @@
+{
+  "source_responses": [
+    {
+      "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/NGA",
+      "sha256": "5200170b0f19f025e4e0a4e7685d8d5182e11068bff6ef4c92aea400739f0148"
+    }
+  ],
+  "metrics": {
+    "last_value_mae_pp": 2.515,
+    "median3_mae_pp": 2.54,
+    "evaluation_years": 20,
+    "selected": "last value",
+    "validation_end": 2016,
+    "holdout_mae_pp": 3.113,
+    "holdout_baseline_mae_pp": 3.113,
+    "holdout_years": 8,
+    "conditional_next_year_baseline_pct": 4.1,
+    "transformed_rows": 20
+  },
+  "scope_notice": "Annual Nigeria WEO history only (1990–2024); source revisions were not available as an as-of ledger. Errors are pseudo-out-of-sample on one downloaded vintage, not publication-time estimates or a projection guarantee."
+}

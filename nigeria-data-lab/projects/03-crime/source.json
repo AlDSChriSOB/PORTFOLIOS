@@ -1,0 +1,13 @@
+{
+ "title":"Nigeria Reported Crime | National Baseline",
+ "purpose":"For public-interest analysts comparing historical police reporting, not for forecasting crime or deciding when or where to travel.",
+ "unit":"Reported offences",
+ "limit":"Underreporting and changes in police recording affect these totals. These reports provide annual figures, not national incident-hour data. No hourly distribution or risk is estimated.",
+ "scope_note":"Offences under Local Acts were separately itemised only in 2016; the 2017 total is shown as published, not assumed directly comparable. Property-offence share uses each report's own total.",
+ "factors":["Property offences","Person offences","Lawful-authority offences","Local Acts","Total"],
+ "rows":[
+ {"year":2016,"values":[65397,45554,12144,2695,125790],"source":"https://www.nigerianstat.gov.ng/elibrary/read/567","vintage":"NBS/NPF report, reference 2016"},
+ {"year":2017,"values":[68579,53641,12443,null,134663],"source":"https://www.nigerianstat.gov.ng/elibrary/read/786","vintage":"NBS/NPF report, reference 2017"}
+ ],
+ "mode":"reported_crime"
+}

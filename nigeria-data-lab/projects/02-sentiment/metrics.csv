@@ -1,0 +1,5 @@
+language,test_n,model_macro_f1,baseline_macro_f1,model_accuracy
+Hausa,5303,0.760869,0.168171,0.760701
+Igbo,3682,0.792975,0.203784,0.80038
+Nigerian Pidgin,3026,0.399328,0.227925,0.596167
+Yorùbá,4507,0.734718,0.198577,0.751276

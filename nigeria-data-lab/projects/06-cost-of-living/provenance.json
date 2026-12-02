@@ -1,0 +1,151 @@
+{
+  "publisher": "National Bureau of Statistics Nigeria",
+  "catalogue": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/related-materials",
+  "files": [
+    {
+      "source_id": "1230",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1230",
+      "months": [
+        "2025-01"
+      ],
+      "bytes": 20164,
+      "sha256": "953efd76c8320b5e4799a8e116e78903523198021ad4054d10c581b42627ea2e"
+    },
+    {
+      "source_id": "1239",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1239",
+      "months": [
+        "2025-02"
+      ],
+      "bytes": 20345,
+      "sha256": "95e5611a5be62eed9e19d93d5da165f42b9fee6f8855a4e9ece359a87bfe3e91"
+    },
+    {
+      "source_id": "1240",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1240",
+      "months": [
+        "2025-03"
+      ],
+      "bytes": 20548,
+      "sha256": "af0d8adf82fd54aab97cbe7e57060877fd01aeab472e4bfb0df9fe9aa491d6d3"
+    },
+    {
+      "source_id": "1231",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1231",
+      "months": [
+        "2025-04"
+      ],
+      "bytes": 20098,
+      "sha256": "cc3bd768935f01e295043c0812a5ee7380da16b07c6c473a3f376e49cd3017a4"
+    },
+    {
+      "source_id": "1282",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1282",
+      "months": [
+        "2025-05"
+      ],
+      "bytes": 5301528,
+      "sha256": "250697ee78988741cfecf4a4fe2bdf14bd8850b7797cbe9b70feb74657cd5118"
+    },
+    {
+      "source_id": "1283",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1283",
+      "months": [
+        "2025-06"
+      ],
+      "bytes": 5287972,
+      "sha256": "350049bbae41698c7675a3b226221bcb3eb15c4ae5a02bf182d00574302e576f"
+    },
+    {
+      "source_id": "1284",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1284",
+      "months": [
+        "2025-07"
+      ],
+      "bytes": 5307330,
+      "sha256": "81cbea3d16a43a4d046f7aaf5453fb7700426bae74417731e23056c1f8d139cf"
+    },
+    {
+      "source_id": "1310",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1310",
+      "months": [
+        "2025-08",
+        "2025-09"
+      ],
+      "bytes": 10745281,
+      "sha256": "cd38cbbf6840d4619639541eea1b094e33895ceebb1fcba0b25b5216c51f9742"
+    },
+    {
+      "source_id": "1319",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1319",
+      "months": [
+        "2025-10"
+      ],
+      "bytes": 5382099,
+      "sha256": "48479cfa72b09bab4f051bca03cd2715a4d57753dbecc8efa8937df6b3f3b125"
+    },
+    {
+      "source_id": "1343",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1343",
+      "months": [
+        "2025-11"
+      ],
+      "bytes": 5930085,
+      "sha256": "2355a94a8f80ef0a097946abf244096a66acdbf7ca541b3bf7323a665626a710"
+    },
+    {
+      "source_id": "1356",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1356",
+      "months": [
+        "2025-12"
+      ],
+      "bytes": 6015405,
+      "sha256": "8a7a990ab429e11cc01d05231c209d6ead1ec33131b6cb16573d9e4ce522f3d1"
+    },
+    {
+      "source_id": "1365",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1365",
+      "months": [
+        "2026-01"
+      ],
+      "bytes": 6064473,
+      "sha256": "cb60644d2acce4cd45050361519b81c99f25d452bdae108ec707bae4df2e6244"
+    },
+    {
+      "source_id": "1379",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1379",
+      "months": [
+        "2026-02"
+      ],
+      "bytes": 6045184,
+      "sha256": "8846e3c6717d550c11b63570b296816e726b1815324f65d73f544cbf9261507a"
+    },
+    {
+      "source_id": "1401",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1401",
+      "months": [
+        "2026-03"
+      ],
+      "bytes": 5324812,
+      "sha256": "a5108f07adc14795042dbe647c69320534f47602ba8c35d03fc14c7e331faff5"
+    },
+    {
+      "source_id": "1415",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1415",
+      "months": [
+        "2026-04"
+      ],
+      "bytes": 5206130,
+      "sha256": "2e9d3e2a1d68f87469294a2b4fee810d5258df09eb2e2527d386fed1f56c4152"
+    },
+    {
+      "source_id": "1427",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1427",
+      "months": [
+        "2026-05"
+      ],
+      "bytes": 5294517,
+      "sha256": "2d46ff90f87c7bfe75cc3df30ae35cc10a9641971543243e9d885aa7a97ca466"
+    }
+  ]
+}

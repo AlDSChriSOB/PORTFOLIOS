@@ -1,0 +1,223 @@
+area,indicator,percent,lower,upper,coverage
+Abia,Drinking water,4.1,2.4,5.9,state/FCT
+Abia,Water reliability,11.8,9.4,14.2,state/FCT
+Abia,Sanitation,16.4,13.4,19.5,state/FCT
+Abia,Housing materials,2.6,1.4,3.8,state/FCT
+Abia,Cooking fuel,23.8,19.7,28.0,state/FCT
+Abia,Assets,6.1,4.6,7.7,state/FCT
+Adamawa,Drinking water,31.5,24.5,38.6,state/FCT
+Adamawa,Water reliability,17.8,13.4,22.2,state/FCT
+Adamawa,Sanitation,39.1,33.1,45.0,state/FCT
+Adamawa,Housing materials,52.0,45.4,58.7,state/FCT
+Adamawa,Cooking fuel,28.9,24.2,33.6,state/FCT
+Adamawa,Assets,22.8,19.0,26.5,state/FCT
+Akwa Ibom,Drinking water,31.5,25.1,37.8,state/FCT
+Akwa Ibom,Water reliability,23.6,19.0,28.2,state/FCT
+Akwa Ibom,Sanitation,48.4,44.1,52.7,state/FCT
+Akwa Ibom,Housing materials,19.9,16.3,23.4,state/FCT
+Akwa Ibom,Cooking fuel,52.8,47.8,57.8,state/FCT
+Akwa Ibom,Assets,28.3,24.2,32.3,state/FCT
+Anambra,Drinking water,12.5,9.5,15.6,state/FCT
+Anambra,Water reliability,10.5,7.5,13.5,state/FCT
+Anambra,Sanitation,19.4,14.7,24.0,state/FCT
+Anambra,Housing materials,3.3,1.8,4.8,state/FCT
+Anambra,Cooking fuel,23.2,18.8,27.6,state/FCT
+Anambra,Assets,8.9,6.8,11.0,state/FCT
+Bauchi,Drinking water,40.7,33.7,47.7,state/FCT
+Bauchi,Water reliability,13.4,10.7,16.0,state/FCT
+Bauchi,Sanitation,46.7,41.5,51.9,state/FCT
+Bauchi,Housing materials,71.9,67.5,76.4,state/FCT
+Bauchi,Cooking fuel,69.2,63.8,74.5,state/FCT
+Bauchi,Assets,30.6,25.7,35.5,state/FCT
+Bayelsa,Drinking water,64.1,57.1,71.2,state/FCT
+Bayelsa,Water reliability,17.5,11.7,23.4,state/FCT
+Bayelsa,Sanitation,81.0,76.9,85.0,state/FCT
+Bayelsa,Housing materials,30.9,25.3,36.4,state/FCT
+Bayelsa,Cooking fuel,74.2,69.2,79.1,state/FCT
+Bayelsa,Assets,62.2,55.9,68.5,state/FCT
+Benue,Drinking water,54.3,47.8,60.8,state/FCT
+Benue,Water reliability,9.1,6.5,11.6,state/FCT
+Benue,Sanitation,63.4,57.2,69.5,state/FCT
+Benue,Housing materials,55.7,48.7,62.7,state/FCT
+Benue,Cooking fuel,66.4,61.4,71.4,state/FCT
+Benue,Assets,49.9,44.1,55.8,state/FCT
+Borno,Drinking water,16.9,11.2,22.6,not representative statewide
+Borno,Water reliability,24.6,20.2,28.9,not representative statewide
+Borno,Sanitation,42.4,36.9,47.9,not representative statewide
+Borno,Housing materials,53.0,46.2,59.7,not representative statewide
+Borno,Cooking fuel,59.2,53.9,64.6,not representative statewide
+Borno,Assets,29.4,24.5,34.3,not representative statewide
+Cross River,Drinking water,47.5,39.9,55.0,state/FCT
+Cross River,Water reliability,6.9,4.4,9.4,state/FCT
+Cross River,Sanitation,64.9,60.7,69.1,state/FCT
+Cross River,Housing materials,36.1,30.6,41.5,state/FCT
+Cross River,Cooking fuel,65.7,61.8,69.6,state/FCT
+Cross River,Assets,44.6,40.4,48.9,state/FCT
+Delta,Drinking water,20.7,15.1,26.2,state/FCT
+Delta,Water reliability,12.7,9.9,15.5,state/FCT
+Delta,Sanitation,37.3,31.7,42.9,state/FCT
+Delta,Housing materials,10.9,6.2,15.6,state/FCT
+Delta,Cooking fuel,37.0,31.6,42.3,state/FCT
+Delta,Assets,20.4,16.7,24.2,state/FCT
+Ebonyi,Drinking water,29.7,23.1,36.4,state/FCT
+Ebonyi,Water reliability,30.7,25.8,35.6,state/FCT
+Ebonyi,Sanitation,74.4,69.1,79.6,state/FCT
+Ebonyi,Housing materials,45.4,39.2,51.5,state/FCT
+Ebonyi,Cooking fuel,72.6,67.0,78.2,state/FCT
+Ebonyi,Assets,39.0,35.1,42.9,state/FCT
+Edo,Drinking water,14.9,11.3,18.5,state/FCT
+Edo,Water reliability,9.9,7.2,12.6,state/FCT
+Edo,Sanitation,22.4,17.8,27.0,state/FCT
+Edo,Housing materials,7.2,4.1,10.3,state/FCT
+Edo,Cooking fuel,27.9,23.4,32.5,state/FCT
+Edo,Assets,9.4,6.9,11.8,state/FCT
+Ekiti,Drinking water,11.3,6.9,15.7,state/FCT
+Ekiti,Water reliability,10.1,7.4,12.9,state/FCT
+Ekiti,Sanitation,33.0,27.3,38.6,state/FCT
+Ekiti,Housing materials,11.0,6.9,15.1,state/FCT
+Ekiti,Cooking fuel,31.2,25.7,36.8,state/FCT
+Ekiti,Assets,11.2,8.2,14.2,state/FCT
+Enugu,Drinking water,30.9,23.2,38.7,state/FCT
+Enugu,Water reliability,16.7,12.7,20.6,state/FCT
+Enugu,Sanitation,55.1,49.1,61.1,state/FCT
+Enugu,Housing materials,27.9,20.7,35.1,state/FCT
+Enugu,Cooking fuel,50.2,43.8,56.6,state/FCT
+Enugu,Assets,23.2,19.1,27.2,state/FCT
+FCT Abuja,Drinking water,14.8,8.9,20.6,state/FCT
+FCT Abuja,Water reliability,26.5,20.8,32.1,state/FCT
+FCT Abuja,Sanitation,34.7,28.4,41.1,state/FCT
+FCT Abuja,Housing materials,11.0,6.7,15.3,state/FCT
+FCT Abuja,Cooking fuel,42.4,35.9,48.8,state/FCT
+FCT Abuja,Assets,16.6,12.7,20.5,state/FCT
+Gombe,Drinking water,49.9,42.0,57.8,state/FCT
+Gombe,Water reliability,22.9,17.7,28.0,state/FCT
+Gombe,Sanitation,59.8,54.7,64.8,state/FCT
+Gombe,Housing materials,78.6,74.6,82.5,state/FCT
+Gombe,Cooking fuel,76.9,73.3,80.5,state/FCT
+Gombe,Assets,33.7,30.0,37.4,state/FCT
+Imo,Drinking water,8.5,5.0,12.0,state/FCT
+Imo,Water reliability,23.5,19.2,27.8,state/FCT
+Imo,Sanitation,17.0,13.8,20.3,state/FCT
+Imo,Housing materials,11.1,8.1,14.0,state/FCT
+Imo,Cooking fuel,37.3,32.9,41.8,state/FCT
+Imo,Assets,14.3,10.9,17.7,state/FCT
+Jigawa,Drinking water,6.1,3.6,8.6,state/FCT
+Jigawa,Water reliability,37.6,30.4,44.8,state/FCT
+Jigawa,Sanitation,60.7,54.8,66.5,state/FCT
+Jigawa,Housing materials,76.3,70.2,82.3,state/FCT
+Jigawa,Cooking fuel,67.0,61.4,72.6,state/FCT
+Jigawa,Assets,34.5,30.6,38.4,state/FCT
+Kaduna,Drinking water,28.6,21.2,36.0,state/FCT
+Kaduna,Water reliability,20.5,16.6,24.4,state/FCT
+Kaduna,Sanitation,49.1,44.0,54.1,state/FCT
+Kaduna,Housing materials,49.3,42.6,56.0,state/FCT
+Kaduna,Cooking fuel,56.5,51.4,61.6,state/FCT
+Kaduna,Assets,20.9,16.6,25.2,state/FCT
+Kano,Drinking water,26.0,20.2,31.8,state/FCT
+Kano,Water reliability,15.5,11.7,19.3,state/FCT
+Kano,Sanitation,36.7,31.0,42.4,state/FCT
+Kano,Housing materials,54.8,48.9,60.7,state/FCT
+Kano,Cooking fuel,49.9,45.2,54.6,state/FCT
+Kano,Assets,23.5,19.6,27.4,state/FCT
+Katsina,Drinking water,29.4,23.3,35.5,state/FCT
+Katsina,Water reliability,26.8,21.5,32.1,state/FCT
+Katsina,Sanitation,48.4,42.8,53.9,state/FCT
+Katsina,Housing materials,61.0,54.2,67.8,state/FCT
+Katsina,Cooking fuel,61.4,55.5,67.3,state/FCT
+Katsina,Assets,26.6,22.3,31.0,state/FCT
+Kebbi,Drinking water,58.1,50.3,65.8,state/FCT
+Kebbi,Water reliability,6.8,4.3,9.3,state/FCT
+Kebbi,Sanitation,63.1,56.8,69.3,state/FCT
+Kebbi,Housing materials,71.5,65.8,77.3,state/FCT
+Kebbi,Cooking fuel,71.8,66.2,77.5,state/FCT
+Kebbi,Assets,37.0,32.6,41.4,state/FCT
+Kogi,Drinking water,28.4,21.2,35.7,state/FCT
+Kogi,Water reliability,17.9,13.2,22.7,state/FCT
+Kogi,Sanitation,52.3,46.6,58.0,state/FCT
+Kogi,Housing materials,30.2,24.3,36.1,state/FCT
+Kogi,Cooking fuel,50.7,45.8,55.6,state/FCT
+Kogi,Assets,30.2,25.5,35.0,state/FCT
+Kwara,Drinking water,14.4,6.7,22.1,state/FCT
+Kwara,Water reliability,22.7,17.4,27.9,state/FCT
+Kwara,Sanitation,45.4,38.0,52.8,state/FCT
+Kwara,Housing materials,21.3,13.7,28.9,state/FCT
+Kwara,Cooking fuel,40.0,33.9,46.2,state/FCT
+Kwara,Assets,10.1,6.5,13.6,state/FCT
+Lagos,Drinking water,22.5,18.4,26.7,state/FCT
+Lagos,Water reliability,4.2,2.5,6.0,state/FCT
+Lagos,Sanitation,23.4,18.7,28.0,state/FCT
+Lagos,Housing materials,3.7,1.7,5.7,state/FCT
+Lagos,Cooking fuel,18.5,14.7,22.4,state/FCT
+Lagos,Assets,4.7,3.1,6.4,state/FCT
+Nasarawa,Drinking water,25.9,19.7,32.1,state/FCT
+Nasarawa,Water reliability,16.1,12.6,19.5,state/FCT
+Nasarawa,Sanitation,47.6,41.7,53.4,state/FCT
+Nasarawa,Housing materials,28.7,23.2,34.1,state/FCT
+Nasarawa,Cooking fuel,55.5,50.4,60.7,state/FCT
+Nasarawa,Assets,24.0,20.1,27.9,state/FCT
+Niger,Drinking water,35.3,28.4,42.3,state/FCT
+Niger,Water reliability,27.3,22.2,32.3,state/FCT
+Niger,Sanitation,57.4,51.4,63.4,state/FCT
+Niger,Housing materials,29.9,25.1,34.8,state/FCT
+Niger,Cooking fuel,56.6,51.7,61.5,state/FCT
+Niger,Assets,20.4,17.0,23.9,state/FCT
+Ogun,Drinking water,44.2,30.7,57.6,state/FCT
+Ogun,Water reliability,8.9,5.7,12.0,state/FCT
+Ogun,Sanitation,63.3,53.2,73.4,state/FCT
+Ogun,Housing materials,36.8,27.4,46.2,state/FCT
+Ogun,Cooking fuel,57.6,46.3,68.9,state/FCT
+Ogun,Assets,37.2,26.0,48.4,state/FCT
+Ondo,Drinking water,17.0,12.2,21.9,state/FCT
+Ondo,Water reliability,2.5,1.4,3.6,state/FCT
+Ondo,Sanitation,25.4,20.5,30.2,state/FCT
+Ondo,Housing materials,16.8,11.6,22.1,state/FCT
+Ondo,Cooking fuel,22.2,17.8,26.6,state/FCT
+Ondo,Assets,7.5,5.6,9.3,state/FCT
+Osun,Drinking water,13.1,9.1,17.1,state/FCT
+Osun,Water reliability,8.4,5.0,11.8,state/FCT
+Osun,Sanitation,37.0,31.0,43.0,state/FCT
+Osun,Housing materials,13.8,8.8,18.7,state/FCT
+Osun,Cooking fuel,34.5,28.6,40.5,state/FCT
+Osun,Assets,15.2,11.4,19.0,state/FCT
+Oyo,Drinking water,24.8,17.3,32.4,state/FCT
+Oyo,Water reliability,4.3,2.5,6.1,state/FCT
+Oyo,Sanitation,44.5,37.6,51.4,state/FCT
+Oyo,Housing materials,18.6,12.1,25.1,state/FCT
+Oyo,Cooking fuel,34.4,28.8,40.1,state/FCT
+Oyo,Assets,22.5,17.1,27.9,state/FCT
+Plateau,Drinking water,52.7,46.2,59.3,state/FCT
+Plateau,Water reliability,14.5,11.3,17.7,state/FCT
+Plateau,Sanitation,73.2,68.4,78.1,state/FCT
+Plateau,Housing materials,67.8,62.8,72.7,state/FCT
+Plateau,Cooking fuel,49.5,44.8,54.3,state/FCT
+Plateau,Assets,47.6,42.9,52.3,state/FCT
+Rivers,Drinking water,24.2,18.2,30.2,state/FCT
+Rivers,Water reliability,18.3,14.2,22.3,state/FCT
+Rivers,Sanitation,51.0,45.7,56.3,state/FCT
+Rivers,Housing materials,12.2,7.7,16.6,state/FCT
+Rivers,Cooking fuel,53.1,48.6,57.5,state/FCT
+Rivers,Assets,21.1,16.8,25.4,state/FCT
+Sokoto,Drinking water,52.4,45.2,59.6,state/FCT
+Sokoto,Water reliability,15.2,11.2,19.2,state/FCT
+Sokoto,Sanitation,62.1,56.4,67.7,state/FCT
+Sokoto,Housing materials,78.5,73.1,84.0,state/FCT
+Sokoto,Cooking fuel,84.8,81.5,88.1,state/FCT
+Sokoto,Assets,51.6,46.3,57.0,state/FCT
+Taraba,Drinking water,46.1,39.3,53.0,state/FCT
+Taraba,Water reliability,24.4,20.0,28.9,state/FCT
+Taraba,Sanitation,49.4,43.6,55.1,state/FCT
+Taraba,Housing materials,46.8,40.0,53.6,state/FCT
+Taraba,Cooking fuel,59.5,53.8,65.3,state/FCT
+Taraba,Assets,38.0,33.1,43.0,state/FCT
+Yobe,Drinking water,14.8,9.0,20.6,state/FCT
+Yobe,Water reliability,42.8,35.9,49.8,state/FCT
+Yobe,Sanitation,60.3,53.3,67.3,state/FCT
+Yobe,Housing materials,70.5,64.3,76.7,state/FCT
+Yobe,Cooking fuel,77.5,72.7,82.3,state/FCT
+Yobe,Assets,31.1,25.7,36.4,state/FCT
+Zamfara,Drinking water,37.5,31.4,43.6,state/FCT
+Zamfara,Water reliability,20.7,16.7,24.8,state/FCT
+Zamfara,Sanitation,55.8,50.8,60.9,state/FCT
+Zamfara,Housing materials,66.3,60.5,72.1,state/FCT
+Zamfara,Cooking fuel,64.0,58.4,69.7,state/FCT
+Zamfara,Assets,36.3,31.5,41.2,state/FCT

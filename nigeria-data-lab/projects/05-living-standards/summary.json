@@ -1,0 +1,79 @@
+{
+  "survey": "2021/22",
+  "observations": 222,
+  "jurisdictions": 37,
+  "ranges_excluding_nonrepresentative_borno": [
+    {
+      "indicator": "Drinking water",
+      "lowest_observed": {
+        "area": "Abia",
+        "percent": 4.1
+      },
+      "highest_observed": {
+        "area": "Bayelsa",
+        "percent": 64.1
+      },
+      "spread_percentage_points": 60.0
+    },
+    {
+      "indicator": "Water reliability",
+      "lowest_observed": {
+        "area": "Ondo",
+        "percent": 2.5
+      },
+      "highest_observed": {
+        "area": "Yobe",
+        "percent": 42.8
+      },
+      "spread_percentage_points": 40.3
+    },
+    {
+      "indicator": "Sanitation",
+      "lowest_observed": {
+        "area": "Abia",
+        "percent": 16.4
+      },
+      "highest_observed": {
+        "area": "Bayelsa",
+        "percent": 81.0
+      },
+      "spread_percentage_points": 64.6
+    },
+    {
+      "indicator": "Housing materials",
+      "lowest_observed": {
+        "area": "Abia",
+        "percent": 2.6
+      },
+      "highest_observed": {
+        "area": "Gombe",
+        "percent": 78.6
+      },
+      "spread_percentage_points": 76.0
+    },
+    {
+      "indicator": "Cooking fuel",
+      "lowest_observed": {
+        "area": "Lagos",
+        "percent": 18.5
+      },
+      "highest_observed": {
+        "area": "Sokoto",
+        "percent": 84.8
+      },
+      "spread_percentage_points": 66.3
+    },
+    {
+      "indicator": "Assets",
+      "lowest_observed": {
+        "area": "Lagos",
+        "percent": 4.7
+      },
+      "highest_observed": {
+        "area": "Bayelsa",
+        "percent": 62.2
+      },
+      "spread_percentage_points": 57.5
+    }
+  ]
+}

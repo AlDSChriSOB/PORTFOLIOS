@@ -1,0 +1,32 @@
+{
+  "states": 37,
+  "national": {
+    "water": 70.5,
+    "sanitation": 49.1,
+    "sufficiency": 65.9
+  },
+  "urban_minus_rural_pp": {
+    "water": 32.2,
+    "sanitation": 24.7,
+    "sufficiency": 9.8
+  },
+  "national_weighted_from_states": {
+    "water": 70.522,
+    "sanitation": 49.053,
+    "sufficiency": 65.889
+  },
+  "state_range": {
+    "water": [
+      31.0,
+      98.0
+    ],
+    "sanitation": [
+      9.0,
+      82.8
+    ],
+    "sufficiency": [
+      17.6,
+      97.0
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+month,area,item,price_ngn_per_kg,source_id
+2025-01,National,Brown beans,2458.5332882957205,1230
+2025-01,National,Local short-grain rice,2067.9978229893177,1230
+2025-01,National,White garri,1267.6348809931148,1230
+2025-01,North Central,Brown beans,2580.8015296071426,1230
+2025-01,North Central,Local short-grain rice,2079.873638447619,1230
+2025-01,North Central,White garri,1212.766831619048,1230
+2025-01,North East,Brown beans,2434.8698172500003,1230
+2025-01,North East,Local short-grain rice,1952.3110684583332,1230
+2025-01,North East,White garri,1336.2595670833334,1230
+2025-01,North West,Brown beans,1836.714951660714,1230
+2025-01,North West,Local short-grain rice,2038.7620540602034,1230
+2025-01,North West,White garri,1499.0255479833343,1230
+2025-01,South East,Brown beans,2999.586499883333,1230
+2025-01,South East,Local short-grain rice,1971.713390633334,1230
+2025-01,South East,White garri,1291.211846038095,1230
+2025-01,South South,Brown beans,2690.4450377333333,1230
+2025-01,South South,Local short-grain rice,2271.3275613611113,1230
+2025-01,South South,White garri,1224.5129446,1230
+2025-01,South West,Brown beans,2382.215778125,1230
+2025-01,South West,Local short-grain rice,2080.8451451611113,1230
+2025-01,South West,White garri,1016.5416065396824,1230
+2025-02,National,Brown beans,2465.9627716485425,1239
+2025-02,National,Local short-grain rice,2088.821683060393,1239
+2025-02,National,White garri,1277.2470703903475,1239
+2025-02,North Central,Brown beans,2688.1100677729596,1239
+2025-02,North Central,Local short-grain rice,2099.6620737999997,1239
+2025-02,North Central,White garri,1231.3142182142858,1239
+2025-02,North East,Brown beans,2449.8543969999996,1239
+2025-02,North East,Local short-grain rice,2031.601408430555,1239
+2025-02,North East,White garri,1316.7162169166668,1239
+2025-02,North West,Brown beans,1803.6721464583334,1239
+2025-02,North West,Local short-grain rice,2097.05903267398,1239
+2025-02,North West,White garri,1559.2989840071434,1239
+2025-02,South East,Brown beans,3025.1965005476204,1239
+2025-02,South East,Local short-grain rice,2099.1050888333343,1239
+2025-02,South East,White garri,1274.5135120999998,1239
+2025-02,South South,Brown beans,2667.5711122499997,1239
+2025-02,South South,Local short-grain rice,2203.939393916667,1239
+2025-02,South South,White garri,1211.613562,1239
+2025-02,South West,Brown beans,2327.9352488564814,1239
+2025-02,South West,Local short-grain rice,2000.0973782777776,1239
+2025-02,South West,White garri,1030.2171591488097,1239
+2025-03,National,Brown beans,2616.263610923184,1240
+2025-03,National,Local short-grain rice,2242.6382187062827,1240
+2025-03,National,White garri,1362.95931475153,1240
+2025-03,North Central,Brown beans,2941.4881598573475,1240
+2025-03,North Central,Local short-grain rice,2277.580265739388,1240
+2025-03,North Central,White garri,1387.5250477592856,1240
+2025-03,North East,Brown beans,2775.4694848641666,1240
+2025-03,North East,Local short-grain rice,2129.7667646580553,1240
+2025-03,North East,White garri,1369.4025807716669,1240
+2025-03,North West,Brown beans,1788.797315359717,1240
+2025-03,North West,Local short-grain rice,2266.307580922288,1240
+2025-03,North West,White garri,1602.3057893078287,1240
+2025-03,South East,Brown beans,3307.5787845942855,1240
+2025-03,South East,Local short-grain rice,2300.7501716258666,1240
+2025-03,South East,White garri,1391.3382117212598,1240
+2025-03,South South,Brown beans,2616.5363181058333,1240
+2025-03,South South,Local short-grain rice,2354.6834751872725,1240
+2025-03,South South,White garri,1256.2075014043833,1240
+2025-03,South West,Brown beans,2466.6377561411578,1240
+2025-03,South West,Local short-grain rice,2126.6578113832406,1240
+2025-03,South West,White garri,1131.721205779034,1240
+2025-04,National,Brown beans,2429.3885720073285,1231
+2025-04,National,Local short-grain rice,2144.0498599702564,1231
+2025-04,National,White garri,1345.0978505148996,1231
+2025-04,North Central,Brown beans,2602.8571428571427,1231
+2025-04,North Central,Local short-grain rice,2135.714285714286,1231
+2025-04,North Central,White garri,1386.142857142857,1231
+2025-04,North East,Brown beans,2451.6650883838383,1231
+2025-04,North East,Local short-grain rice,1970.367327293432,1231
+2025-04,North East,White garri,1345.7561438738333,1231
+2025-04,North West,Brown beans,1682.0723762811563,1231
+2025-04,North West,Local short-grain rice,2208.341550734127,1231
+2025-04,North West,White garri,1503.7414470323674,1231
+2025-04,South East,Brown beans,3230,1231
+2025-04,South East,Local short-grain rice,2250,1231
+2025-04,South East,White garri,1410.2248865821286,1231
+2025-04,South South,Brown beans,2502.146666666667,1231
+2025-04,South South,Local short-grain rice,2224.875,1231
+2025-04,South South,White garri,1275.7337878787882,1231
+2025-04,South West,Brown beans,2336.6666666666665,1231
+2025-04,South West,Local short-grain rice,2083.3333333333335,1231
+2025-04,South West,White garri,1126.561052733059,1231
+2025-05,National,Brown beans,2385.151862935156,1282
+2025-05,National,Local short-grain rice,2095.289293980627,1282
+2025-05,National,White garri,1341.7898618019171,1282
+2025-05,North Central,Brown beans,2608.534068027306,1282
+2025-05,North Central,Local short-grain rice,2127.4672771937576,1282
+2025-05,North Central,White garri,1392.1529997889807,1282
+2025-05,North East,Brown beans,2421.509722244536,1282
+2025-05,North East,Local short-grain rice,1944.4047011978116,1282
+2025-05,North East,White garri,1366.6666666666667,1282
+2025-05,North West,Brown beans,1766.2272231703398,1282
+2025-05,North West,Local short-grain rice,2210.6426202856096,1282
+2025-05,North West,White garri,1516.813892029717,1282
+2025-05,South East,Brown beans,3166.0263221572063,1282
+2025-05,South East,Local short-grain rice,2243.18249357936,1282
+2025-05,South East,White garri,1428.049351182416,1282
+2025-05,South South,Brown beans,2269.0691038599616,1282
+2025-05,South South,Local short-grain rice,2011.6348877585515,1282
+2025-05,South South,White garri,1188.8661974466866,1282
+2025-05,South West,Brown beans,2275.614220467371,1282
+2025-05,South West,Local short-grain rice,2034.464098882109,1282
+2025-05,South West,White garri,1135.0021172246425,1282
+2025-06,National,Brown beans,2319.9935123540827,1283
+2025-06,National,Local short-grain rice,2084.0367570936814,1283
+2025-06,National,White garri,1298.192947559117,1283
+2025-06,North Central,Brown beans,2593.963754150689,1283
+2025-06,North Central,Local short-grain rice,2131.5113790503115,1283
+2025-06,North Central,White garri,1361.5968698342524,1283
+2025-06,North East,Brown beans,2174.222222222222,1283
+2025-06,North East,Local short-grain rice,1954.8411844540349,1283
+2025-06,North East,White garri,1328.937607963695,1283
+2025-06,North West,Brown beans,1745.0148453234171,1283
+2025-06,North West,Local short-grain rice,2183.1020245079526,1283
+2025-06,North West,White garri,1334.3023672057586,1283
+2025-06,South East,Brown beans,3165.7850293156216,1283
+2025-06,South East,Local short-grain rice,2251.1204778370566,1283
+2025-06,South East,White garri,1451.699905808157,1283
+2025-06,South South,Brown beans,2216.809787884123,1283
+2025-06,South South,Local short-grain rice,1948.7507701509646,1283
+2025-06,South South,White garri,1181.4017665017334,1283
+2025-06,South West,Brown beans,2215.29875892769,1283
+2025-06,South West,Local short-grain rice,2038.318678457181,1283
+2025-06,South West,White garri,1140.2181040956505,1283
+2025-07,National,Brown beans,2319.2653816194043,1284
+2025-07,National,Local short-grain rice,2064.074663614012,1284
+2025-07,National,White garri,1258.637331548774,1284
+2025-07,North Central,Brown beans,2597.6013659498726,1284
+2025-07,North Central,Local short-grain rice,2136.130576285041,1284
+2025-07,North Central,White garri,1331.8767119568827,1284
+2025-07,North East,Brown beans,2124.222222222222,1284
+2025-07,North East,Local short-grain rice,1923.1745177873681,1284
+2025-07,North East,White garri,1233.3333333333333,1284
+2025-07,North West,Brown beans,1744.5032748628798,1284
+2025-07,North West,Local short-grain rice,2118.868426984224,1284
+2025-07,North West,White garri,1296.3442805630634,1284
+2025-07,South East,Brown beans,3149.5018260338716,1284
+2025-07,South East,Local short-grain rice,2257.346578421395,1284
+2025-07,South East,White garri,1453.410784329318,1284
+2025-07,South South,Brown beans,2229.7554724275683,1284
+2025-07,South South,Local short-grain rice,1917.634348891679,1284
+2025-07,South South,White garri,1136.4609016801485,1284
+2025-07,South West,Brown beans,2257.7852226934347,1284
+2025-07,South West,Local short-grain rice,2042.3639064420565,1284
+2025-07,South West,White garri,1114.3691646562568,1284
+2025-08,National,Brown beans,1847.8187955592769,1310
+2025-08,National,Local short-grain rice,1963.872477362818,1310
+2025-08,National,White garri,932.5318107042713,1310
+2025-08,North Central,Brown beans,1655.1869705561228,1310
+2025-08,North Central,Local short-grain rice,2033.0016584200441,1310
+2025-08,North Central,White garri,703.3451925597984,1310
+2025-08,North East,Brown beans,1747.587492616496,1310
+2025-08,North East,Local short-grain rice,1905.33232175181,1310
+2025-08,North East,White garri,833.3201581027666,1310
+2025-08,North West,Brown beans,1425.4797873157772,1310
+2025-08,North West,Local short-grain rice,1961.2166908398797,1310
+2025-08,North West,White garri,961.0532936938404,1310
+2025-08,South East,Brown beans,2241.5682291905996,1310
+2025-08,South East,Local short-grain rice,2061.01871800818,1310
+2025-08,South East,White garri,1209.304635073754,1310
+2025-08,South South,Brown beans,2044.7487726412403,1310
+2025-08,South South,Local short-grain rice,1850.6389941296063,1310
+2025-08,South South,White garri,1036.9211399550552,1310
+2025-08,South West,Brown beans,2140.4615655150883,1310
+2025-08,South West,Local short-grain rice,1977.1386220459,1310
+2025-08,South West,White garri,930.8194380944778,1310
+2025-09,National,Brown beans,1815.7590283673646,1310
+2025-09,National,Local short-grain rice,1952.9401716901048,1310
+2025-09,National,White garri,871.7757576006741,1310
+2025-09,North Central,Brown beans,1635.2108196787615,1310
+2025-09,North Central,Local short-grain rice,2031.3264120794884,1310
+2025-09,North Central,White garri,640.6781567326643,1310
+2025-09,North East,Brown beans,1696.6259309936224,1310
+2025-09,North East,Local short-grain rice,1883.5534202404667,1310
+2025-09,North East,White garri,672.7694334650856,1310
+2025-09,North West,Brown beans,1397.9702248988074,1310
+2025-09,North West,Local short-grain rice,1962.6952835032173,1310
+2025-09,North West,White garri,898.3043912672028,1310
+2025-09,South East,Brown beans,2241.480333388146,1310
+2025-09,South East,Local short-grain rice,2029.484527815704,1310
+2025-09,South East,White garri,1223.7733607641999,1310
+2025-09,South South,Brown beans,2011.4267838197602,1310
+2025-09,South South,Local short-grain rice,1838.2386387953266,1310
+2025-09,South South,White garri,977.5579047499438,1310
+2025-09,South West,Brown beans,2082.516463621414,1310
+2025-09,South West,Local short-grain rice,1970.4099150269424,1310
+2025-09,South West,White garri,910.332393685782,1310
+2025-10,National,Brown beans,1760.52769721203,1319
+2025-10,National,Local short-grain rice,1913.7751697182339,1319
+2025-10,National,White garri,846.6882745067923,1319
+2025-10,North Central,Brown beans,1627.5932078020353,1319
+2025-10,North Central,Local short-grain rice,2021.696294232546,1319
+2025-10,North Central,White garri,630.4378497935338,1319
+2025-10,North East,Brown beans,1543.664035816445,1319
+2025-10,North East,Local short-grain rice,1803.384151475,1319
+2025-10,North East,White garri,724.6533857373717,1319
+2025-10,North West,Brown beans,1349.2250491235013,1319
+2025-10,North West,Local short-grain rice,1924.2801986602456,1319
+2025-10,North West,White garri,840.3894043555371,1319
+2025-10,South East,Brown beans,2105.9434597641384,1319
+2025-10,South East,Local short-grain rice,1909.000719508294,1319
+2025-10,South East,White garri,1066.8514545338462,1319
+2025-10,South South,Brown beans,2003.6901171530883,1319
+2025-10,South South,Local short-grain rice,1836.8703054619937,1319
+2025-10,South South,White garri,980.4412380832772,1319
+2025-10,South West,Brown beans,2081.3257969547467,1319
+2025-10,South West,Local short-grain rice,1966.8859150269434,1319
+2025-10,South West,White garri,911.1417270191154,1319
+2025-11,National,Brown beans,1547.0277455812504,1343
+2025-11,National,Local short-grain rice,1861.9490651433712,1343
+2025-11,National,White garri,819.6990852323411,1343
+2025-11,North Central,Brown beans,1521.9072135878948,1343
+2025-11,North Central,Local short-grain rice,2019.4475284905698,1343
+2025-11,North Central,White garri,626.3602498954245,1343
+2025-11,North East,Brown beans,982.7882796487751,1343
+2025-11,North East,Local short-grain rice,1608.5395970114375,1343
+2025-11,North East,White garri,718.0248862841694,1343
+2025-11,North West,Brown beans,1176.0367250517286,1343
+2025-11,North West,Local short-grain rice,1863.32453705819,1343
+2025-11,North West,White garri,794.7575727594013,1343
+2025-11,South East,Brown beans,2044.1614597641383,1343
+2025-11,South East,Local short-grain rice,1879.2863525083092,1343
+2025-11,South East,White garri,1062.3514545338462,1343
+2025-11,South South,Brown beans,1975.3232358112,1343
+2025-11,South South,Local short-grain rice,1834.5246488876348,1343
+2025-11,South South,White garri,974.8628943347834,1343
+2025-11,South West,Brown beans,1730.8237707413964,1343
+2025-11,South West,Local short-grain rice,1942.9822855879038,1343
+2025-11,South West,White garri,818.6595731049816,1343
+2025-12,National,Brown beans,1250.1114353511443,1356
+2025-12,National,Local short-grain rice,1845.0809328860444,1356
+2025-12,National,White garri,776.3559045724118,1356
+2025-12,North Central,Brown beans,1186.2760785330486,1356
+2025-12,North Central,Local short-grain rice,2014.72016096546,1356
+2025-12,North Central,White garri,656.6864544139877,1356
+2025-12,North East,Brown beans,792.9556681849257,1356
+2025-12,North East,Local short-grain rice,1636.4984918715425,1356
+2025-12,North East,White garri,707.6783830232379,1356
+2025-12,North West,Brown beans,771.7254190014486,1356
+2025-12,North West,Local short-grain rice,1761.0006141111514,1356
+2025-12,North West,White garri,694.090540613163,1356
+2025-12,South East,Brown beans,1475.4842,1356
+2025-12,South East,Local short-grain rice,1879.12445216932,1356
+2025-12,South East,White garri,913.5142403434559,1356
+2025-12,South South,Brown beans,1704.6565691445248,1356
+2025-12,South South,Local short-grain rice,1831.1913155543016,1356
+2025-12,South South,White garri,934.348000688745,1356
+2025-12,South West,Brown beans,1697.503033545695,1356
+2025-12,South West,Local short-grain rice,1939.3646643076165,1356
+2025-12,South West,White garri,808.3333333333334,1356
+2026-01,National,Brown beans,1262.4259913573987,1365
+2026-01,National,Local short-grain rice,1841.8265986421632,1365
+2026-01,National,White garri,771.9764099457353,1365
+2026-01,North Central,Brown beans,1193.963549464197,1365
+2026-01,North Central,Local short-grain rice,2013.4499817815033,1365
+2026-01,North Central,White garri,654.5813551936817,1365
+2026-01,North East,Brown beans,814.1341091792416,1365
+2026-01,North East,Local short-grain rice,1622.9299120097985,1365
+2026-01,North East,White garri,699.532332647053,1365
+2026-01,North West,Brown beans,773.1662284312914,1365
+2026-01,North West,Local short-grain rice,1754.5286347227427,1365
+2026-01,North West,White garri,692.4345274173787,1365
+2026-01,South East,Brown beans,1496.0877965999998,1365
+2026-01,South East,Local short-grain rice,1887.7156966000002,1365
+2026-01,South East,White garri,913.07079794,1365
+2026-01,South South,Brown beans,1712.6565691445248,1365
+2026-01,South South,Local short-grain rice,1832.8579822209683,1365
+2026-01,South South,White garri,928.6813340220783,1365
+2026-01,South West,Brown beans,1716.4450303354567,1365
+2026-01,South West,Local short-grain rice,1933.0713309742832,1365
+2026-01,South West,White garri,799.8966666666666,1365
+2026-02,National,Brown beans,1307.4430519039395,1379
+2026-02,National,Local short-grain rice,1858.9259922731371,1379
+2026-02,National,White garri,790.6246042261746,1379
+2026-02,North Central,Brown beans,1210.2293597063185,1379
+2026-02,North Central,Local short-grain rice,2020.0037289092124,1379
+2026-02,North Central,White garri,662.9089242071786,1379
+2026-02,North East,Brown beans,843.467442512575,1379
+2026-02,North East,Local short-grain rice,1625.9299120097985,1379
+2026-02,North East,White garri,704.6989993137196,1379
+2026-02,North West,Brown beans,833.1902469485043,1379
+2026-02,North West,Local short-grain rice,1786.7021996055648,1379
+2026-02,North West,White garri,752.8903841444984,1379
+2026-02,South East,Brown beans,1602.754284381328,1379
+2026-02,South East,Local short-grain rice,1949.358972654468,1379
+2026-02,South East,White garri,935.0086395783885,1379
+2026-02,South South,Brown beans,1755.989902477858,1379
+2026-02,South South,Local short-grain rice,1835.5246488876348,1379
+2026-02,South South,White garri,936.0146673554117,1379
+2026-02,South West,Brown beans,1743.4900303354568,1379
+2026-02,South West,Local short-grain rice,1936.2996643076165,1379
+2026-02,South West,White garri,803.8649999999999,1379
+2026-03,National,Brown beans,1325.8538773674757,1401
+2026-03,National,Local short-grain rice,1876.360850383895,1401
+2026-03,National,White garri,801.5403940406949,1401
+2026-03,North Central,Brown beans,1229.762524082643,1401
+2026-03,North Central,Local short-grain rice,2026.99969124388,1401
+2026-03,North Central,White garri,670.1647175618958,1401
+2026-03,North East,Brown beans,868.7924266207316,1401
+2026-03,North East,Local short-grain rice,1655.5156218892187,1401
+2026-03,North East,White garri,733.3304280379034,1401
+2026-03,North West,Brown beans,851.1140179692485,1401
+2026-03,North West,Local short-grain rice,1816.1199735625942,1401
+2026-03,North West,White garri,763.0914278423228,1401
+2026-03,South East,Brown beans,1615.86727120459,1401
+2026-03,South East,Local short-grain rice,1967.865170312082,1401
+2026-03,South East,White garri,942.0354915066971,1401
+2026-03,South South,Brown beans,1762.489902477858,1401
+2026-03,South South,Local short-grain rice,1835.5246488876348,1401
+2026-03,South South,White garri,942.6813340220784,1401
+2026-03,South West,Brown beans,1770.57122293648,1401
+2026-03,South West,Local short-grain rice,1956.3243890562087,1401
+2026-03,South West,White garri,809.6589219637999,1401
+2026-04,National,Brown beans,1338.9328294458949,1415
+2026-04,National,Local short-grain rice,1893.4376473349278,1415
+2026-04,National,White garri,808.9592319960332,1415
+2026-04,North Central,Brown beans,1241.2827431375367,1415
+2026-04,North Central,Local short-grain rice,2029.7862331501308,1415
+2026-04,North Central,White garri,673.878543462912,1415
+2026-04,North East,Brown beans,871.7924266207316,1415
+2026-04,North East,Local short-grain rice,1657.0156218892187,1415
+2026-04,North East,White garri,737.99709470457,1415
+2026-04,North West,Brown beans,885.9481949124229,1415
+2026-04,North West,Local short-grain rice,1851.04992418561,1415
+2026-04,North West,White garri,782.9155480554572,1415
+2026-04,South East,Brown beans,1621.333487656612,1415
+2026-04,South East,Local short-grain rice,2018.21778777719,1415
+2026-04,South East,White garri,944.5781077802507,1415
+2026-04,South South,Brown beans,1764.989902477858,1415
+2026-04,South South,Local short-grain rice,1835.5246488876348,1415
+2026-04,South South,White garri,944.0146673554118,1415
+2026-04,South West,Brown beans,1787.0894517123,1415
+2026-04,South West,Local short-grain rice,1974.1682144158433,1415
+2026-04,South West,White garri,819.8286386605834,1415
+2026-05,National,Brown beans,1344.9319046192759,1427
+2026-05,National,Local short-grain rice,1905.4312487370357,1427
+2026-05,National,White garri,813.2421892588295,1427
+2026-05,North Central,Brown beans,1248.5213698789933,1427
+2026-05,North Central,Local short-grain rice,2031.239633837479,1427
+2026-05,North Central,White garri,676.2131672596742,1427
+2026-05,North East,Brown beans,876.4590932873983,1427
+2026-05,North East,Local short-grain rice,1657.0156218892187,1427
+2026-05,North East,White garri,738.8304280379034,1427
+2026-05,North West,Brown beans,897.2000090094372,1427
+2026-05,North West,Local short-grain rice,1895.40220645897,1427
+2026-05,North West,White garri,797.6036891537257,1427
+2026-05,South East,Brown beans,1625.4965451735738,1427
+2026-05,South East,Local short-grain rice,2032.127605049574,1427
+2026-05,South East,White garri,947.0781213152475,1427
+2026-05,South South,Brown beans,1768.6565691445248,1427
+2026-05,South South,Local short-grain rice,1835.5246488876348,1427
+2026-05,South South,White garri,944.0146673554118,1427
+2026-05,South West,Brown beans,1790.7090197057985,1427
+2026-05,South West,Local short-grain rice,1983.0972785476981,1427
+2026-05,South West,White garri,823.4636381244617,1427

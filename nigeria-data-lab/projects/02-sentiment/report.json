@@ -1,0 +1,425 @@
+{
+  "dataset": "NaijaSenti",
+  "dataset_repository": "https://github.com/hausanlp/NaijaSenti",
+  "dataset_license": "CC BY 4.0 (upstream repository notice)",
+  "revision": "3f267dd565573500ee34e99df19171be3e056be0",
+  "executed_utc": "2026-12-02T16:43:04.962626+00:00",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/hau/train.tsv",
+      "sha256": "0a125f4528d1ae86b112ec5d3d66312fcb154883a5a021c6ab913cd2ce877d87",
+      "rows": 14172,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/hau/dev.tsv",
+      "sha256": "6f895e66fb732b45fad926315841c41da8fc03dde2aef3a5386183bdcf15221b",
+      "rows": 2677,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/hau/test.tsv",
+      "sha256": "29b2193808935c459e323b4434f9d1e1968883eed273617f43510b7127a3fa0a",
+      "rows": 5303,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/ibo/train.tsv",
+      "sha256": "6f0fb58fbaff2401d8944d41bae53cc7dafe1ccae7de42a81915ddc974abb300",
+      "rows": 10192,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/ibo/dev.tsv",
+      "sha256": "a52e7248af999b65a7d49e11d781b08c2528411ef25d8b9419c7e6280622e8f8",
+      "rows": 1841,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/ibo/test.tsv",
+      "sha256": "b91481b377e96b394b96e04dd2577c335fe117e03271dcbf0f4da2a7b785b92f",
+      "rows": 3682,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/pcm/train.tsv",
+      "sha256": "87622392d18358005b046a5f01a966d6c4f96635cdda2a6e6a212ba5b7580647",
+      "rows": 5121,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/pcm/dev.tsv",
+      "sha256": "d7635a8b2b41f02c96f5edb3b8694ba2ec2dcf2e4bfc01eee169d70dd1603c71",
+      "rows": 1281,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/pcm/test.tsv",
+      "sha256": "35e94e674b8642f5ee4b2cff32fca9b29821ee8d243ae2b177049a82ae95a4b0",
+      "rows": 4154,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/yor/train.tsv",
+      "sha256": "2ef112428030c5b209178b8fdb479f83152c75dcd9279726937968e9093270b0",
+      "rows": 8522,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/yor/dev.tsv",
+      "sha256": "1a48880716ef3e697b1ce9bcde6a3c63d9f59afb7fe217fc882cf2e330e60100",
+      "rows": 2090,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hausanlp/NaijaSenti/3f267dd565573500ee34e99df19171be3e056be0/data/annotated_tweets/yor/test.tsv",
+      "sha256": "e323bfea0c888675e8b3e51413e9e4612ead674fc3d9d3a8c5485175adf88e1e",
+      "rows": 4515,
+      "columns": [
+        "tweet",
+        "label"
+      ]
+    }
+  ],
+  "languages": {
+    "hau": {
+      "split_sizes": {
+        "train": 14172,
+        "dev": 2462,
+        "test": 5303
+      },
+      "duplicates_removed": {
+        "train": 0,
+        "dev": 215,
+        "test": 0
+      },
+      "test_label_counts": {
+        "positive": 1755,
+        "neutral": 1789,
+        "negative": 1759
+      },
+      "validation_candidates": [
+        {
+          "representation": "words",
+          "C": 0.25,
+          "accuracy": 0.73883,
+          "macro_f1": 0.739916
+        },
+        {
+          "representation": "words",
+          "C": 1.0,
+          "accuracy": 0.729894,
+          "macro_f1": 0.73081
+        },
+        {
+          "representation": "characters",
+          "C": 0.25,
+          "accuracy": 0.764419,
+          "macro_f1": 0.765002
+        },
+        {
+          "representation": "characters",
+          "C": 1.0,
+          "accuracy": 0.75792,
+          "macro_f1": 0.759153
+        }
+      ],
+      "selected": {
+        "representation": "characters",
+        "C": 0.25,
+        "accuracy": 0.764419,
+        "macro_f1": 0.765002
+      },
+      "test_model": {
+        "accuracy": 0.760701,
+        "macro_f1": 0.760869
+      },
+      "test_baseline": {
+        "accuracy": 0.337356,
+        "macro_f1": 0.168171
+      },
+      "test_confusion_true_rows": [
+        [
+          1407,
+          237,
+          115
+        ],
+        [
+          484,
+          1177,
+          128
+        ],
+        [
+          150,
+          155,
+          1450
+        ]
+      ]
+    },
+    "ibo": {
+      "split_sizes": {
+        "train": 10192,
+        "dev": 1803,
+        "test": 3682
+      },
+      "duplicates_removed": {
+        "train": 0,
+        "dev": 38,
+        "test": 0
+      },
+      "test_label_counts": {
+        "positive": 1118,
+        "neutral": 1621,
+        "negative": 943
+      },
+      "validation_candidates": [
+        {
+          "representation": "words",
+          "C": 0.25,
+          "accuracy": 0.791459,
+          "macro_f1": 0.782978
+        },
+        {
+          "representation": "words",
+          "C": 1.0,
+          "accuracy": 0.792013,
+          "macro_f1": 0.786573
+        },
+        {
+          "representation": "characters",
+          "C": 0.25,
+          "accuracy": 0.799778,
+          "macro_f1": 0.79347
+        },
+        {
+          "representation": "characters",
+          "C": 1.0,
+          "accuracy": 0.793677,
+          "macro_f1": 0.788384
+        }
+      ],
+      "selected": {
+        "representation": "characters",
+        "C": 0.25,
+        "accuracy": 0.799778,
+        "macro_f1": 0.79347
+      },
+      "test_model": {
+        "accuracy": 0.80038,
+        "macro_f1": 0.792975
+      },
+      "test_baseline": {
+        "accuracy": 0.44025,
+        "macro_f1": 0.203784
+      },
+      "test_confusion_true_rows": [
+        [
+          594,
+          320,
+          29
+        ],
+        [
+          76,
+          1468,
+          77
+        ],
+        [
+          13,
+          220,
+          885
+        ]
+      ]
+    },
+    "pcm": {
+      "split_sizes": {
+        "train": 4609,
+        "dev": 996,
+        "test": 3026
+      },
+      "duplicates_removed": {
+        "train": 512,
+        "dev": 285,
+        "test": 1128
+      },
+      "test_label_counts": {
+        "positive": 1025,
+        "neutral": 429,
+        "negative": 1572
+      },
+      "validation_candidates": [
+        {
+          "representation": "words",
+          "C": 0.25,
+          "accuracy": 0.684739,
+          "macro_f1": 0.391864
+        },
+        {
+          "representation": "words",
+          "C": 1.0,
+          "accuracy": 0.660643,
+          "macro_f1": 0.39702
+        },
+        {
+          "representation": "characters",
+          "C": 0.25,
+          "accuracy": 0.690763,
+          "macro_f1": 0.39902
+        },
+        {
+          "representation": "characters",
+          "C": 1.0,
+          "accuracy": 0.675703,
+          "macro_f1": 0.409085
+        }
+      ],
+      "selected": {
+        "representation": "characters",
+        "C": 1.0,
+        "accuracy": 0.675703,
+        "macro_f1": 0.409085
+      },
+      "test_model": {
+        "accuracy": 0.596167,
+        "macro_f1": 0.399328
+      },
+      "test_baseline": {
+        "accuracy": 0.519498,
+        "macro_f1": 0.227925
+      },
+      "test_confusion_true_rows": [
+        [
+          1378,
+          0,
+          194
+        ],
+        [
+          319,
+          0,
+          110
+        ],
+        [
+          599,
+          0,
+          426
+        ]
+      ]
+    },
+    "yor": {
+      "split_sizes": {
+        "train": 8522,
+        "dev": 1853,
+        "test": 4507
+      },
+      "duplicates_removed": {
+        "train": 0,
+        "dev": 237,
+        "test": 8
+      },
+      "test_label_counts": {
+        "positive": 1912,
+        "neutral": 1615,
+        "negative": 980
+      },
+      "validation_candidates": [
+        {
+          "representation": "words",
+          "C": 0.25,
+          "accuracy": 0.723152,
+          "macro_f1": 0.696424
+        },
+        {
+          "representation": "words",
+          "C": 1.0,
+          "accuracy": 0.729088,
+          "macro_f1": 0.706209
+        },
+        {
+          "representation": "characters",
+          "C": 0.25,
+          "accuracy": 0.740421,
+          "macro_f1": 0.714756
+        },
+        {
+          "representation": "characters",
+          "C": 1.0,
+          "accuracy": 0.739342,
+          "macro_f1": 0.717036
+        }
+      ],
+      "selected": {
+        "representation": "characters",
+        "C": 1.0,
+        "accuracy": 0.739342,
+        "macro_f1": 0.717036
+      },
+      "test_model": {
+        "accuracy": 0.751276,
+        "macro_f1": 0.734718
+      },
+      "test_baseline": {
+        "accuracy": 0.424229,
+        "macro_f1": 0.198577
+      },
+      "test_confusion_true_rows": [
+        [
+          656,
+          171,
+          153
+        ],
+        [
+          215,
+          1146,
+          254
+        ],
+        [
+          152,
+          176,
+          1584
+        ]
+      ]
+    }
+  },
+  "hourly": {
+    "status": "unavailable",
+    "reason": "NaijaSenti contains a tweet and label, but no posting timestamp. Hourly counts and sentiment cannot be inferred.",
+    "rows": []
+  }
+}

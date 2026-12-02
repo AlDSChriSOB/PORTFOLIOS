@@ -1,0 +1,29 @@
+{
+  "first_period": "2019Q1",
+  "last_period": "2025Q1",
+  "quarters": 25,
+  "destinations": 37,
+  "latest": {
+    "period": "2025Q1",
+    "destination_total_usd_m": 5632.073332700001,
+    "top2_share_pct": 99.6459,
+    "hhi": 5001.4352,
+    "blank_cells": 30,
+    "positive_cells": 7,
+    "national_type_total_usd_m": 5642.073332700001,
+    "type_minus_destination_usd_m": 10.0
+  },
+  "evaluation": {
+    "all comparable numeric cells": {
+      "n": 213,
+      "persistence_mae_usd_m": 70.403804,
+      "trailing_four_mae_usd_m": 63.422966
+    },
+    "Lagos and FCT only": {
+      "n": 26,
+      "persistence_mae_usd_m": 566.74391,
+      "trailing_four_mae_usd_m": 511.600384
+    }
+  },
+  "projection_status": "withheld: recent comparable state series unavailable in checked follow-up workbooks"
+}

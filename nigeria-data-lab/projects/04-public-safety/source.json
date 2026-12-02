@@ -1,0 +1,15 @@
+{
+ "title":"Nigeria Civilian Disruption | Humanitarian Context",
+ "purpose":"For humanitarian planners reviewing historical national displacement pressure, not a public security alert or an estimate of security-force readiness.",
+ "unit":"Forced movements during the year",
+ "limit":"A person can be displaced more than once. These are release-vintage estimates of movements, not unique people, casualty counts, an attack forecast or a travel advisory.",
+ "scope_note":"Each year uses its original annual GRID release. Later estimates may be revised. Do not interpret adjacent values as definitive trends without checking a consistent vintage; no force posture, tactical movements or local alert levels are inferred.",
+ "factors":["Conflict/violence displacement","Disaster displacement"],
+ "rows":[
+ {"year":2022,"values":[148000,2437000],"source":"https://api.internal-displacement.org/sites/default/files/2023-05/IDMC_GRID_2023_Global_Report_on_Internal_Displacement_HQ.pdf#page=2","vintage":"IDMC GRID 2023"},
+ {"year":2023,"values":[291000,166000],"source":"https://api.internal-displacement.org/sites/default/files/publications/documents/IDMC-GRID-2024-Global-Report-on-Internal-Displacement.pdf#page=2","vintage":"IDMC GRID 2024"},
+ {"year":2024,"values":[295000,1245000],"source":"https://api.internal-displacement.org/sites/default/files/publications/documents/idmc-grid-2025-global-report-on-internal-displacement.pdf#page=2","vintage":"IDMC GRID 2025"},
+ {"year":2025,"values":[354000,153000],"source":"https://api.internal-displacement.org/sites/default/files/2026-05/IDMC-GRID-2026-Global-Report-on-Internal-Displacement.pdf#page=49","vintage":"IDMC GRID 2026"}
+ ],
+ "mode":"civilian"
+}

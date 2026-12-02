@@ -1,0 +1,15 @@
+{
+  "source_responses": [
+    {
+      "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_2EAP_SEX_AGE_RT_A&ref_area=NGA&type=label",
+      "sha256": "71c3a2f931e706cf5a9e5bbcda683e69d1e4adecb4c08ae47999edbca1361390"
+    }
+  ],
+  "metrics": {
+    "transformed_rows": 25,
+    "latest_year": 2024,
+    "youth_adult_gap_pp": 2.816,
+    "female_male_youth_gap_pp": 2.339
+  },
+  "scope_notice": "National annual ILO estimates, November 2025 vintage, historical window 2000–2024. Rates are percentages of labour force, not shares of all young people. This combines estimated series, not Nigerian state estimates or measured programme impacts."
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "09-labour",
+  "kind": "labour",
+  "title": "Youth Employment Gap Monitor",
+  "question": "Where should workforce programme analysts investigate persistent age and sex gaps?",
+  "limits": "National annual ILO estimates, November 2025 vintage, historical window 2000–2024. Rates are percentages of labour force, not shares of all young people. This combines estimated series, not Nigerian state estimates or measured programme impacts.",
+  "urls": [
+    "https://rplumber.ilo.org/data/indicator/?id=UNE_2EAP_SEX_AGE_RT_A&ref_area=NGA&type=label"
+  ],
+  "credits": [
+    [
+      "International Labour Organization, ILOSTAT Modelled Estimates",
+      "https://ilostat.ilo.org/databases/iloest/"
+    ]
+  ]
+}
