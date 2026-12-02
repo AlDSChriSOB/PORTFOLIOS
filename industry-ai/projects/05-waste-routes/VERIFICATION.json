@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "commit": "7377750a571ba498a9f3d2deaaebc1567905bcfd",
+  "workflow_run": "https://github.com/AlDSChriSOB/Waste-Collection-Route-Manager/actions/runs/46809353462",
+  "tests": 10,
+  "database": "PostgreSQL 17.6",
+  "checks": [
+    "Real council readings and road-matrix integrity",
+    "Exact-once stops and constrained routing",
+    "Assignment readiness/access/stream review",
+    "Collected and missed stop outcomes and audited exports",
+    "Desktop/mobile Chrome without JavaScript errors",
+    "Completed collection shift persisted after application restart"
+  ],
+  "limitations": "Historical sensor observations and explicit workload assumptions; no physical collection, legal road clearance or real truck-volume validation claim."
+}

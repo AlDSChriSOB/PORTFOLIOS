@@ -1,0 +1,44 @@
+name: Verify workplace application
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DB_PASSWORD: disposable-ci-password
+      APP_TOKEN: verification-key
+      DB_NAME: workspace_test
+      TEST_PROJECT_ROOT: .
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt playwright
+      - name: Deploy PostgreSQL and application
+        run: docker compose up --build -d --wait
+      - name: Verify transactions and workflows on PostgreSQL
+        env:
+          TEST_DATABASE_URL: postgresql://workspace:disposable-ci-password@127.0.0.1:5436/workspace_test
+        run: python -m pytest tests -q --junitxml=evidence/tests.xml
+      - name: Verify real-data HTTP workflow
+        run: python verify_application.py
+      - name: Verify browser and exports
+        run: python verify_application.py --browser
+      - name: Verify state after application restart
+        run: |
+          docker compose restart app
+          python verify_application.py --restart
+      - name: Capture deployment logs
+        if: always()
+        run: docker compose logs --no-color > evidence/deployment.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: transit-control-verification
+          path: evidence/
+      - name: Stop disposable deployment
+        if: always()
+        run: docker compose down -v

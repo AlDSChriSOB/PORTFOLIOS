@@ -2,7 +2,7 @@
 
 Owner: Christian Somtoo Obiechina. Programme opened 1 December 2026.
 
-**All 20 projects are to be showcased in separate GitHub repositories. Projects 03–20 are workplace applications. Project 03 has passed PostgreSQL, browser and restart verification in its own repository; Project 04 has passed PostgreSQL, browser and restart verification in its own repository. Projects 05–20 remain to be implemented.**
+**All 20 projects are to be showcased in separate GitHub repositories. Projects 03–20 are workplace applications. Project 03 has passed PostgreSQL, browser and restart verification in its own repository; Project 04 has passed PostgreSQL, browser and restart verification in its own repository. Project 05 has also passed PostgreSQL, browser and restart checks. Project 06 has passed PostgreSQL, browser, restart and actual provider-refresh checks. Projects 07–20 remain to be implemented.**
 
 This directory tracks the requested scope without substituting unrelated labels or fabricating data. Each project README defines the data contract, evaluation and deliverables. The JSON manifest is machine-readable. Do not confuse a passing smoke test or a source specification with full project completion.
 
@@ -12,8 +12,8 @@ This directory tracks the requested scope without substituting unrelated labels 
 | 02 | [Water Distribution Network Leak & Pressure Anomaly Detector](projects/02-water-leaks/README.md) | application release implemented; revised detection and operator workflow; field reliability unproven |
 | 03 | [Smart Meter Operations Manager](https://github.com/AlDSChriSOB/Smart-Meter-Operations-Manager) | verified application; 15 PostgreSQL tests, browser and restart passed |
 | 04 | [Emergency Workload & Shift Planner](https://github.com/AlDSChriSOB/Emergency-Workload-Shift-Planner) | verified application; 11 PostgreSQL tests, browser and restart passed |
-| 05 | [Municipal Waste Collection Route & Fill-Level Optimizer](projects/05-waste-routes/README.md) | specified; implementation pending |
-| 06 | [Public Transit Delay Propagation & Passenger Crowding Predictor](projects/06-transit-delays/README.md) | specified; implementation pending |
+| 05 | [Waste Collection Route Manager](https://github.com/AlDSChriSOB/Waste-Collection-Route-Manager) | verified application; 10 PostgreSQL tests, browser and restart passed |
+| 06 | [Transit Service Control Desk](https://github.com/AlDSChriSOB/Transit-Service-Control-Desk) | verified application; 11 PostgreSQL tests, browser, restart and live feed refresh passed |
 | 07 | [Industrial Predictive Maintenance & RUL Engine](projects/07-predictive-maintenance/README.md) | specified; implementation pending |
 | 08 | [Production Line Automated Visual Defect Detection](projects/08-visual-defects/README.md) | specified; implementation pending |
 | 09 | [Manufacturing Yield Optimization & Golden-Batch Parameter Tuner](projects/09-manufacturing-yield/README.md) | specified; implementation pending |
@@ -43,7 +43,7 @@ For every project: verify provider access and licence, implement ingestion with 
 
 ## Next work
 
-Finish Project 01: longer history and rolling origins; subnational UK targets; electricity publication/revision ledger; prospective validation; public hosting; dispatch constraints and sensitivity analysis. Weather, Germany/France load and wind/solar targets, LightGBM/TFT comparison, DuckDB and a tested local forecast service are implemented in `projects/01-grid-load/advanced/`. Project 02 includes a complete application implementation, retrospective comparisons and an audited operator workflow. Field reliability is unproven. Project 03 is verified in its own repository. Project 04 is verified in its own repository. Implement Projects 05–20 as workplace applications against their individual acceptance criteria. Extract Projects 01–02 into independent repositories as well; their existing implementations remain in this programme repository until that is verified.
+Finish Project 01: longer history and rolling origins; subnational UK targets; electricity publication/revision ledger; prospective validation; public hosting; dispatch constraints and sensitivity analysis. Weather, Germany/France load and wind/solar targets, LightGBM/TFT comparison, DuckDB and a tested local forecast service are implemented in `projects/01-grid-load/advanced/`. Project 02 includes a complete application implementation, retrospective comparisons and an audited operator workflow. Field reliability is unproven. Project 03 is verified in its own repository. Project 04 is verified in its own repository. Implement Projects 07–20 as workplace applications against their individual acceptance criteria. Extract Projects 01–02 into independent repositories as well; their existing implementations remain in this programme repository until that is verified.
 
 ## Project 01 research release
 

@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "commit": "c5abf3d8841d45db357e497aa88028dfbe2fc329",
+  "workflow_run": "https://github.com/AlDSChriSOB/Transit-Service-Control-Desk/actions/runs/46811262559",
+  "tests": 11,
+  "database": "PostgreSQL 17.6",
+  "checks": [
+    "Real source hashes, GTFS timetable matching and missing-value meanings",
+    "Live provider refresh separately verified through application endpoint",
+    "PostgreSQL case lifecycle, concurrent updates and preserved evidence",
+    "Desktop/mobile Chrome with zero JavaScript errors",
+    "CSV and audited JSON downloads",
+    "Resolved follow-up persisted through application restart"
+  ],
+  "limitations": "Provider predictions and reported occupancy, not independently observed arrival accuracy or causal delay propagation. Review cases do not control service or send notifications."
+}

@@ -1,0 +1,42 @@
+services:
+  db:
+    image: postgres:17.6
+    environment:
+      POSTGRES_DB: ${DB_NAME:-workspace}
+      POSTGRES_USER: workspace
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Run python configure.py first}
+    ports: ['127.0.0.1:${PG_PORT:-5436}:5432']
+    volumes: [transit-db:/var/lib/postgresql/data]
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U workspace -d "$${POSTGRES_DB}"']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgresql://workspace:${DB_PASSWORD}@db:5432/${DB_NAME:-workspace}
+      APP_TOKEN: ${APP_TOKEN:?Run python configure.py first}
+    ports: ['127.0.0.1:${PORT:-8006}:8000']
+    volumes: [transit-cache:/app/state]
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ['CMD', 'python', '-c', "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  collector:
+    profiles: [live]
+    build: .
+    command: ['python', 'collector.py', '--interval', '120']
+    environment:
+      APP_URL: http://app:8000
+      APP_TOKEN: ${APP_TOKEN:?Run python configure.py first}
+    depends_on:
+      app: {condition: service_healthy}
+volumes:
+  transit-cache:
+  transit-db:

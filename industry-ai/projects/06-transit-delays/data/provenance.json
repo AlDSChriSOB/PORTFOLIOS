@@ -1,0 +1,28 @@
+{
+  "provider": "MassDOT / Massachusetts Bay Transportation Authority (MBTA)",
+  "licence": "MassDOT Developers License Agreement, updated 13 November 2009",
+  "licence_url": "https://github.com/mbta/gtfs-documentation/blob/master/developers-license-agreement.pdf",
+  "attribution": "Data provided by MassDOT and MBTA. This independent application is not endorsed by or affiliated with MassDOT or MBTA.",
+  "urls": {
+    "trip_updates": "https://cdn.mbta.com/realtime/TripUpdates.pb",
+    "vehicle_positions": "https://cdn.mbta.com/realtime/VehiclePositions.pb",
+    "static_gtfs": "https://cdn.mbta.com/MBTA_GTFS.zip"
+  },
+  "hashes": {
+    "trip_updates": "7fd7fd0bd246b979a3c38d837c8e09a5b2779622f8bdbcf105dac2a51a62023d",
+    "vehicle_positions": "bbba12717d0393b5edf91a076e6270acb6f715ff1885fc6a9aee63781a24ee74",
+    "static_gtfs": "b863aa41c93c3c3ac7ebf6058c4410bc0001424dda3b93c4f75881ce070332af"
+  },
+  "trip_feed_timestamp": 1796185356,
+  "vehicle_feed_timestamp": 1796185360,
+  "static_feed_version": "Fall 2026, 2026-12-01T18:48:13+00:00, version D",
+  "event_rows": 15269,
+  "schedule_matched_rows": 15204,
+  "vehicle_rows": 324,
+  "occupancy_reported": 211,
+  "occupancy_percentage_reported": 211,
+  "retrieved_utc": "2026-12-02T04:26:07.460495+00:00",
+  "transformations": "Parse official GTFS-realtime predictions and reported occupancy. Match trip ID, stop sequence and stop ID to the captured static GTFS; convert service-day clock using GTFS noon-minus-12-hours semantics. Keep unmatched schedules and missing occupancy/uncertainty as null, never zero. Exclude precise vehicle positions and driver identity fields.",
+  "limitations": "Predicted schedule deviation is not an observed arrival delay. Occupancy values are publisher-reported; missing fields mean unknown. Provider uncertainty is not a calibrated confidence interval. A frozen snapshot does not establish forecast accuracy, delay causation or passenger outcomes.",
+  "derived_snapshot_sha256": "2bbceb719a1a7181207b563c99de04448a72237513ac837bbfa82171d64d920e"
+}

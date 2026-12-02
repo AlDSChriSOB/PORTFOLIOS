@@ -1,0 +1,34 @@
+{
+  "publisher": "Wyndham City Council",
+  "catalogue": "https://data.gov.au/data/dataset/wyndham-smart-bin-fill-level-historical",
+  "source_url": "https://data.gov.au/data/dataset/660a87c3-480e-498b-bfc3-ec84dc504b1c/resource/58ef5329-3141-4019-be41-24f2584256bc/download/wyndham_smartbin_filllevel.json",
+  "licence": "Creative Commons Attribution 2.5 Australia",
+  "licence_url": "https://creativecommons.org/licenses/by/2.5/au/",
+  "source_sha256": "b2d7f95bb5b235c16c93a14d6d13f736ad682dd6707ec3b2b1841ef99f364ebb",
+  "history_csv_sha256": "d1a70043ce02fb2cbed99ffca4a0b046f62ed5f17dad6dc9b555a7f5a2702180",
+  "bins_csv_sha256": "d92195e6a47506b08078aa4a3798f125b231ab57fe032010de6b30228d341c95",
+  "source_rows": 31427,
+  "daily_rows": 30657,
+  "bins": 33,
+  "duplicate_extra_rows": 768,
+  "excluded_conflicting_keys": [
+    {
+      "bin_id": "1511203",
+      "date": "2019-01-30",
+      "rows": 6
+    },
+    {
+      "bin_id": "1511205",
+      "date": "2019-01-24",
+      "rows": 13
+    }
+  ],
+  "first_date": "2018-06-26",
+  "last_date": "2021-05-03",
+  "fill_unit": "Publisher fullness scale, 0\u201310, observed in steps of 2. Retained without conversion to volume.",
+  "transformations": "Group by serialNumber and source calendar date. Collapse identical fill/threshold records; exclude all records on conflicting keys. Preserve source daily fill, threshold and readiness reason; use observed per-serial coordinates. Do not join unmatched asset IDs or infer waste volume.",
+  "limitations": "Historical daily readings, not live sensor telemetry. Fullness drops may reflect collection, compaction or reporting changes and are not labelled collection events. ALERT is a provider status needing review; NOT_READY is retained as collection readiness, not called a sensor outage. Missing dates are not zero fill. No measured truck volume, legal road access, service times or operator roster is supplied.",
+  "retrieval_workflow": "https://github.com/AlDSChriSOB/PORTFOLIOS/actions/runs/46807951915",
+  "retrieved_utc": "2026-12-02T04:21:39.935437+00:00",
+  "road_matrix_sha256": "a190aa73407734f0a7a93dd95ba1b3f7f418581211011e33da9359538ce54cf4"
+}

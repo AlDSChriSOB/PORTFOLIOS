@@ -67,36 +67,35 @@
     "id": 5,
     "title": "Municipal Waste Collection Route & Fill-Level Optimizer",
     "path": "projects/05-waste-routes",
-    "status": "specified; implementation pending",
+    "status": "application verified: 10 PostgreSQL tests, browser exports and restart persistence passed",
     "sources": [
-      "Smartbin telemetry",
-      "NYC DSNY",
-      "Melbourne",
-      "OpenStreetMap/OSRM"
+      "Wyndham City Council real fill observations",
+      "OSRM / OpenStreetMap road matrix"
     ],
     "data_contract": "Monthly tonnage cannot label individual bin fill levels; road routing requires vehicle/access constraints.",
     "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
     "deliverables": "Plan collection from verified bin locations and observed fill telemetry, validate vehicle limits, assign routes, record missed/completed stops and export manifests.",
     "delivery_style": "workplace application and operational workflow; no academic research manuscript",
     "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
-    "workplace_product": "Waste Collection Route Manager"
+    "workplace_product": "Waste Collection Route Manager",
+    "repository": "https://github.com/AlDSChriSOB/Waste-Collection-Route-Manager"
   },
   {
     "id": 6,
     "title": "Public Transit Delay Propagation & Passenger Crowding Predictor",
     "path": "projects/06-transit-delays",
-    "status": "specified; implementation pending",
+    "status": "application verified: 11 PostgreSQL tests, browser exports, restart persistence and actual live provider-refresh integration passed",
     "sources": [
-      "Mobility Database GTFS-RT",
-      "gtfsrt.io",
-      "TfL"
+      "MassDOT / MBTA GTFS-realtime",
+      "MBTA published static GTFS"
     ],
     "data_contract": "Vehicle location and trip updates do not necessarily contain passenger counts; crowding requires occupancy observations.",
     "evaluation": "Verify import/data integrity, domain calculations, user workflows, concurrent updates, exports, persistence and deployment; validate any predictive component on appropriate held-out real observations.",
-    "deliverables": "Import observed service updates, monitor delays, assign interventions and export a shift log; crowding only when occupancy is observed.",
+    "deliverables": "Provider feed ingestion and snapshots, predicted timetable deviation and reported occupancy monitoring, intervention review cases, assignments/outcomes/audit/export, PostgreSQL and browser deployment checks",
     "delivery_style": "workplace application and operational workflow; no academic research manuscript",
     "acceptance": "Real licensed source with reproducible ingestion; usable task workflow; persistent reviewed decisions and exports; tested API, browser and clean deployment; separate GitHub repository with user guide and verification evidence.",
-    "workplace_product": "Transit Service Control Desk"
+    "workplace_product": "Transit Service Control Desk",
+    "repository": "https://github.com/AlDSChriSOB/Transit-Service-Control-Desk"
   },
   {
     "id": 7,
