@@ -1,0 +1,42 @@
+name: Verify waste data source availability
+on:
+  push:
+    paths: ['.github/workflows/waste-source-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Retrieve official council resource metadata and data
+        run: |
+          python - <<'PY'
+          import requests,json
+          from pathlib import Path
+          from urllib.parse import urlparse
+          out=Path('source-audit');out.mkdir();log=[]
+          for name,id in [('history','660a87c3-480e-498b-bfc3-ec84dc504b1c'),('latest','08531201-ac9f-4f5f-bb7e-ac16b1da28b4'),('bins','0aa7dde3-b14d-4b35-8fa1-a19e56945fbd')]:
+              try:
+                  r=requests.get('https://data.gov.au/data/api/3/action/package_show',params={'id':id},timeout=45);log.append(dict(dataset=name,status=r.status_code))
+                  if not r.ok:continue
+                  package=r.json()['result'];(out/(name+'-package.json')).write_text(json.dumps(package))
+                  for i,res in enumerate(package['resources']):
+                      url=res['url'];host=urlparse(url).hostname or ''
+                      if urlparse(url).scheme!='https' or not (host.endswith('.gov.au') or host=='data.gov.au'):continue
+                      if not any(x in (res.get('format','')+' '+url).lower() for x in ['json','csv']):continue
+                      d=requests.get(url,timeout=90);log.append(dict(dataset=name,url=url,status=d.status_code,bytes=len(d.content)))
+                      if d.ok and len(d.content)<25000000:(out/(name+'-'+str(i)+'.data')).write_bytes(d.content)
+              except Exception as e:log.append(dict(dataset=name,error=str(e)))
+          (out/'receipt.json').write_text(json.dumps(log,indent=2));print(json.dumps(log,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: official-waste-source-audit
+          path: source-audit/
